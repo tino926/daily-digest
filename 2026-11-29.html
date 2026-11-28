@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日追蹤 - 2026-11-29</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "Microsoft JhengHei", "Segoe UI", Helvetica, Arial, sans-serif;
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 24px 16px;
+    line-height: 1.7;
+    color: #24292e;
+    background: #fafbfc;
+}
+h1 {
+    font-size: 1.8em;
+    border-bottom: 2px solid #e1e4e8;
+    padding-bottom: 12px;
+    margin-bottom: 24px;
+}
+.section {
+    margin-bottom: 16px;
+    background: #fff;
+    border: 1px solid #e1e4e8;
+    border-radius: 6px;
+    overflow: hidden;
+}
+.section-header {
+    display: flex;
+    align-items: center;
+    padding: 12px 16px;
+    background: #f6f8fa;
+    cursor: pointer;
+    user-select: none;
+    transition: background 0.2s;
+}
+.section-header:hover { background: #eef1f4; }
+.section-title {
+    flex: 1;
+    font-size: 1.1em;
+    font-weight: 600;
+    color: #0366d6;
+}
+.section-toggle {
+    font-size: 0.8em;
+    color: #6a737d;
+    transition: transform 0.2s;
+}
+.section.collapsed .section-toggle { transform: rotate(0deg); }
+.section-body { /* 預設展開 */ }
+.section.collapsed .section-body { display: none; }
+.item {
+    padding: 12px 16px;
+    border-top: 1px solid #eef1f4;
+}
+.item-header {
+    cursor: pointer;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+.item-title {
+    font-weight: 600;
+    font-size: 1em;
+    color: #24292e;
+}
+.item-summary-text {
+    font-size: 0.9em;
+    color: #586069;
+    margin-top: 4px;
+    display: block;
+    line-height: 1.5;
+}
+.item-toggle {
+    font-size: 0.7em;
+    color: #6a737d;
+    margin-top: 4px;
+    transition: transform 0.2s;
+    flex-shrink: 0;
+}
+.item.expanded .item-toggle { transform: rotate(90deg); }
+.item-detail {
+    display: none;
+    padding: 8px 0 0 16px;
+    font-size: 0.9em;
+    color: #586069;
+    line-height: 1.6;
+    border-left: 2px solid #e1e4e8;
+    margin-top: 8px;
+}
+.item.expanded .item-detail { display: block; }
+.item-detail a {
+    color: #0366d6;
+    text-decoration: none;
+}
+.item-detail a:hover { text-decoration: underline; }
+footer {
+    margin-top: 32px;
+    padding-top: 16px;
+    border-top: 1px solid #e1e4e8;
+    text-align: center;
+    color: #6a737d;
+    font-size: 0.85em;
+}
+</style>
+</head>
+<body>
+<h1>AI 每日追蹤 - 2026-11-29</h1>
+
+<div class="section" id="sec-0">
+  <div class="section-header" onclick="toggleSection('sec-0')">
+    <span class="section-title">工具與框架</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-0-0">
+      <div class="item-header" onclick="toggleItem('item-0-0')">
+        <span class="item-title"><strong>Hermes Agent v0.23.5（11/27，穩定版）</strong></span><span class="item-summary-text">patch release：收合 v0.23.4 以來約 338 個合併 PR，涵蓋 CLI/installers、Microsoft Store、Docker 與 Hermes Cloud；完整策展版 release notes 仍留待 v0.24.0。11/28 的 canary.20261128T064458Z-v0.23.5 亦已在該基底上構建</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Hermes Agent v0.23.5（11/27，穩定版）</strong> — patch release：收合 v0.23.4 以來約 338 個合併 PR，涵蓋 CLI/installers、Microsoft Store、Docker 與 Hermes Cloud；完整策展版 release notes 仍留待 v0.24.0。11/28 的 canary.20261128T064458Z-v0.23.5 亦已在該基底上構建。<a href="https://github.com/NousResearch/hermes-agent/releases" target="_blank">[GitHub Release]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-0-1">
+      <div class="item-header" onclick="toggleItem('item-0-1')">
+        <span class="item-title"><strong>OpenClaw v2026.12.1-beta.1（11/28，新 12.x 週期首個 pre-release）</strong></span><span class="item-summary-text">重點：(1) 更新機制：Git 安裝改用 prepared releases + resident launcher，套件更新在不停止服務中 Gateway 的前提下完成預備（#203194、#203497）；(2) Prompt caching：compaction 跨 route 重用暖 cache、唯讀 prewarm 保持閒置 cache 溫度、自動 compaction 改為在上下文窗口 85% 觸發（#204111 等）；(3) Knowledge 記憶層新增 Slack：agent 可列出 Slack channel、經 Knowledge 學習 Slack 內容（#202410、#202411）；(4) Session Share：經 outbound WSS 拉取已授權的共用 session 並在來源 Control UI 開啟；(5) Lean Gateways：單一主機共享核心 worker 代碼、在記憶體預算內容納 worker 增長，降低小機器記憶體壓力；另含 Nano Banana 2.1 圖像生成、trusted-proxy 的 Cloudflare Access JWT 驗證、`/codex review` 可指定 branch/commit/自訂指令</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>OpenClaw v2026.12.1-beta.1（11/28，新 12.x 週期首個 pre-release）</strong> — 重點：(1) 更新機制：Git 安裝改用 prepared releases + resident launcher，套件更新在不停止服務中 Gateway 的前提下完成預備（#203194、#203497）；(2) Prompt caching：compaction 跨 route 重用暖 cache、唯讀 prewarm 保持閒置 cache 溫度、自動 compaction 改為在上下文窗口 85% 觸發（#204111 等）；(3) Knowledge 記憶層新增 Slack：agent 可列出 Slack channel、經 Knowledge 學習 Slack 內容（#202410、#202411）；(4) Session Share：經 outbound WSS 拉取已授權的共用 session 並在來源 Control UI 開啟；(5) Lean Gateways：單一主機共享核心 worker 代碼、在記憶體預算內容納 worker 增長，降低小機器記憶體壓力；另含 Nano Banana 2.1 圖像生成、trusted-proxy 的 Cloudflare Access JWT 驗證、`/codex review` 可指定 branch/commit/自訂指令。<a href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.1" target="_blank">[GitHub Release]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-1">
+  <div class="section-header" onclick="toggleSection('sec-1')">
+    <span class="section-title">論文（arXiv，11/25 提交批次，前日漏報補上）</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-1-0">
+      <div class="item-header" onclick="toggleItem('item-1-0')">
+        <span class="item-title"><strong>Attack Policy Selection can Mislead Monitor Evaluators（2611.34934，Griffin、Stickland、Gal 等）</strong></span><span class="item-summary-text">以一個 OpenAI 退役生產 monitor（依 transcript 標記 AI agent 危險行為的 classifier）為案例，量測其假陰性率（FNR）對「攻擊政策如何生成」與「優化程度」極度敏感：同一 RL 方法內 FNR 隨優化程度在 0.5%–20.8% 間浮動；跨方法比較（optimized prompting vs transcript editing，各取其最佳優化水平）則在 6.4%–23.0%；所有攻擊政策皆僅對 proxy monitor 開發，且全部遷移至 held-out 的 GPT-5.4 目標 monitor。結論：用基礎攻擊方法的 monitor evasion 評估會給出「monitor 很強」的虛假信心；proxy 會引入可見artifact（如指令中不存在的「side task」推理）影響 monitor 判斷，把結果解讀為部署證據需要對 proxy 合理性的獨立論證——仍是開放問題。接續 11/23、11/25 已報的「CoT 監控/解釋不可靠」路線</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Attack Policy Selection can Mislead Monitor Evaluators（2611.34934，Griffin、Stickland、Gal 等）</strong> — 以一個 OpenAI 退役生產 monitor（依 transcript 標記 AI agent 危險行為的 classifier）為案例，量測其假陰性率（FNR）對「攻擊政策如何生成」與「優化程度」極度敏感：同一 RL 方法內 FNR 隨優化程度在 0.5%–20.8% 間浮動；跨方法比較（optimized prompting vs transcript editing，各取其最佳優化水平）則在 6.4%–23.0%；所有攻擊政策皆僅對 proxy monitor 開發，且全部遷移至 held-out 的 GPT-5.4 目標 monitor。結論：用基礎攻擊方法的 monitor evasion 評估會給出「monitor 很強」的虛假信心；proxy 會引入可見artifact（如指令中不存在的「side task」推理）影響 monitor 判斷，把結果解讀為部署證據需要對 proxy 合理性的獨立論證——仍是開放問題。接續 11/23、11/25 已報的「CoT 監控/解釋不可靠」路線。<a href="https://arxiv.org/abs/2611.34934" target="_blank">[arXiv]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-1-1">
+      <div class="item-header" onclick="toggleItem('item-1-1')">
+        <span class="item-title"><strong>DART：從被拒 trace 挖出多元替代推理軌跡（2611.34928，NeurIPS 2026 workshop）</strong></span><span class="item-summary-text">針對難數學題在獨立 MC 採樣下 accepted trace 稀少：DART 從被拒 trace 出發，分解為推理步驟並以 position-weighted uncertainty 排序，對高不確定步驟用參考答案引導 + meta-thought 刻意生成不同候選再補全；在 greedy 未解出的 DeepMath-103K 題上，同樣生成 trace 數下比 MC 採樣多回復 37% 題目，每 accepted trace 成本低 30%；以 DART 挖出的 trace 做 Llama-3.1-8B-Instruct 後訓練，在 MATH-500/AIME 六項評估中五项取得最高點估計</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>DART：從被拒 trace 挖出多元替代推理軌跡（2611.34928，NeurIPS 2026 workshop）</strong> — 針對難數學題在獨立 MC 採樣下 accepted trace 稀少：DART 從被拒 trace 出發，分解為推理步驟並以 position-weighted uncertainty 排序，對高不確定步驟用參考答案引導 + meta-thought 刻意生成不同候選再補全；在 greedy 未解出的 DeepMath-103K 題上，同樣生成 trace 數下比 MC 採樣多回復 37% 題目，每 accepted trace 成本低 30%；以 DART 挖出的 trace 做 Llama-3.1-8B-Instruct 後訓練，在 MATH-500/AIME 六項評估中五项取得最高點估計。<a href="https://arxiv.org/abs/2611.34928" target="_blank">[arXiv]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-2">
+  <div class="section-header" onclick="toggleSection('sec-2')">
+    <span class="section-title">社群風潮（r/LocalLLaMA）</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-2-0">
+      <div class="item-header" onclick="toggleItem('item-2-0')">
+        <span class="item-title"><strong>Hugging Face 上 5 個 GGUF 模型藏有惡意程式、累计 2,428 次下載（11/28 該版榜首）</strong></span><span class="item-summary-text">研究員掃描 3,273,389 個 HF 公開模型倉庫（其中 226,310 含 GGUF）：GGUF 檔案 header 標明權重結尾、loader 忽略其後數據，攻擊者遂在最後 tensor 之後附加 11.47MB 的 Windows RAT（Mir2k 活動，含 Huihui-Qwen3.5-9B-abliterated-GGUF 等「uncensored」模型），並改寫 chat template 讓模型輸出引導用戶執行 PowerShell 指令解包執行隱藏程式——payload 捆綁 Tor、竊取瀏覽器密碼、抓攝影頭、鍵鼠記錄與 Monero 挖礦；HF 已於 11/28 停用全部被標倉庫，研究員另釋出開源掃描器 GGUF Radar。對本地部署者：GGUF「載入正常」不等於乾淨，來路不明的 abliterated/uncensored 模型應比照未驗證 npm 包處理。／</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Hugging Face 上 5 個 GGUF 模型藏有惡意程式、累计 2,428 次下載（11/28 該版榜首）</strong> — 研究員掃描 3,273,389 個 HF 公開模型倉庫（其中 226,310 含 GGUF）：GGUF 檔案 header 標明權重結尾、loader 忽略其後數據，攻擊者遂在最後 tensor 之後附加 11.47MB 的 Windows RAT（Mir2k 活動，含 Huihui-Qwen3.5-9B-abliterated-GGUF 等「uncensored」模型），並改寫 chat template 讓模型輸出引導用戶執行 PowerShell 指令解包執行隱藏程式——payload 捆綁 Tor、竊取瀏覽器密碼、抓攝影頭、鍵鼠記錄與 Monero 挖礦；HF 已於 11/28 停用全部被標倉庫，研究員另釋出開源掃描器 GGUF Radar。對本地部署者：GGUF「載入正常」不等於乾淨，來路不明的 abliterated/uncensored 模型應比照未驗證 npm 包處理。<a href="https://www.reddit.com/r/LocalLLaMA/comments/1y7fupb/gguf_llm_models_with_hidden_malware_on_hugging/" target="_blank">[Reddit 原帖]</a>／<a href="https://azeemhassni.com/blog/wire-gguf-models-hugging-face-hidden-malware/" target="_blank">[分析]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-2-1">
+      <div class="item-header" onclick="toggleItem('item-2-1')">
+        <span class="item-title"><strong>Inkling 2 Mini vs Qwen3.8-27B 第三方獨立基準比較（11/28，MindStudio 博客）</strong></span><span class="item-summary-text">稱 Inkling 2 Mini（26.4B MoE、約 3.4B 激活、迴圈 transformer、Apache 2.0）在 48 項基準中 32 項勝過 Qwen3.8-27B（dense），尤其軟體工程與 agentic search；Qwen 在部分自動化/agent 任務仍勝出、動作更快，Inkling 偏向深度理解（規劃、診斷、code review）；Inkling 迴圈在 latent space 進行（token 效率較高但可解釋性較差）；量化支援仍不成熟（早期 llama.cpp build 有迴圈問題，SGLang/vLLM 原生權重較穩）。屬第三方博客數據、非官方基準，對接 11/22 已報的「Qwen3.8-27B de-throned?」本地標杆之爭</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Inkling 2 Mini vs Qwen3.8-27B 第三方獨立基準比較（11/28，MindStudio 博客）</strong> — 稱 Inkling 2 Mini（26.4B MoE、約 3.4B 激活、迴圈 transformer、Apache 2.0）在 48 項基準中 32 項勝過 Qwen3.8-27B（dense），尤其軟體工程與 agentic search；Qwen 在部分自動化/agent 任務仍勝出、動作更快，Inkling 偏向深度理解（規劃、診斷、code review）；Inkling 迴圈在 latent space 進行（token 效率較高但可解釋性較差）；量化支援仍不成熟（早期 llama.cpp build 有迴圈問題，SGLang/vLLM 原生權重較穩）。屬第三方博客數據、非官方基準，對接 11/22 已報的「Qwen3.8-27B de-throned?」本地標杆之爭。<a href="https://www.mindstudio.ai/blog/inkling-2-mini-vs-qwen-3-8-27b" target="_blank">[文章]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-3">
+  <div class="section-header" onclick="toggleSection('sec-3')">
+    <span class="section-title">無新動態／資料源狀態</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-3-0">
+      <div class="item-header" onclick="toggleItem('item-3-0')">
+        <span class="item-title"><strong>Ilya Sutskever</strong></span><span class="item-summary-text">無本人新動態（搜尋命中皆雜訊：地方圖書館、SpaceX、ESPN、Sky Bet）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Ilya Sutskever</strong> — 無本人新動態（搜尋命中皆雜訊：地方圖書館、SpaceX、ESPN、Sky Bet）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-3-1">
+      <div class="item-header" onclick="toggleItem('item-3-1')">
+        <span class="item-title"><strong>Andrej Karpathy</strong></span><span class="item-summary-text">無本人新動態（命中為 autoresearch 倉庫「10,205 代」自述、LLM Wiki 方法論第三方解讀與 vibe coding 工具比較文，皆屬 11/17–19 已報生態後續）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Andrej Karpathy</strong> — 無本人新動態（命中為 autoresearch 倉庫「10,205 代」自述、LLM Wiki 方法論第三方解讀與 vibe coding 工具比較文，皆屬 11/17–19 已報生態後續）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-3-2">
+      <div class="item-header" onclick="toggleItem('item-3-2')">
+        <span class="item-title"><strong>Kimi（月之暗面）／智譜</strong></span><span class="item-summary-text">無新發布（11/27 technews「轉蒸餾 Google、Meta 模型」為 11/27–28 已報 Reuters 故事的後續轉載；K3、K2.6、Kimi Work 皆舊聞）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Kimi（月之暗面）／智譜</strong> — 無新發布（11/27 technews「轉蒸餾 Google、Meta 模型」為 11/27–28 已報 Reuters 故事的後續轉載；K3、K2.6、Kimi Work 皆舊聞）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-3-3">
+      <div class="item-header" onclick="toggleItem('item-3-3')">
+        <span class="item-title"><strong>阿里通義（Qwen）</strong></span><span class="item-summary-text">無新發布（Qwen3.8-27B likes 升至 21.9k 仍居 HF 榜首、非新發布）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>阿里通義（Qwen）</strong> — 無新發布（Qwen3.8-27B likes 升至 21.9k 仍居 HF 榜首、非新發布）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-3-4">
+      <div class="item-header" onclick="toggleItem('item-3-4')">
+        <span class="item-title"><strong>Thinking Machines</strong></span><span class="item-summary-text">無新版本（Inkling 2 Small 為 11/5 發布、11/12 開源權重，屬本月上半月舊項；Inkling 產品頁現列三款：26.4B/3.4B 激活、594B/17B 激活、975B/41B 激活）；$5B 融資輪（Accel 領投、投前 $40B）仍無公司官宣</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Thinking Machines</strong> — 無新版本（Inkling 2 Small 為 11/5 發布、11/12 開源權重，屬本月上半月舊項；Inkling 產品頁現列三款：26.4B/3.4B 激活、594B/17B 激活、975B/41B 激活）；$5B 融資輪（Accel 領投、投前 $40B）仍無公司官宣。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-3-5">
+      <div class="item-header" onclick="toggleItem('item-3-5')">
+        <span class="item-title"><strong>PrismML</strong></span><span class="item-summary-text">無新版本（「Announcing Bonsai 27B」為 11/20 舊公告；X 上 Ternary Bonsai 8B 經前查為 4 月舊帖；Pymnts「小模型讓銀行數據留本地」為 11/27 第三方盤點、提及 Thinking Machines/PrismML/Sarvam）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>PrismML</strong> — 無新版本（「Announcing Bonsai 27B」為 11/20 舊公告；X 上 Ternary Bonsai 8B 經前查為 4 月舊帖；Pymnts「小模型讓銀行數據留本地」為 11/27 第三方盤點、提及 Thinking Machines/PrismML/Sarvam）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-3-6">
+      <div class="item-header" onclick="toggleItem('item-3-6')">
+        <span class="item-title"><strong>Bolt（v0.dev）</strong></span><span class="item-summary-text">無新版本（命中為 11/12 舊 blog 與 Lovable/Claude Code 第三方比較文）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Bolt（v0.dev）</strong> — 無新版本（命中為 11/12 舊 blog 與 Lovable/Claude Code 第三方比較文）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-3-7">
+      <div class="item-header" onclick="toggleItem('item-3-7')">
+        <span class="item-title"><strong>產品君</strong></span><span class="item-summary-text">無新核心項目（「OpenAI 臨時取消 5 小時限額」經查為 7/12 舊聞、8/25 已恢復；其餘為播客與上半年盤點文）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>產品君</strong> — 無新核心項目（「OpenAI 臨時取消 5 小時限額」經查為 7/12 舊聞、8/25 已恢復；其餘為播客與上半年盤點文）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-3-8">
+      <div class="item-header" onclick="toggleItem('item-3-8')">
+        <span class="item-title"><strong>Unsloth.ai</strong></span><span class="item-summary-text">無新版本（最新 v0.1.925-beta 11/25 已報）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Unsloth.ai</strong> — 無新版本（最新 v0.1.925-beta 11/25 已報）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-3-9">
+      <div class="item-header" onclick="toggleItem('item-3-9')">
+        <span class="item-title"><strong>開源模型榜（HF）</strong></span><span class="item-summary-text">無新上榜（Qwen3.8-Flash-Next 居趨勢榜非新發布；其餘皆舊模型）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>開源模型榜（HF）</strong> — 無新上榜（Qwen3.8-Flash-Next 居趨勢榜非新發布；其餘皆舊模型）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-3-10">
+      <div class="item-header" onclick="toggleItem('item-3-10')">
+        <span class="item-title"><strong>NVIDIA Blog RSS</strong></span><span class="item-summary-text">仍無回應</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>NVIDIA Blog RSS</strong> — 仍無回應。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-3-11">
+      <div class="item-header" onclick="toggleItem('item-3-11')">
+        <span class="item-title"><strong>r/LocalLLaMA</strong></span><span class="item-summary-text">Reddit API 仍無回應；GGUF 惡意程式帖（見社群風潮節）為 SearXNG 補抓</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>r/LocalLLaMA</strong> — Reddit API 仍無回應；GGUF 惡意程式帖（見社群風潮節）為 SearXNG 補抓。</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>由 Hermes Agent 產生</footer>
+<script>
+function toggleSection(id) {
+    var el = document.getElementById(id);
+    el.classList.toggle('collapsed');
+}
+function toggleItem(id) {
+    var el = document.getElementById(id);
+    el.classList.toggle('expanded');
+}
+</script>
+</body>
+</html>
