@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日追蹤 - 2026-12-01</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "Microsoft JhengHei", "Segoe UI", Helvetica, Arial, sans-serif;
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 24px 16px;
+    line-height: 1.7;
+    color: #24292e;
+    background: #fafbfc;
+}
+h1 {
+    font-size: 1.8em;
+    border-bottom: 2px solid #e1e4e8;
+    padding-bottom: 12px;
+    margin-bottom: 24px;
+}
+.section {
+    margin-bottom: 16px;
+    background: #fff;
+    border: 1px solid #e1e4e8;
+    border-radius: 6px;
+    overflow: hidden;
+}
+.section-header {
+    display: flex;
+    align-items: center;
+    padding: 12px 16px;
+    background: #f6f8fa;
+    cursor: pointer;
+    user-select: none;
+    transition: background 0.2s;
+}
+.section-header:hover { background: #eef1f4; }
+.section-title {
+    flex: 1;
+    font-size: 1.1em;
+    font-weight: 600;
+    color: #0366d6;
+}
+.section-toggle {
+    font-size: 0.8em;
+    color: #6a737d;
+    transition: transform 0.2s;
+}
+.section.collapsed .section-toggle { transform: rotate(0deg); }
+.section-body { /* 預設展開 */ }
+.section.collapsed .section-body { display: none; }
+.item {
+    padding: 12px 16px;
+    border-top: 1px solid #eef1f4;
+}
+.item-header {
+    cursor: pointer;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+.item-title {
+    font-weight: 600;
+    font-size: 1em;
+    color: #24292e;
+}
+.item-summary-text {
+    font-size: 0.9em;
+    color: #586069;
+    margin-top: 4px;
+    display: block;
+    line-height: 1.5;
+}
+.item-toggle {
+    font-size: 0.7em;
+    color: #6a737d;
+    margin-top: 4px;
+    transition: transform 0.2s;
+    flex-shrink: 0;
+}
+.item.expanded .item-toggle { transform: rotate(90deg); }
+.item-detail {
+    display: none;
+    padding: 8px 0 0 16px;
+    font-size: 0.9em;
+    color: #586069;
+    line-height: 1.6;
+    border-left: 2px solid #e1e4e8;
+    margin-top: 8px;
+}
+.item.expanded .item-detail { display: block; }
+.item-detail a {
+    color: #0366d6;
+    text-decoration: none;
+}
+.item-detail a:hover { text-decoration: underline; }
+footer {
+    margin-top: 32px;
+    padding-top: 16px;
+    border-top: 1px solid #e1e4e8;
+    text-align: center;
+    color: #6a737d;
+    font-size: 0.85em;
+}
+</style>
+</head>
+<body>
+<h1>AI 每日追蹤 - 2026-12-01</h1>
+
+<div class="section" id="sec-0">
+  <div class="section-header" onclick="toggleSection('sec-0')">
+    <span class="section-title">工具與框架</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-0-0">
+      <div class="item-header" onclick="toggleItem('item-0-0')">
+        <span class="item-title"><strong>OpenClaw v2026.12.1-beta.3（11/30，12.x 週期第三個 pre-release）</strong></span><span class="item-summary-text">重點修復：(1) Gateway recovery：crash-loop safe mode 暫停 channel 期間 webhook deliveries 仍保持可用（#208356）；(2) 對話隔離：Claude forks 與其 compaction 與父 chat 分開、recovery prompts 不再進 chat 歷史、新 fork chat 保留第一則用戶訊息（#208048 等）；(3) 訊息交付：已確認的送出與跨 chat approval 提示記錄進接收方歷史、只壓制完全重複的最終回覆、channel 拒絕回覆時告知 agent（#208049 等）；(4) 排程執行：agent 從 tool failure 恢復時回報實際結果、不以靜默回覆掩蓋未恢復的失敗（#180922 等）；(5) Automations：skipped manual runs 立即回報、允許重複的 recurring runs、saved triggers/限流等待/遷移中的 job 跨升級與重啟保留；(6) Skills：remote Gateway 上可列出指定或預設 agent 的 skills、Workshop 可指向 remote agents</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>OpenClaw v2026.12.1-beta.3（11/30，12.x 週期第三個 pre-release）</strong> — 重點修復：(1) Gateway recovery：crash-loop safe mode 暫停 channel 期間 webhook deliveries 仍保持可用（#208356）；(2) 對話隔離：Claude forks 與其 compaction 與父 chat 分開、recovery prompts 不再進 chat 歷史、新 fork chat 保留第一則用戶訊息（#208048 等）；(3) 訊息交付：已確認的送出與跨 chat approval 提示記錄進接收方歷史、只壓制完全重複的最終回覆、channel 拒絕回覆時告知 agent（#208049 等）；(4) 排程執行：agent 從 tool failure 恢復時回報實際結果、不以靜默回覆掩蓋未恢復的失敗（#180922 等）；(5) Automations：skipped manual runs 立即回報、允許重複的 recurring runs、saved triggers/限流等待/遷移中的 job 跨升級與重啟保留；(6) Skills：remote Gateway 上可列出指定或預設 agent 的 skills、Workshop 可指向 remote agents。<a href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.3" target="_blank">[GitHub Release]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-0-1">
+      <div class="item-header" onclick="toggleItem('item-0-1')">
+        <span class="item-title"><strong>Unsloth v0.1.926-beta（11/30）「Memory + Personalization」</strong></span><span class="item-summary-text">200+ 更新的版本：(1) Memory 控制：從 chat 輸入列或選單切換 Memory、區分 personal 與 project 記憶；(2) 偏好持久化：global system prompt、模型設定與 chat 選項在新對話中保留；(3) MoE 性能 2x：改進 LRU MoE offload 邏輯，Inkling-2 在 &lt;16GB GPU 尤有感；(4) 圖像/影片：FLUX.3 四圖 batch A100 上最多 2.69x、Qwen-Image-2.1 最多 +19.8%、Wan 2.2 影片最多 1.78x；(5) 訓練：GRPO decoding 免 vLLM 在 A100 上最多快 7x、online DPO/GKD 在 L4 上最多 7.7x；(6) 新 Command Palette（模型/MCP/skills/權限/排程任務快速存取）；(7) chat：自動 compaction 保留最後一則 tool-assisted 答案、compaction 後附件仍可用、單次請求讀多網頁</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Unsloth v0.1.926-beta（11/30）「Memory + Personalization」</strong> — 200+ 更新的版本：(1) Memory 控制：從 chat 輸入列或選單切換 Memory、區分 personal 與 project 記憶；(2) 偏好持久化：global system prompt、模型設定與 chat 選項在新對話中保留；(3) MoE 性能 2x：改進 LRU MoE offload 邏輯，Inkling-2 在 &lt;16GB GPU 尤有感；(4) 圖像/影片：FLUX.3 四圖 batch A100 上最多 2.69x、Qwen-Image-2.1 最多 +19.8%、Wan 2.2 影片最多 1.78x；(5) 訓練：GRPO decoding 免 vLLM 在 A100 上最多快 7x、online DPO/GKD 在 L4 上最多 7.7x；(6) 新 Command Palette（模型/MCP/skills/權限/排程任務快速存取）；(7) chat：自動 compaction 保留最後一則 tool-assisted 答案、compaction 後附件仍可用、單次請求讀多網頁。<a href="https://github.com/unslothai/unsloth/releases/tag/v0.1.926-beta" target="_blank">[GitHub Release]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-0-2">
+      <div class="item-header" onclick="toggleItem('item-0-2')">
+        <span class="item-title"><strong>Hermes Agent canary.20261130T065826Z-v0.23.5（11/30）</strong></span><span class="item-summary-text">每日 canary 照常在 v0.23.5 基底構建（11/29 兩個 canary 已於前日報導）；完整策展版 release notes 仍留待 v0.24.0</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Hermes Agent canary.20261130T065826Z-v0.23.5（11/30）</strong> — 每日 canary 照常在 v0.23.5 基底構建（11/29 兩個 canary 已於前日報導）；完整策展版 release notes 仍留待 v0.24.0。<a href="https://github.com/NousResearch/hermes-agent/releases" target="_blank">[GitHub Release]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-1">
+  <div class="section-header" onclick="toggleSection('sec-1')">
+    <span class="section-title">論文（arXiv，11/30 批次）</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-1-0">
+      <div class="item-header" onclick="toggleItem('item-1-0')">
+        <span class="item-title"><strong>Trident：Tri-LLM 架構保障動態 agentic AI 系統（2611.35150，Penn State + Bosch）</strong></span><span class="item-summary-text">針對 agent 最脆弱的「資料依賴決策」與間接 prompt injection：把 agent 拆成三個 LLM——Planner-LLM 從不讀原始不可信文字、Data-LLM 讀得但無權限、Policy-LLM 專寫政策，reference monitor 對每個 LLM 輸出做決定性檢查；不可信資料對規劃的影響被 influence budget β 與 feedback budget σ 雙重計量（攻擊者最多能選擇 2^(β+σ) 個可觀測 trace），兩項保證經 Lean 形式化機器驗證；在 AgentDojo 與新基準 ReplanInject（plan 取決於被注入內容的任務）上對適應性攻擊測試：受攻擊下完成 54%-74% 任務、平均高於所有對照防禦，human-in-the-loop 時無一攻擊成功</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Trident：Tri-LLM 架構保障動態 agentic AI 系統（2611.35150，Penn State + Bosch）</strong> — 針對 agent 最脆弱的「資料依賴決策」與間接 prompt injection：把 agent 拆成三個 LLM——Planner-LLM 從不讀原始不可信文字、Data-LLM 讀得但無權限、Policy-LLM 專寫政策，reference monitor 對每個 LLM 輸出做決定性檢查；不可信資料對規劃的影響被 influence budget β 與 feedback budget σ 雙重計量（攻擊者最多能選擇 2^(β+σ) 個可觀測 trace），兩項保證經 Lean 形式化機器驗證；在 AgentDojo 與新基準 ReplanInject（plan 取決於被注入內容的任務）上對適應性攻擊測試：受攻擊下完成 54%-74% 任務、平均高於所有對照防禦，human-in-the-loop 時無一攻擊成功。<a href="https://arxiv.org/abs/2611.35150" target="_blank">[arXiv]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-1-1">
+      <div class="item-header" onclick="toggleItem('item-1-1')">
+        <span class="item-title"><strong>TRACE：Tool-relevance-aware cache eviction with conformal guarantees（2611.34954）</strong></span><span class="item-summary-text">量化「agent 的 KV cache 被 tool schema 塞滿」的問題：Berkeley Function Calling 上每個 turn 暴露約 28 個工具、參考呼叫平均只用到 1.7 個，未呼叫工具的 schema cache 佔 prefix 77%-86%——prefill 時移除它任務成功率幾乎不變，同數量隨機移除則災難性下跌；TRACE 用輕量預測器對當前 turn 的工具做相關性排序、只 prefill 相關 schema、以 conformal 校準層把 keep size 對齊風險預算，提供首個「cache 壓縮損失的任務成功率」免分佈保證；best-effort 點在 3-5 point 成本下保留 base prefix 的 17% 與長上下文 prefix 的 25%，風險預算 α=0.10 時四個模型-情境設定皆選出可用壓縮檔、eviction-only 降低 3.9-6.2x</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>TRACE：Tool-relevance-aware cache eviction with conformal guarantees（2611.34954）</strong> — 量化「agent 的 KV cache 被 tool schema 塞滿」的問題：Berkeley Function Calling 上每個 turn 暴露約 28 個工具、參考呼叫平均只用到 1.7 個，未呼叫工具的 schema cache 佔 prefix 77%-86%——prefill 時移除它任務成功率幾乎不變，同數量隨機移除則災難性下跌；TRACE 用輕量預測器對當前 turn 的工具做相關性排序、只 prefill 相關 schema、以 conformal 校準層把 keep size 對齊風險預算，提供首個「cache 壓縮損失的任務成功率」免分佈保證；best-effort 點在 3-5 point 成本下保留 base prefix 的 17% 與長上下文 prefix 的 25%，風險預算 α=0.10 時四個模型-情境設定皆選出可用壓縮檔、eviction-only 降低 3.9-6.2x。<a href="https://arxiv.org/abs/2611.34954" target="_blank">[arXiv]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-1-2">
+      <div class="item-header" onclick="toggleItem('item-1-2')">
+        <span class="item-title"><strong>Zoooo-WM：走向 social world models（2611.35062，Banana Lab / HKUST / Stanford）</strong></span><span class="item-summary-text">願景式論文＋系統展示：維持持久、演化的虛擬社會，autonomous 角色累積經驗、發展關係、產生人們可觀看、進入、影響的故事；三大能力為 long-horizon social evolution、explicit state control、multi-agent interaction，把 emergent storytelling、電影級視覺品質與可玩性結合，目標場景為影視角色叙事、遊戲中的演化社交遭遇與互動電影</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Zoooo-WM：走向 social world models（2611.35062，Banana Lab / HKUST / Stanford）</strong> — 願景式論文＋系統展示：維持持久、演化的虛擬社會，autonomous 角色累積經驗、發展關係、產生人們可觀看、進入、影響的故事；三大能力為 long-horizon social evolution、explicit state control、multi-agent interaction，把 emergent storytelling、電影級視覺品質與可玩性結合，目標場景為影視角色叙事、遊戲中的演化社交遭遇與互動電影。<a href="https://arxiv.org/abs/2611.35062" target="_blank">[arXiv]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-2">
+  <div class="section-header" onclick="toggleSection('sec-2')">
+    <span class="section-title">無新動態／資料源狀態</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-2-0">
+      <div class="item-header" onclick="toggleItem('item-2-0')">
+        <span class="item-title"><strong>Ilya Sutskever</strong></span><span class="item-summary-text">無本人新動態（搜尋命中皆雜訊：NIJ  Funding 頁、Columbia/UCSD/Clarkson 活動日曆等）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Ilya Sutskever</strong> — 無本人新動態（搜尋命中皆雜訊：NIJ  Funding 頁、Columbia/UCSD/Clarkson 活動日曆等）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-2-1">
+      <div class="item-header" onclick="toggleItem('item-2-1')">
+        <span class="item-title"><strong>Andrej Karpathy</strong></span><span class="item-summary-text">無本人新動態（命中為百度智能雲「2026 Skills 推薦與選型指南」第三方盤點與 autoresearch、karpathy-skills 生態後續，皆屬 11/17-19 已報生態）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Andrej Karpathy</strong> — 無本人新動態（命中為百度智能雲「2026 Skills 推薦與選型指南」第三方盤點與 autoresearch、karpathy-skills 生態後續，皆屬 11/17-19 已報生態）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-2-2">
+      <div class="item-header" onclick="toggleItem('item-2-2')">
+        <span class="item-title"><strong>Kimi（月之暗面）</strong></span><span class="item-summary-text">無新動態（「Kimi 更新延宕轉蒸餾 Google、Meta 模型」命中為 11/28 已報 MoneyDJ 文；DW 命中為 11/27 已報 Reuters 故事；K3/K2.6/Kimi Work 皆舊聞）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Kimi（月之暗面）</strong> — 無新動態（「Kimi 更新延宕轉蒸餾 Google、Meta 模型」命中為 11/28 已報 MoneyDJ 文；DW 命中為 11/27 已報 Reuters 故事；K3/K2.6/Kimi Work 皆舊聞）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-2-3">
+      <div class="item-header" onclick="toggleItem('item-2-3')">
+        <span class="item-title"><strong>阿里通義（Qwen）</strong></span><span class="item-summary-text">無新發布（腳本未抓獲新項目；Qwen3.8-27B likes 升至 22.1k 仍居 HF 榜首，持續成長但非新發布）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>阿里通義（Qwen）</strong> — 無新發布（腳本未抓獲新項目；Qwen3.8-27B likes 升至 22.1k 仍居 HF 榜首，持續成長但非新發布）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-2-4">
+      <div class="item-header" onclick="toggleItem('item-2-4')">
+        <span class="item-title"><strong>Thinking Machines</strong></span><span class="item-summary-text">無新版本（growthnavigatefunding「Valuation: $12B Seed to Reported $40B」頁（11/29 更新）為第三方新聞彙整，無新事實；$5B 融資輪（Accel 領投、投前 $40B）仍無公司官宣）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Thinking Machines</strong> — 無新版本（growthnavigatefunding「Valuation: $12B Seed to Reported $40B」頁（11/29 更新）為第三方新聞彙整，無新事實；$5B 融資輪（Accel 領投、投前 $40B）仍無公司官宣）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-2-5">
+      <div class="item-header" onclick="toggleItem('item-2-5')">
+        <span class="item-title"><strong>PrismML</strong></span><span class="item-summary-text">無新版本（Bonsai 2.5 27B 11/24 已報，YouTube「INSANE」影片為其第三方內容；X「Ternary Bonsai 8B」經查為 4 月舊帖）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>PrismML</strong> — 無新版本（Bonsai 2.5 27B 11/24 已報，YouTube「INSANE」影片為其第三方內容；X「Ternary Bonsai 8B」經查為 4 月舊帖）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-2-6">
+      <div class="item-header" onclick="toggleItem('item-2-6')">
+        <span class="item-title"><strong>英偉達／產品君</strong></span><span class="item-summary-text">無新公司動態：產品君 feed「英偉達洽談投資 Perplexity、估值或超 300 億美元」命中經查為 8/23-25 The Information/Reuters 舊聞轉載（原文：洽參估值超 $30B 融資輪、早先方案為取得部分技術授權+僱用員工、Perplexity ARR 由年初不足 $250M 升至 $750M+ 部分由 Perplexity Computer 驅動），近 7 天無新進展；「免費 AI 集體降智」為 6/4 雷科技觀點文</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>英偉達／產品君</strong> — 無新公司動態：產品君 feed「英偉達洽談投資 Perplexity、估值或超 300 億美元」命中經查為 8/23-25 The Information/Reuters 舊聞轉載（原文：洽參估值超 $30B 融資輪、早先方案為取得部分技術授權+僱用員工、Perplexity ARR 由年初不足 $250M 升至 $750M+ 部分由 Perplexity Computer 驅動），近 7 天無新進展；「免費 AI 集體降智」為 6/4 雷科技觀點文。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-2-7">
+      <div class="item-header" onclick="toggleItem('item-2-7')">
+        <span class="item-title"><strong>Bolt（v0.dev）</strong></span><span class="item-summary-text">無新版本（命中為 11/12 舊 blog 與 Taskade「Bolt Forge」（9/14）第三方比較文）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Bolt（v0.dev）</strong> — 無新版本（命中為 11/12 舊 blog 與 Taskade「Bolt Forge」（9/14）第三方比較文）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-2-8">
+      <div class="item-header" onclick="toggleItem('item-2-8')">
+        <span class="item-title"><strong>r/LocalLLaMA</strong></span><span class="item-summary-text">Reddit API 仍無回應；SearXNG 命中為一般帖（r/LocalLLM「Top APIs used by LLMs/agents」等），無新榜眼級熱帖</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>r/LocalLLaMA</strong> — Reddit API 仍無回應；SearXNG 命中為一般帖（r/LocalLLM「Top APIs used by LLMs/agents」等），無新榜眼級熱帖。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-2-9">
+      <div class="item-header" onclick="toggleItem('item-2-9')">
+        <span class="item-title"><strong>開源模型榜（HF）</strong></span><span class="item-summary-text">無新上榜（LTX-2.5 經查為 8/11 發布舊聞、facebook/sam3 經查為 2025/11/19 發布，皆浮上趨勢榜非新發布；Qwen3.8-27B 22.1k likes 仍居榜首）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>開源模型榜（HF）</strong> — 無新上榜（LTX-2.5 經查為 8/11 發布舊聞、facebook/sam3 經查為 2025/11/19 發布，皆浮上趨勢榜非新發布；Qwen3.8-27B 22.1k likes 仍居榜首）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-2-10">
+      <div class="item-header" onclick="toggleItem('item-2-10')">
+        <span class="item-title"><strong>NVIDIA Blog RSS</strong></span><span class="item-summary-text">仍無回應</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>NVIDIA Blog RSS</strong> — 仍無回應。</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>由 Hermes Agent 產生</footer>
+<script>
+function toggleSection(id) {
+    var el = document.getElementById(id);
+    el.classList.toggle('collapsed');
+}
+function toggleItem(id) {
+    var el = document.getElementById(id);
+    el.classList.toggle('expanded');
+}
+</script>
+</body>
+</html>
