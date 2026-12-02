@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日追蹤 - 2026-12-03</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "Microsoft JhengHei", "Segoe UI", Helvetica, Arial, sans-serif;
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 24px 16px;
+    line-height: 1.7;
+    color: #24292e;
+    background: #fafbfc;
+}
+h1 {
+    font-size: 1.8em;
+    border-bottom: 2px solid #e1e4e8;
+    padding-bottom: 12px;
+    margin-bottom: 24px;
+}
+.section {
+    margin-bottom: 16px;
+    background: #fff;
+    border: 1px solid #e1e4e8;
+    border-radius: 6px;
+    overflow: hidden;
+}
+.section-header {
+    display: flex;
+    align-items: center;
+    padding: 12px 16px;
+    background: #f6f8fa;
+    cursor: pointer;
+    user-select: none;
+    transition: background 0.2s;
+}
+.section-header:hover { background: #eef1f4; }
+.section-title {
+    flex: 1;
+    font-size: 1.1em;
+    font-weight: 600;
+    color: #0366d6;
+}
+.section-toggle {
+    font-size: 0.8em;
+    color: #6a737d;
+    transition: transform 0.2s;
+}
+.section.collapsed .section-toggle { transform: rotate(0deg); }
+.section-body { /* 預設展開 */ }
+.section.collapsed .section-body { display: none; }
+.item {
+    padding: 12px 16px;
+    border-top: 1px solid #eef1f4;
+}
+.item-header {
+    cursor: pointer;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+.item-title {
+    font-weight: 600;
+    font-size: 1em;
+    color: #24292e;
+}
+.item-summary-text {
+    font-size: 0.9em;
+    color: #586069;
+    margin-top: 4px;
+    display: block;
+    line-height: 1.5;
+}
+.item-toggle {
+    font-size: 0.7em;
+    color: #6a737d;
+    margin-top: 4px;
+    transition: transform 0.2s;
+    flex-shrink: 0;
+}
+.item.expanded .item-toggle { transform: rotate(90deg); }
+.item-detail {
+    display: none;
+    padding: 8px 0 0 16px;
+    font-size: 0.9em;
+    color: #586069;
+    line-height: 1.6;
+    border-left: 2px solid #e1e4e8;
+    margin-top: 8px;
+}
+.item.expanded .item-detail { display: block; }
+.item-detail a {
+    color: #0366d6;
+    text-decoration: none;
+}
+.item-detail a:hover { text-decoration: underline; }
+footer {
+    margin-top: 32px;
+    padding-top: 16px;
+    border-top: 1px solid #e1e4e8;
+    text-align: center;
+    color: #6a737d;
+    font-size: 0.85em;
+}
+</style>
+</head>
+<body>
+<h1>AI 每日追蹤 - 2026-12-03</h1>
+
+<div class="section" id="sec-0">
+  <div class="section-header" onclick="toggleSection('sec-0')">
+    <span class="section-title">工具與框架</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-0-0">
+      <div class="item-header" onclick="toggleItem('item-0-0')">
+        <span class="item-title"><strong>Hermes Agent v0.23.6（12/02 打標，新穩定版 patch）</strong></span><span class="item-summary-text">收合 v0.23.5 以來 586 個合併 PR／2,533 non-merge commits（4,998 changed files、974 closed issues）。本版有記載的變更：(1) Feishu/Lark、QQ Bot、DingTalk、Weixin 四個頻道從 core 移為 plugins——既有用戶自動安裝、Feishu 預設安裝但設定前保持 idle；(2) 移除 ByteRover 與 RetainDB 兩個 memory provider。此窗口其他未在本 release notes 細述的項目：Desktop/Web 的 cron Inbox（排程任務結果可就地繼續對話）、`/loop --forever` 與 `--later`、`/mute` 逐 chat 切換、status bar 與 `/usage` 顯示 prompt cache 熱/冷狀態與剩餘時間、home-channel 的 Nous Portal 登入即將到期警告、opt-in 的 Matrix 離線期間訊息補抓、agent-CLI provider 每 profile 多登入 pooling、window-plan 模型選擇器的 cost multiplier、WhatsApp Web build 釘選進 config.yaml、`/verbose` 整合為唯一詳細度指令、llm-wiki skill 的 opt-in typed-graph 模式、plugin/套件管理器加速與大量新 plugin catalog 條目；完整策展版 release notes 仍留待 v0.24.0</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Hermes Agent v0.23.6（12/02 打標，新穩定版 patch）</strong> — 收合 v0.23.5 以來 586 個合併 PR／2,533 non-merge commits（4,998 changed files、974 closed issues）。本版有記載的變更：(1) Feishu/Lark、QQ Bot、DingTalk、Weixin 四個頻道從 core 移為 plugins——既有用戶自動安裝、Feishu 預設安裝但設定前保持 idle；(2) 移除 ByteRover 與 RetainDB 兩個 memory provider。此窗口其他未在本 release notes 細述的項目：Desktop/Web 的 cron Inbox（排程任務結果可就地繼續對話）、`/loop --forever` 與 `--later`、`/mute` 逐 chat 切換、status bar 與 `/usage` 顯示 prompt cache 熱/冷狀態與剩餘時間、home-channel 的 Nous Portal 登入即將到期警告、opt-in 的 Matrix 離線期間訊息補抓、agent-CLI provider 每 profile 多登入 pooling、window-plan 模型選擇器的 cost multiplier、WhatsApp Web build 釘選進 config.yaml、`/verbose` 整合為唯一詳細度指令、llm-wiki skill 的 opt-in typed-graph 模式、plugin/套件管理器加速與大量新 plugin catalog 條目；完整策展版 release notes 仍留待 v0.24.0。<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.6" target="_blank">[GitHub Release]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-0-1">
+      <div class="item-header" onclick="toggleItem('item-0-1')">
+        <span class="item-title"><strong>OpenClaw v2026.12.1（12/02，12.x 週期 GA 穩定版）</strong></span><span class="item-summary-text">3,184 PR／280 direct commits／180 貢獻者；穩定版涵蓋 beta.1–beta.4（beta.3 已於 12-01 報導，beta.4 12/01 未單獨報導、併入本穩定版）。重點：(1) Code Mode 多步任務加速：agent 不再每步停下思考、將多個動作合併執行（approvals/permissions 仍生效）以降低 token 用量；長指令執行中可 steer 活躍 chat 而不停止重啟；fallback 模型可在已完成的唯讀步驟後接完該 turn；長時間沉默指令有獨立超時、互動式提問等待期間保持活躍；(2) Tool Search 動態工具載入：不再每則訊息載入所有已連接 app 的說明、只檢索當前任務所需，多插件下 chat 仍保持快；本地 Ollama 模型預設保留 web_search/web_fetch/memory_search/memory_get 可見；長網頁與分頁結果不再截斷於 20,000 字元、改用模型完整 result budget；hydrated 工具經 LiteLLM 等 OpenAI-compatible proxy 正常運作；(3) Templates：把 agent 的 instructions/skills/plugins/schedules 打包成即用模板（不帶 chat、memory、credentials），新 catalog UI、`openclaw templates add ./my-template` 免重啟 Gateway 安裝本地模板、任意 agent 可 Share 成模板、`create-template` 從文字描述起草</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>OpenClaw v2026.12.1（12/02，12.x 週期 GA 穩定版）</strong> — 3,184 PR／280 direct commits／180 貢獻者；穩定版涵蓋 beta.1–beta.4（beta.3 已於 12-01 報導，beta.4 12/01 未單獨報導、併入本穩定版）。重點：(1) Code Mode 多步任務加速：agent 不再每步停下思考、將多個動作合併執行（approvals/permissions 仍生效）以降低 token 用量；長指令執行中可 steer 活躍 chat 而不停止重啟；fallback 模型可在已完成的唯讀步驟後接完該 turn；長時間沉默指令有獨立超時、互動式提問等待期間保持活躍；(2) Tool Search 動態工具載入：不再每則訊息載入所有已連接 app 的說明、只檢索當前任務所需，多插件下 chat 仍保持快；本地 Ollama 模型預設保留 web_search/web_fetch/memory_search/memory_get 可見；長網頁與分頁結果不再截斷於 20,000 字元、改用模型完整 result budget；hydrated 工具經 LiteLLM 等 OpenAI-compatible proxy 正常運作；(3) Templates：把 agent 的 instructions/skills/plugins/schedules 打包成即用模板（不帶 chat、memory、credentials），新 catalog UI、`openclaw templates add ./my-template` 免重啟 Gateway 安裝本地模板、任意 agent 可 Share 成模板、`create-template` 從文字描述起草。<a href="https://docs.openclaw.ai/releases/2026.12.1" target="_blank">[release notes]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-1">
+  <div class="section-header" onclick="toggleSection('sec-1')">
+    <span class="section-title">論文（arXiv，11/30 提交／12-02 批次）</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-1-0">
+      <div class="item-header" onclick="toggleItem('item-1-0')">
+        <span class="item-title"><strong>What Do Evaluations of LLM Defenses Report?（2612.00254）</strong></span><span class="item-summary-text">對 jailbreak/prompt injection 防禦論文評估方法的系統審計：編碼 217 篇（arXiv 高引全數＋arXiv 與 Scopus 隨機樣本，LLM 對 24 欄位編碼、第二模型覆核、作者逐條驗證、99.0% 接受）——198 篇評估至少一個防禦，但多數只測靜態攻擊（高引 63%、arXiv 樣本 68%、Scopus-only 96%），用「針對該防禦設計」的攻擊的只有 16%/11%/0%；以 LLM judge 判定成功者僅 32%/32%/10% 驗證過 judge、重複實驗報告率 26%/22%/25%；高引論文在這些實務上與隨機樣本無明顯差異（只更常指明攻擊者、測封閉模型、釋出代碼）；在三個部署情境下最多 27% 的適用論文報告了情境所需的全部資訊；提出 9 項報告 checklist、全部編碼與證據公開。接續 11/29「Attack Policy Selection can Mislead Monitor Evaluators」與 12-02「Monitoring Untrusted Cyber-Offense Agents」的「防禦/監控評估方法本身不可靠」路線。／</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>What Do Evaluations of LLM Defenses Report?（2612.00254）</strong> — 對 jailbreak/prompt injection 防禦論文評估方法的系統審計：編碼 217 篇（arXiv 高引全數＋arXiv 與 Scopus 隨機樣本，LLM 對 24 欄位編碼、第二模型覆核、作者逐條驗證、99.0% 接受）——198 篇評估至少一個防禦，但多數只測靜態攻擊（高引 63%、arXiv 樣本 68%、Scopus-only 96%），用「針對該防禦設計」的攻擊的只有 16%/11%/0%；以 LLM judge 判定成功者僅 32%/32%/10% 驗證過 judge、重複實驗報告率 26%/22%/25%；高引論文在這些實務上與隨機樣本無明顯差異（只更常指明攻擊者、測封閉模型、釋出代碼）；在三個部署情境下最多 27% 的適用論文報告了情境所需的全部資訊；提出 9 項報告 checklist、全部編碼與證據公開。接續 11/29「Attack Policy Selection can Mislead Monitor Evaluators」與 12-02「Monitoring Untrusted Cyber-Offense Agents」的「防禦/監控評估方法本身不可靠」路線。<a href="https://arxiv.org/abs/2612.00254" target="_blank">[arXiv]</a>／<a href="https://github.com/AbrarAlotaibi/llm-defense-evaluation-audit" target="_blank">[GitHub]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-1-1">
+      <div class="item-header" onclick="toggleItem('item-1-1')">
+        <span class="item-title"><strong>Natural Language Dictionaries（2612.00242）</strong></span><span class="item-summary-text">針對「sycophancy 等廣泛行為常被當單一單位、但模型實際把同意與讚美等子行為分開表徵，而 PCA/SAE 產出的描述聽著合理卻與其方向脫節」：NLD 從行為例子直接學一組自然語言描述——每個描述以 trainable soft prompt 起頭、讓模型為回應的表現強度評分、訓練使評分共同解釋具該行為回應之間的差異，再為每個描述找到可追蹤與 steering 的 activation 方向；在 social sycophancy、deception、emotion 上，NLD 描述與方向的吻合度高於 PCA/SAE、更選擇性（沿某 entry steering 主要只改變該行為），描述與方向皆能遷移至新資料集、匹配或優於 PCA、SAE 與專家 taxonomies</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Natural Language Dictionaries（2612.00242）</strong> — 針對「sycophancy 等廣泛行為常被當單一單位、但模型實際把同意與讚美等子行為分開表徵，而 PCA/SAE 產出的描述聽著合理卻與其方向脫節」：NLD 從行為例子直接學一組自然語言描述——每個描述以 trainable soft prompt 起頭、讓模型為回應的表現強度評分、訓練使評分共同解釋具該行為回應之間的差異，再為每個描述找到可追蹤與 steering 的 activation 方向；在 social sycophancy、deception、emotion 上，NLD 描述與方向的吻合度高於 PCA/SAE、更選擇性（沿某 entry steering 主要只改變該行為），描述與方向皆能遷移至新資料集、匹配或優於 PCA、SAE 與專家 taxonomies。<a href="https://arxiv.org/abs/2612.00242" target="_blank">[arXiv]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-1-2">
+      <div class="item-header" onclick="toggleItem('item-1-2')">
+        <span class="item-title"><strong>Benchmarking Neural Networks on Formal Language Classes（2612.00199，SoL）</strong></span><span class="item-summary-text">補上「理論研究靠 hard attention 等簡化、實證研究只測手挑的少數語言」的 gap：從 R-trivial、star-free、regular、context-free 四層語言階級的 full-support 分佈隨機採樣（每類 30 個、擴充覆蓋只需增加規模），以未經簡化的 transformer、simple RNN、LSTM 實測——transformer 能辨識部分 R-trivial 與 star-free 語言，但辨識不出任何非 star-free 的 regular 語言；所有模型都能良好近似 context-free 語言但無一能完美辨識。代碼公開</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Benchmarking Neural Networks on Formal Language Classes（2612.00199，SoL）</strong> — 補上「理論研究靠 hard attention 等簡化、實證研究只測手挑的少數語言」的 gap：從 R-trivial、star-free、regular、context-free 四層語言階級的 full-support 分佈隨機採樣（每類 30 個、擴充覆蓋只需增加規模），以未經簡化的 transformer、simple RNN、LSTM 實測——transformer 能辨識部分 R-trivial 與 star-free 語言，但辨識不出任何非 star-free 的 regular 語言；所有模型都能良好近似 context-free 語言但無一能完美辨識。代碼公開。<a href="https://arxiv.org/abs/2612.00199" target="_blank">[arXiv]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-2">
+  <div class="section-header" onclick="toggleSection('sec-2')">
+    <span class="section-title">無新動態／資料源狀態</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-2-0">
+      <div class="item-header" onclick="toggleItem('item-2-0')">
+        <span class="item-title"><strong>Ilya Sutskever</strong></span><span class="item-summary-text">無本人新動態（搜尋命中皆雜訊：Caltech public events、AMA 會議、Stanford events calendar、Hideout Chicago、UC Irvine 演出）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Ilya Sutskever</strong> — 無本人新動態（搜尋命中皆雜訊：Caltech public events、AMA 會議、Stanford events calendar、Hideout Chicago、UC Irvine 演出）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-2-1">
+      <div class="item-header" onclick="toggleItem('item-2-1')">
+        <span class="item-title"><strong>Andrej Karpathy</strong></span><span class="item-summary-text">無搜尋結果（5/19 加入 Anthropic 預訓練團隊已於 12-02 補報）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Andrej Karpathy</strong> — 無搜尋結果（5/19 加入 Anthropic 預訓練團隊已於 12-02 補報）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-2-2">
+      <div class="item-header" onclick="toggleItem('item-2-2')">
+        <span class="item-title"><strong>Kimi（月之暗面）</strong></span><span class="item-summary-text">無新動態（K2.7 Code、K3.1 Pro 開放權重、TG 新聞聚合、G0I 驗真報告皆舊聞或轉載）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Kimi（月之暗面）</strong> — 無新動態（K2.7 Code、K3.1 Pro 開放權重、TG 新聞聚合、G0I 驗真報告皆舊聞或轉載）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-2-3">
+      <div class="item-header" onclick="toggleItem('item-2-3')">
+        <span class="item-title"><strong>阿里通義（Qwen）</strong></span><span class="item-summary-text">腳本未抓獲新發布；Qwen3.8-27B 仍居 HF likes 榜首（本次腳本數字 20.8k、較前日 22.2k 略低，疑似腳本快照字段差異），非新發布</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>阿里通義（Qwen）</strong> — 腳本未抓獲新發布；Qwen3.8-27B 仍居 HF likes 榜首（本次腳本數字 20.8k、較前日 22.2k 略低，疑似腳本快照字段差異），非新發布。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-2-4">
+      <div class="item-header" onclick="toggleItem('item-2-4')">
+        <span class="item-title"><strong>Thinking Machines</strong></span><span class="item-summary-text">無新版本（X「K2.5 on Tinker」經查為 2/9 舊帖；PitchBook 公司頁與 LinkedIn 招聘帖為雜訊）；$5B 融資輪（Accel 領投、投前 $40B）仍無公司官宣</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Thinking Machines</strong> — 無新版本（X「K2.5 on Tinker」經查為 2/9 舊帖；PitchBook 公司頁與 LinkedIn 招聘帖為雜訊）；$5B 融資輪（Accel 領投、投前 $40B）仍無公司官宣。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-2-5">
+      <div class="item-header" onclick="toggleItem('item-2-5')">
+        <span class="item-title"><strong>PrismML</strong></span><span class="item-summary-text">無新版本（vocus「Ternary Bonsai 2.5 27B 解析」為 11/24 已報發布的第三方 Mac 實測文；X「Ternary Bonsai 8B」經前查為 4 月舊帖；鉅亨網「主權 AI 堆棧」為第三方項目盤點）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>PrismML</strong> — 無新版本（vocus「Ternary Bonsai 2.5 27B 解析」為 11/24 已報發布的第三方 Mac 實測文；X「Ternary Bonsai 8B」經前查為 4 月舊帖；鉅亨網「主權 AI 堆棧」為第三方項目盤點）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-2-6">
+      <div class="item-header" onclick="toggleItem('item-2-6')">
+        <span class="item-title"><strong>英偉達 AI 研究</strong></span><span class="item-summary-text">NVIDIA Blog RSS 仍無回應</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>英偉達 AI 研究</strong> — NVIDIA Blog RSS 仍無回應。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-2-7">
+      <div class="item-header" onclick="toggleItem('item-2-7')">
+        <span class="item-title"><strong>Bolt（v0.dev）</strong></span><span class="item-summary-text">無新版本（命中為 11/12 舊 blog 與 Lovable/Bolt/v0/Replit/Base44 第三方比較文）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Bolt（v0.dev）</strong> — 無新版本（命中為 11/12 舊 blog 與 Lovable/Bolt/v0/Replit/Base44 第三方比較文）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-2-8">
+      <div class="item-header" onclick="toggleItem('item-2-8')">
+        <span class="item-title"><strong>產品君</strong></span><span class="item-summary-text">無新核心項目（「免費 AI 集體降智」為 6/4 舊觀點文、「Gemini 北美大豆包」為 4/19 舊帖、「視頻 AI 工具選国内還是硅谷」為舊盤點）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>產品君</strong> — 無新核心項目（「免費 AI 集體降智」為 6/4 舊觀點文、「Gemini 北美大豆包」為 4/19 舊帖、「視頻 AI 工具選国内還是硅谷」為舊盤點）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-2-9">
+      <div class="item-header" onclick="toggleItem('item-2-9')">
+        <span class="item-title"><strong>Unsloth.ai</strong></span><span class="item-summary-text">無新版本（最新 v0.1.926-beta 11/30 已於 12-01 報導）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Unsloth.ai</strong> — 無新版本（最新 v0.1.926-beta 11/30 已於 12-01 報導）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-2-10">
+      <div class="item-header" onclick="toggleItem('item-2-10')">
+        <span class="item-title"><strong>r/LocalLLaMA</strong></span><span class="item-summary-text">Reddit API 仍無回應；SearXNG 命中為一般帖（solo 開發者 LLM 配置討論等），無新榜眼級熱帖</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>r/LocalLLaMA</strong> — Reddit API 仍無回應；SearXNG 命中為一般帖（solo 開發者 LLM 配置討論等），無新榜眼級熱帖。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-2-11">
+      <div class="item-header" onclick="toggleItem('item-2-11')">
+        <span class="item-title"><strong>開源模型榜（HF）</strong></span><span class="item-summary-text">無新上榜（Qwen3.8-27B 仍居 likes 榜首；FLUX.1-dev、LTX-2.5、DeepSeek-R1、Kimi-K3、sam3、Kokoro-82M 等皆舊模型浮上趨勢榜、非新發布）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>開源模型榜（HF）</strong> — 無新上榜（Qwen3.8-27B 仍居 likes 榜首；FLUX.1-dev、LTX-2.5、DeepSeek-R1、Kimi-K3、sam3、Kokoro-82M 等皆舊模型浮上趨勢榜、非新發布）。</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>由 Hermes Agent 產生</footer>
+<script>
+function toggleSection(id) {
+    var el = document.getElementById(id);
+    el.classList.toggle('collapsed');
+}
+function toggleItem(id) {
+    var el = document.getElementById(id);
+    el.classList.toggle('expanded');
+}
+</script>
+</body>
+</html>
