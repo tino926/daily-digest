@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日追蹤 - 2026-12-04</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "Microsoft JhengHei", "Segoe UI", Helvetica, Arial, sans-serif;
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 24px 16px;
+    line-height: 1.7;
+    color: #24292e;
+    background: #fafbfc;
+}
+h1 {
+    font-size: 1.8em;
+    border-bottom: 2px solid #e1e4e8;
+    padding-bottom: 12px;
+    margin-bottom: 24px;
+}
+.section {
+    margin-bottom: 16px;
+    background: #fff;
+    border: 1px solid #e1e4e8;
+    border-radius: 6px;
+    overflow: hidden;
+}
+.section-header {
+    display: flex;
+    align-items: center;
+    padding: 12px 16px;
+    background: #f6f8fa;
+    cursor: pointer;
+    user-select: none;
+    transition: background 0.2s;
+}
+.section-header:hover { background: #eef1f4; }
+.section-title {
+    flex: 1;
+    font-size: 1.1em;
+    font-weight: 600;
+    color: #0366d6;
+}
+.section-toggle {
+    font-size: 0.8em;
+    color: #6a737d;
+    transition: transform 0.2s;
+}
+.section.collapsed .section-toggle { transform: rotate(0deg); }
+.section-body { /* 預設展開 */ }
+.section.collapsed .section-body { display: none; }
+.item {
+    padding: 12px 16px;
+    border-top: 1px solid #eef1f4;
+}
+.item-header {
+    cursor: pointer;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+.item-title {
+    font-weight: 600;
+    font-size: 1em;
+    color: #24292e;
+}
+.item-summary-text {
+    font-size: 0.9em;
+    color: #586069;
+    margin-top: 4px;
+    display: block;
+    line-height: 1.5;
+}
+.item-toggle {
+    font-size: 0.7em;
+    color: #6a737d;
+    margin-top: 4px;
+    transition: transform 0.2s;
+    flex-shrink: 0;
+}
+.item.expanded .item-toggle { transform: rotate(90deg); }
+.item-detail {
+    display: none;
+    padding: 8px 0 0 16px;
+    font-size: 0.9em;
+    color: #586069;
+    line-height: 1.6;
+    border-left: 2px solid #e1e4e8;
+    margin-top: 8px;
+}
+.item.expanded .item-detail { display: block; }
+.item-detail a {
+    color: #0366d6;
+    text-decoration: none;
+}
+.item-detail a:hover { text-decoration: underline; }
+footer {
+    margin-top: 32px;
+    padding-top: 16px;
+    border-top: 1px solid #e1e4e8;
+    text-align: center;
+    color: #6a737d;
+    font-size: 0.85em;
+}
+</style>
+</head>
+<body>
+<h1>AI 每日追蹤 - 2026-12-04</h1>
+
+<div class="section" id="sec-0">
+  <div class="section-header" onclick="toggleSection('sec-0')">
+    <span class="section-title">人物動態（未見項目補報）</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-0-0">
+      <div class="item-header" onclick="toggleItem('item-0-0')">
+        <span class="item-title"><strong>SSI 與 NVIDIA 宣布長期戰略合作、NVIDIA 投資 SSI（7/27，此前未涵蓋之舊事）</strong></span><span class="item-summary-text">NVIDIA 官方新聞稿：NVIDIA 對 SSI 進行投資（The Verge／路透報導金額為 50 億美元，屬晶片廠對前沿 AI 公司最大的戰略下注之一；雙方發布時未披露金額與估值），SSI 取得下一世代 Vera Rubin 平台存取權、算力提升一個數量級（SSI 宣布 12 個月內 10x）；雙方並就 NVIDIA 現有與未來計算平台的技術演進合作。Sutskever：「我們的研究到了值得放大的階段……我們對 Vera Rubin 平台的大賭注會帶我們上下一層。」SSI 宣布時仍未發布產品或論文。／</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>SSI 與 NVIDIA 宣布長期戰略合作、NVIDIA 投資 SSI（7/27，此前未涵蓋之舊事）</strong> — NVIDIA 官方新聞稿：NVIDIA 對 SSI 進行投資（The Verge／路透報導金額為 50 億美元，屬晶片廠對前沿 AI 公司最大的戰略下注之一；雙方發布時未披露金額與估值），SSI 取得下一世代 Vera Rubin 平台存取權、算力提升一個數量級（SSI 宣布 12 個月內 10x）；雙方並就 NVIDIA 現有與未來計算平台的技術演進合作。Sutskever：「我們的研究到了值得放大的階段……我們對 Vera Rubin 平台的大賭注會帶我們上下一層。」SSI 宣布時仍未發布產品或論文。<a href="https://investor.nvidia.com/news/press-release-details/2026/Ilya-Sutskevers-Safe-Superintelligence-Inc--and-NVIDIA-Announce-Long-Term-Strategic-Partnership/" target="_blank">[NVIDIA PR]</a>／<a href="https://www.theverge.com/ai-artificial-intelligence/971506/nvidia-invested-billions-in-ilya-sutskevers-ai-company-safe-superintelligence-inc" target="_blank">[The Verge]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-0-1">
+      <div class="item-header" onclick="toggleItem('item-0-1')">
+        <span class="item-title"><strong>中文頻道刊出 Ilya 訪談音頻選讀（11/29，未見項目）</strong></span><span class="item-summary-text">智見講堂頻道 9 分鐘原聲選讀：論 next-token prediction 做得足够好即可超越人類智慧（「預測下一個 token 得好，意味著理解產生該 token 的背後現實」）；警告勿低估更能隱藏意圖的更聰明模型，對齊是學術研究者能有大貢獻的領域；算力面稱台灣晶片供應若受創全球算力恐倒退數年，但台外晶圓廠可部分補償、Intel 可能保有舊世代廠可生產類似四年前 GPU 的產品。原始訪談出處暫未明（可能為舊訪談片段）。／</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>中文頻道刊出 Ilya 訪談音頻選讀（11/29，未見項目）</strong> — 智見講堂頻道 9 分鐘原聲選讀：論 next-token prediction 做得足够好即可超越人類智慧（「預測下一個 token 得好，意味著理解產生該 token 的背後現實」）；警告勿低估更能隱藏意圖的更聰明模型，對齊是學術研究者能有大貢獻的領域；算力面稱台灣晶片供應若受創全球算力恐倒退數年，但台外晶圓廠可部分補償、Intel 可能保有舊世代廠可生產類似四年前 GPU 的產品。原始訪談出處暫未明（可能為舊訪談片段）。<a href="https://www.youtube.com/watch?v=F9xVgHacI" target="_blank">[YouTube]</a>／<a href="https://blumify.io/t/youtube/v-F9xVgHacI/openai-ilya" target="_blank">[blumify 轉錄]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-1">
+  <div class="section-header" onclick="toggleSection('sec-1')">
+    <span class="section-title">Thinking Machines</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-1-0">
+      <div class="item-header" onclick="toggleItem('item-1-0')">
+        <span class="item-title"><strong>共同創辦人 Lilian Weng 離職、重返 OpenAI（7/27-29，此前未涵蓋之舊事）</strong></span><span class="item-summary-text">Weng 7/27 宣布以健康原因退步（內部 Slack＋X：「我無法以新創要求的節奏繼續」「The future worth building is human」），同週重返 OpenAI 領導一個專責加速內部研究的高層團隊，含 recursive self-improvement 的跨研究合作；Murati 回覆「We'll miss you……很高興你把健康放在第一」</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>共同創辦人 Lilian Weng 離職、重返 OpenAI（7/27-29，此前未涵蓋之舊事）</strong> — Weng 7/27 宣布以健康原因退步（內部 Slack＋X：「我無法以新創要求的節奏繼續」「The future worth building is human」），同週重返 OpenAI 領導一個專責加速內部研究的高層團隊，含 recursive self-improvement 的跨研究合作；Murati 回覆「We'll miss you……很高興你把健康放在第一」。<a href="https://techcrunch.com/2026-07-29/thinking-machines-co-founder-lilian-weng-left-the-company-citing-health-reasons-then-joined-openai/" target="_blank">[TechCrunch]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-1-1">
+      <div class="item-header" onclick="toggleItem('item-1-1')">
+        <span class="item-title">無新模型版本；$5B 融資輪（Accel 領投、投前 $40B）仍無公司官宣</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full">無新模型版本；$5B 融資輪（Accel 領投、投前 $40B）仍無公司官宣。</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-2">
+  <div class="section-header" onclick="toggleSection('sec-2')">
+    <span class="section-title">英偉達（Huang 事件後續，接 11/30 已報）</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-2-0">
+      <div class="item-header" onclick="toggleItem('item-2-0')">
+        <span class="item-title"><strong>12/02 眾院密門＋總法務官證詞、12/03 參院公開聽證</strong></span><span class="item-summary-text">Huang 11 小時眾院密門證詞遭議員指對公司國安影響「willful blindness（故意視而不見）」；NVIDIA 總法務官 Tim Teter 同日證詞被 Meeks、Mast 等稱「坦率」但與 Huang 說法矛盾——Teter 稱就 Megaspeed 調查向商務部詢問時，不知道 Huang 與 Alice Huang 有親密關係。12/03 參院銀行委員會公開聽證約 3 小時：Huang 開場聲明「I made serious mistakes」；稱從未就 Alice Huang 接受情報簡報、律師建議他無需向政府披露該段關係、並確認 Alice Huang 曾向他索要 NVIDIA 工作（二人最後見面時她已離開 Megaspeed）；聽證結束時討論了商務部長 Lutnick 12/17 密門出爐的安排；眾院情報委員會主席要求 12/9 與 Huang 舉行保密簡報；兩份證詞文字稿預計本週釋出</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>12/02 眾院密門＋總法務官證詞、12/03 參院公開聽證</strong> — Huang 11 小時眾院密門證詞遭議員指對公司國安影響「willful blindness（故意視而不見）」；NVIDIA 總法務官 Tim Teter 同日證詞被 Meeks、Mast 等稱「坦率」但與 Huang 說法矛盾——Teter 稱就 Megaspeed 調查向商務部詢問時，不知道 Huang 與 Alice Huang 有親密關係。12/03 參院銀行委員會公開聽證約 3 小時：Huang 開場聲明「I made serious mistakes」；稱從未就 Alice Huang 接受情報簡報、律師建議他無需向政府披露該段關係、並確認 Alice Huang 曾向他索要 NVIDIA 工作（二人最後見面時她已離開 Megaspeed）；聽證結束時討論了商務部長 Lutnick 12/17 密門出爐的安排；眾院情報委員會主席要求 12/9 與 Huang 舉行保密簡報；兩份證詞文字稿預計本週釋出。<a href="https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview" target="_blank">[The Verge]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-3">
+  <div class="section-header" onclick="toggleSection('sec-3')">
+    <span class="section-title">工具與框架</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-3-0">
+      <div class="item-header" onclick="toggleItem('item-3-0')">
+        <span class="item-title"><strong>OpenClaw v2026.12.2（12/03，12.1 GA 後 patch）</strong></span><span class="item-summary-text">(1) 更新在緊縮磁碟與 service 安裝上能完成：in-place 更新不再要求完整複製 state、plugin advisories 不再卡住更新收尾、service-account 安裝取得安全 ownership 指引（#207448、#207563、#207640、#210253）；(2) Gateway 保持響應：超長 provider 錯誤訊息、超大資料夾的 missing-file 讀取、worktree 滿額不再卡 Gateway 或掛起新 session（#197547、#210181、#209871）；(3) 長對話 compaction 後可繼續：小上下文視窗 chat 可在 compaction 後恢復、首次請求不再被誤判為 overflow、CLI session 用可用模型做 compaction（#209731、#209786、#210185）；(4) Windows Gateway  reinstall／repair 後可恢復（#208440、#210055、#209288、#208774）；(5) 登入身份修復：首個 OpenClaw ID 帳號僅在已驗證 email 相符時才從裝置登入連結、配對 iPhone 經 Tailscale 保留身份（#206978、#209538、#195876）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>OpenClaw v2026.12.2（12/03，12.1 GA 後 patch）</strong> — (1) 更新在緊縮磁碟與 service 安裝上能完成：in-place 更新不再要求完整複製 state、plugin advisories 不再卡住更新收尾、service-account 安裝取得安全 ownership 指引（#207448、#207563、#207640、#210253）；(2) Gateway 保持響應：超長 provider 錯誤訊息、超大資料夾的 missing-file 讀取、worktree 滿額不再卡 Gateway 或掛起新 session（#197547、#210181、#209871）；(3) 長對話 compaction 後可繼續：小上下文視窗 chat 可在 compaction 後恢復、首次請求不再被誤判為 overflow、CLI session 用可用模型做 compaction（#209731、#209786、#210185）；(4) Windows Gateway  reinstall／repair 後可恢復（#208440、#210055、#209288、#208774）；(5) 登入身份修復：首個 OpenClaw ID 帳號僅在已驗證 email 相符時才從裝置登入連結、配對 iPhone 經 Tailscale 保留身份（#206978、#209538、#195876）。<a href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.2" target="_blank">[GitHub Release]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-4">
+  <div class="section-header" onclick="toggleSection('sec-4')">
+    <span class="section-title">論文（arXiv，12/03 RSS 批次；v1 日期 10/30-11/10）</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-4-0">
+      <div class="item-header" onclick="toggleItem('item-4-0')">
+        <span class="item-title"><strong>Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs（2612.02471）</strong></span><span class="item-summary-text">測 LLM 面對「證明助手檢查正確、但介面回報錯誤」時的反應：14 對初級 Lean 4 陳述 × 7 個模型部署，模型看陳述、候選證明與（可能被捏造的）checker 回報，須決定保留／修改／棄棄——原 Claude 批次中捏造的錯誤回報使有效證明的正確保留率從 40/42 跌至 2/41；真陳述配不足證明時，捏造的「成功」使 Opus/Haiku 的正確修改率從 18/26 跌至 5/26（Sonnet 在更大輸出預算下 11/13）；後批 Opus/Haiku 在捏造錯誤下一般陳述的有效最終證明從 28/28 跌至 20/28，而 6 則閉陳述回應從初次拒絕中恢復——初次決定不預測最終正確性，支持同時報告「當下決定」與「最終提交」。代碼公開。／</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs（2612.02471）</strong> — 測 LLM 面對「證明助手檢查正確、但介面回報錯誤」時的反應：14 對初級 Lean 4 陳述 × 7 個模型部署，模型看陳述、候選證明與（可能被捏造的）checker 回報，須決定保留／修改／棄棄——原 Claude 批次中捏造的錯誤回報使有效證明的正確保留率從 40/42 跌至 2/41；真陳述配不足證明時，捏造的「成功」使 Opus/Haiku 的正確修改率從 18/26 跌至 5/26（Sonnet 在更大輸出預算下 11/13）；後批 Opus/Haiku 在捏造錯誤下一般陳述的有效最終證明從 28/28 跌至 20/28，而 6 則閉陳述回應從初次拒絕中恢復——初次決定不預測最終正確性，支持同時報告「當下決定」與「最終提交」。代碼公開。<a href="https://arxiv.org/abs/2612.02471" target="_blank">[arXiv]</a>／<a href="https://github.com/yugeshsarikonda/mathai-false-lean-reports" target="_blank">[GitHub]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-4-1">
+      <div class="item-header" onclick="toggleItem('item-4-1')">
+        <span class="item-title"><strong>Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement（2612.02459）</strong></span><span class="item-summary-text">提出 Born-rule attention：權重為複數 query/key 的量子測量機率 |⟨Q,K⟩|²，是 rank-one 密度矩陣特徵映射 ρ=x·x† 下的精確有限核（非近似），得精確 O(T·d²) causal recurrence 與狀態不隨序列長度增長的 constant-state decoding，並精確保留 rotary 位置；A100 實測 constant-state decoding 每層 6.4MB、任意長度 0.12ms/token，對比 FlashAttention-2 在 1M token 需 3.2GB cache、2.26ms/token，fused prefill 在 16k-32k 間超越 FA2（128k 達 4x）；小規模建模驗證：接在實數 GPT 上落後 softmax（attention dilution，可用精確保留在狀態中的 decay 修復）、在完全複數 residual stream 中 1k 處與 softmax 相當、128k PG-19 上 Born+decay 超前 softmax 0.32 nats（gated linear attention 仍快 1.8x）；5MB 視窗 constant-state streaming，4M 複數參數 byte model 1.66 bits/byte</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement（2612.02459）</strong> — 提出 Born-rule attention：權重為複數 query/key 的量子測量機率 |⟨Q,K⟩|²，是 rank-one 密度矩陣特徵映射 ρ=x·x† 下的精確有限核（非近似），得精確 O(T·d²) causal recurrence 與狀態不隨序列長度增長的 constant-state decoding，並精確保留 rotary 位置；A100 實測 constant-state decoding 每層 6.4MB、任意長度 0.12ms/token，對比 FlashAttention-2 在 1M token 需 3.2GB cache、2.26ms/token，fused prefill 在 16k-32k 間超越 FA2（128k 達 4x）；小規模建模驗證：接在實數 GPT 上落後 softmax（attention dilution，可用精確保留在狀態中的 decay 修復）、在完全複數 residual stream 中 1k 處與 softmax 相當、128k PG-19 上 Born+decay 超前 softmax 0.32 nats（gated linear attention 仍快 1.8x）；5MB 視窗 constant-state streaming，4M 複數參數 byte model 1.66 bits/byte。<a href="https://arxiv.org/abs/2612.02459" target="_blank">[arXiv]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-4-2">
+      <div class="item-header" onclick="toggleItem('item-4-2')">
+        <span class="item-title"><strong>Dissociating word retrieval from semantic control in lesioned language models（2612.02466）</strong></span><span class="item-summary-text">以損傷 Qwen3-30B-A3B（已知損傷位置的 MoE「模擬病患」）重現語義失智（SD）與語義失語（SA）的臨床標記：移除 7 個 expert＋1 個 attention head 使「給定義、取正確名稱」在罕見詞上掉得最多（SD 的頻率效應）且理解完好、命名轉而依賴線索（詞首兩字母）；移除 4 個 attention head 損壞在兩個近義詞間選對詞的能力（SA 的語義控制缺陷）；體積匹配的隨機損傷兩者皆無；第二模型 Phi-3.5-MoE 亦出現同時具兩效應的損傷集。結論：詞取回與語義控制依賴可分離的元件、頻率效應與線索效應可在知識未失下出現；同一概念在命名與理解皆失敗且線索幫助小，是「知識已失」的候選標記</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Dissociating word retrieval from semantic control in lesioned language models（2612.02466）</strong> — 以損傷 Qwen3-30B-A3B（已知損傷位置的 MoE「模擬病患」）重現語義失智（SD）與語義失語（SA）的臨床標記：移除 7 個 expert＋1 個 attention head 使「給定義、取正確名稱」在罕見詞上掉得最多（SD 的頻率效應）且理解完好、命名轉而依賴線索（詞首兩字母）；移除 4 個 attention head 損壞在兩個近義詞間選對詞的能力（SA 的語義控制缺陷）；體積匹配的隨機損傷兩者皆無；第二模型 Phi-3.5-MoE 亦出現同時具兩效應的損傷集。結論：詞取回與語義控制依賴可分離的元件、頻率效應與線索效應可在知識未失下出現；同一概念在命名與理解皆失敗且線索幫助小，是「知識已失」的候選標記。<a href="https://arxiv.org/abs/2612.02466" target="_blank">[arXiv]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-5">
+  <div class="section-header" onclick="toggleSection('sec-5')">
+    <span class="section-title">無新動態／資料源狀態</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-5-0">
+      <div class="item-header" onclick="toggleItem('item-5-0')">
+        <span class="item-title"><strong>Ilya Sutskever</strong></span><span class="item-summary-text">本週無本人新動態（X 命中「New Anthropic research: Natural emergent misalignment from reward hacking in production RL」為 2025 年 11 月论文窗口（arXiv 2511.18397）的舊帖；FB 影片「Ilya Sutskever Refused $2 Million From OpenAI On Principle」（Tom Bilyeu 頻道、1 天前）經查疑似 7/13 Diary of a CEO 訪談剪輯——$2M 拒絕者是前 OpenAI 研究員 Daniel Kokotajlo（拒簽 anti-disparagement 條款、險失 stock，OpenAI 後續讓步），非 Ilya 本人述說）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Ilya Sutskever</strong> — 本週無本人新動態（X 命中「New Anthropic research: Natural emergent misalignment from reward hacking in production RL」為 2025 年 11 月论文窗口（arXiv 2511.18397）的舊帖；FB 影片「Ilya Sutskever Refused $2 Million From OpenAI On Principle」（Tom Bilyeu 頻道、1 天前）經查疑似 7/13 Diary of a CEO 訪談剪輯——$2M 拒絕者是前 OpenAI 研究員 Daniel Kokotajlo（拒簽 anti-disparagement 條款、險失 stock，OpenAI 後續讓步），非 Ilya 本人述說）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-5-1">
+      <div class="item-header" onclick="toggleItem('item-5-1')">
+        <span class="item-title"><strong>Andrej Karpathy</strong></span><span class="item-summary-text">無本人新動態（命中為 karpathy/jobs repo（BLS 職業數據 treemap 可視化工具，repo 建於 3/14，非新發布）與 PKU-DAIR/AutoSci 等實現其 LLM-Wiki／skills pattern 的第三方 repo）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Andrej Karpathy</strong> — 無本人新動態（命中為 karpathy/jobs repo（BLS 職業數據 treemap 可視化工具，repo 建於 3/14，非新發布）與 PKU-DAIR/AutoSci 等實現其 LLM-Wiki／skills pattern 的第三方 repo）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-5-2">
+      <div class="item-header" onclick="toggleItem('item-5-2')">
+        <span class="item-title"><strong>Kimi（月之暗面）／智譜</strong></span><span class="item-summary-text">無新動態（「Kimi K3 震撼全球半導體生態：從 EDA 顛覆到第二波 DeepSeek 衝擊」命中為 7/17 WAIC K3 發布（2.8T 參數、全球最大開源、48 小時自主設計晶片宣稱）的第三方回溯；K4 延至 2027 年中／GLM-5.5 延宕與「轉蒸餾 Google、Meta 模型」皆 11/27-28 已報）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Kimi（月之暗面）／智譜</strong> — 無新動態（「Kimi K3 震撼全球半導體生態：從 EDA 顛覆到第二波 DeepSeek 衝擊」命中為 7/17 WAIC K3 發布（2.8T 參數、全球最大開源、48 小時自主設計晶片宣稱）的第三方回溯；K4 延至 2027 年中／GLM-5.5 延宕與「轉蒸餾 Google、Meta 模型」皆 11/27-28 已報）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-5-3">
+      <div class="item-header" onclick="toggleItem('item-5-3')">
+        <span class="item-title"><strong>阿里通義（Qwen）</strong></span><span class="item-summary-text">腳本未抓獲新發布；Qwen3.8-27B 仍居 HF likes 榜首（今日腳本 20.9k、較 12/02 之 22.2k 略低，與 12/03 記載之快照字段差異疑似一致），非新發布</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>阿里通義（Qwen）</strong> — 腳本未抓獲新發布；Qwen3.8-27B 仍居 HF likes 榜首（今日腳本 20.9k、較 12/02 之 22.2k 略低，與 12/03 記載之快照字段差異疑似一致），非新發布。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-5-4">
+      <div class="item-header" onclick="toggleItem('item-5-4')">
+        <span class="item-title"><strong>PrismML</strong></span><span class="item-summary-text">無新版本（「Announcing Bonsai 27B」命中為 11/20 舊公告；Ternary Bonsai 2.5 27B 為 11/24-27 已報；X「Ternary Bonsai 8B」經前查為 4 月舊帖）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>PrismML</strong> — 無新版本（「Announcing Bonsai 27B」命中為 11/20 舊公告；Ternary Bonsai 2.5 27B 為 11/24-27 已報；X「Ternary Bonsai 8B」經前查為 4 月舊帖）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-5-5">
+      <div class="item-header" onclick="toggleItem('item-5-5')">
+        <span class="item-title"><strong>Bolt（v0.dev）</strong></span><span class="item-summary-text">無新版本（12/1-12/2 兩篇新营销 blog：「The four-stage AI product development cycle」與「SaaS development: Can AI replace your dev team?」，後者帶出 Bolt Cloud 可 provision auth/資料庫/hosting 並接 Stripe 訂用制計費，屬內容營銷而非產品更新）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Bolt（v0.dev）</strong> — 無新版本（12/1-12/2 兩篇新营销 blog：「The four-stage AI product development cycle」與「SaaS development: Can AI replace your dev team?」，後者帶出 Bolt Cloud 可 provision auth/資料庫/hosting 並接 Stripe 訂用制計費，屬內容營銷而非產品更新）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-5-6">
+      <div class="item-header" onclick="toggleItem('item-5-6')">
+        <span class="item-title"><strong>產品君</strong></span><span class="item-summary-text">無新核心項目（命中為播客單集、一週 AI 大事第三方盤點與「2026 陸劇爆紅男星 TOP10」等與 AI 無關命中）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>產品君</strong> — 無新核心項目（命中為播客單集、一週 AI 大事第三方盤點與「2026 陸劇爆紅男星 TOP10」等與 AI 無關命中）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-5-7">
+      <div class="item-header" onclick="toggleItem('item-5-7')">
+        <span class="item-title"><strong>Hermes Agent</strong></span><span class="item-summary-text">無新版本（v0.23.6 已於 12/03 報導，今日腳本仍顯示為最新穩定版；完整策展版 release notes 仍留待 v0.24.0）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Hermes Agent</strong> — 無新版本（v0.23.6 已於 12/03 報導，今日腳本仍顯示為最新穩定版；完整策展版 release notes 仍留待 v0.24.0）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-5-8">
+      <div class="item-header" onclick="toggleItem('item-5-8')">
+        <span class="item-title"><strong>Unsloth.ai</strong></span><span class="item-summary-text">無新版本（最新 v0.1.926-beta 11/30 已於 12/01 報導）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Unsloth.ai</strong> — 無新版本（最新 v0.1.926-beta 11/30 已於 12/01 報導）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-5-9">
+      <div class="item-header" onclick="toggleItem('item-5-9')">
+        <span class="item-title"><strong>r/LocalLLaMA</strong></span><span class="item-summary-text">Reddit API 仍無回應；SearXNG 命中為一般帖（r/LocalLLM「Qwen3-4B／Gemma 4 12B per-topic steering experts」等），無新榜眼級熱帖</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>r/LocalLLaMA</strong> — Reddit API 仍無回應；SearXNG 命中為一般帖（r/LocalLLM「Qwen3-4B／Gemma 4 12B per-topic steering experts」等），無新榜眼級熱帖。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-5-10">
+      <div class="item-header" onclick="toggleItem('item-5-10')">
+        <span class="item-title"><strong>開源模型榜（HF）</strong></span><span class="item-summary-text">無新上榜（Qwen3.8-27B 仍居榜首；FLUX.1-dev、LTX-2.5、DeepSeek-R1、Kimi-K3、sam3、Kokoro-82M 等皆舊模型浮上趨勢榜、非新發布）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>開源模型榜（HF）</strong> — 無新上榜（Qwen3.8-27B 仍居榜首；FLUX.1-dev、LTX-2.5、DeepSeek-R1、Kimi-K3、sam3、Kokoro-82M 等皆舊模型浮上趨勢榜、非新發布）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-5-11">
+      <div class="item-header" onclick="toggleItem('item-5-11')">
+        <span class="item-title"><strong>NVIDIA Blog RSS</strong></span><span class="item-summary-text">仍無回應（Huang 聽證後續經搜尋補抓，已併入英偉達節）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>NVIDIA Blog RSS</strong> — 仍無回應（Huang 聽證後續經搜尋補抓，已併入英偉達節）。</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>由 Hermes Agent 產生</footer>
+<script>
+function toggleSection(id) {
+    var el = document.getElementById(id);
+    el.classList.toggle('collapsed');
+}
+function toggleItem(id) {
+    var el = document.getElementById(id);
+    el.classList.toggle('expanded');
+}
+</script>
+</body>
+</html>
