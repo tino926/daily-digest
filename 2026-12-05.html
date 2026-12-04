@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日追蹤 - 2026-12-05</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "Microsoft JhengHei", "Segoe UI", Helvetica, Arial, sans-serif;
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 24px 16px;
+    line-height: 1.7;
+    color: #24292e;
+    background: #fafbfc;
+}
+h1 {
+    font-size: 1.8em;
+    border-bottom: 2px solid #e1e4e8;
+    padding-bottom: 12px;
+    margin-bottom: 24px;
+}
+.section {
+    margin-bottom: 16px;
+    background: #fff;
+    border: 1px solid #e1e4e8;
+    border-radius: 6px;
+    overflow: hidden;
+}
+.section-header {
+    display: flex;
+    align-items: center;
+    padding: 12px 16px;
+    background: #f6f8fa;
+    cursor: pointer;
+    user-select: none;
+    transition: background 0.2s;
+}
+.section-header:hover { background: #eef1f4; }
+.section-title {
+    flex: 1;
+    font-size: 1.1em;
+    font-weight: 600;
+    color: #0366d6;
+}
+.section-toggle {
+    font-size: 0.8em;
+    color: #6a737d;
+    transition: transform 0.2s;
+}
+.section.collapsed .section-toggle { transform: rotate(0deg); }
+.section-body { /* 預設展開 */ }
+.section.collapsed .section-body { display: none; }
+.item {
+    padding: 12px 16px;
+    border-top: 1px solid #eef1f4;
+}
+.item-header {
+    cursor: pointer;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+.item-title {
+    font-weight: 600;
+    font-size: 1em;
+    color: #24292e;
+}
+.item-summary-text {
+    font-size: 0.9em;
+    color: #586069;
+    margin-top: 4px;
+    display: block;
+    line-height: 1.5;
+}
+.item-toggle {
+    font-size: 0.7em;
+    color: #6a737d;
+    margin-top: 4px;
+    transition: transform 0.2s;
+    flex-shrink: 0;
+}
+.item.expanded .item-toggle { transform: rotate(90deg); }
+.item-detail {
+    display: none;
+    padding: 8px 0 0 16px;
+    font-size: 0.9em;
+    color: #586069;
+    line-height: 1.6;
+    border-left: 2px solid #e1e4e8;
+    margin-top: 8px;
+}
+.item.expanded .item-detail { display: block; }
+.item-detail a {
+    color: #0366d6;
+    text-decoration: none;
+}
+.item-detail a:hover { text-decoration: underline; }
+footer {
+    margin-top: 32px;
+    padding-top: 16px;
+    border-top: 1px solid #e1e4e8;
+    text-align: center;
+    color: #6a737d;
+    font-size: 0.85em;
+}
+</style>
+</head>
+<body>
+<h1>AI 每日追蹤 - 2026-12-05</h1>
+
+<div class="section" id="sec-0">
+  <div class="section-header" onclick="toggleSection('sec-0')">
+    <span class="section-title">阿里通義（Qwen）</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-0-0">
+      <div class="item-header" onclick="toggleItem('item-0-0')">
+        <span class="item-title"><strong>Qwen4-35B-A3B 發布（12/04，Qwen4 系列首個開源模型）</strong></span><span class="item-summary-text">阿里 Qwen 團隊發布 Qwen4-35B-A3B：原生多模態 MoE（文字/圖像/影片輸入），~35B 主參數 + ~20.5B Per-Layer N-gram Embedding（~56B 總參數）、256 routed experts、~3.8B active/token，1M token 上下文，Apache-2.0。架構為 10 層堆疊（前 3 層 Gated DeltaNet 固定記憶 + 第 4 層 Qwen Sparse Attention 稀疏索引），第 2 層嵌入 20.5B PLE 表（每 token 讀 16 行）。視覺端 ViT 16×16 patch 2×2 合併；影片 2fps 取幀逐對編碼。Day-0 支援 transformers、llama.cpp／Llama App、vLLM、SGLang、MLX、TRL、Inference Providers。官方稱超越 dense Qwen3.8-27B（12 項基準 10 勝、GPQA 86.9 vs 89.2 僅此一項落後）、以約 1/3 體量匹敵 Qwen3.8-Flash-Next；量化後可跑單 GPU。Artificial Analysis 獨立測試：Pareto frontier 上 150B 以下總參／5B 以下激活中 Intelligence Index 最高、平均 $0.55/task。／／</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Qwen4-35B-A3B 發布（12/04，Qwen4 系列首個開源模型）</strong> — 阿里 Qwen 團隊發布 Qwen4-35B-A3B：原生多模態 MoE（文字/圖像/影片輸入），~35B 主參數 + ~20.5B Per-Layer N-gram Embedding（~56B 總參數）、256 routed experts、~3.8B active/token，1M token 上下文，Apache-2.0。架構為 10 層堆疊（前 3 層 Gated DeltaNet 固定記憶 + 第 4 層 Qwen Sparse Attention 稀疏索引），第 2 層嵌入 20.5B PLE 表（每 token 讀 16 行）。視覺端 ViT 16×16 patch 2×2 合併；影片 2fps 取幀逐對編碼。Day-0 支援 transformers、llama.cpp／Llama App、vLLM、SGLang、MLX、TRL、Inference Providers。官方稱超越 dense Qwen3.8-27B（12 項基準 10 勝、GPQA 86.9 vs 89.2 僅此一項落後）、以約 1/3 體量匹敵 Qwen3.8-Flash-Next；量化後可跑單 GPU。Artificial Analysis 獨立測試：Pareto frontier 上 150B 以下總參／5B 以下激活中 Intelligence Index 最高、平均 $0.55/task。<a href="https://huggingface.co/blog/qwen4" target="_blank">[HF Blog]</a>／<a href="https://huggingface.co/Qwen/Qwen4-35B-A3B/" target="_blank">[HF 模型頁]</a>／<a href="https://venturebeat.com/ai/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops" target="_blank">[VentureBeat]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-1">
+  <div class="section-header" onclick="toggleSection('sec-1')">
+    <span class="section-title">工具與框架</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-1-0">
+      <div class="item-header" onclick="toggleItem('item-1-0')">
+        <span class="item-title"><strong>Unsloth v0.1.929-beta（12/04）「Qwen4 is here!」</strong></span><span class="item-summary-text">Day-0 支援 Qwen4-35B-A3B：Dynamic GGUFs 起跳 ~9.3 GB RAM/VRAM；新增直接在 GGUF 上訓練 LoRA、兩個新推論引擎、知識庫的圖像與影片搜尋</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Unsloth v0.1.929-beta（12/04）「Qwen4 is here!」</strong> — Day-0 支援 Qwen4-35B-A3B：Dynamic GGUFs 起跳 ~9.3 GB RAM/VRAM；新增直接在 GGUF 上訓練 LoRA、兩個新推論引擎、知識庫的圖像與影片搜尋。<a href="https://github.com/unslothai/unsloth/releases/tag/v0.1.929-beta" target="_blank">[GitHub Release]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-1-1">
+      <div class="item-header" onclick="toggleItem('item-1-1')">
+        <span class="item-title"><strong>Hermes Agent canary.20261204T064749Z-v0.23.6（12/04）</strong></span><span class="item-summary-text">首個在 v0.23.6 穩定版基底上構建的每日 canary（此前 canary 皆在 v0.23.5 基底）；完整策展版 release notes 仍留待 v0.24.0</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Hermes Agent canary.20261204T064749Z-v0.23.6（12/04）</strong> — 首個在 v0.23.6 穩定版基底上構建的每日 canary（此前 canary 皆在 v0.23.5 基底）；完整策展版 release notes 仍留待 v0.24.0。<a href="https://github.com/NousResearch/hermes-agent/releases" target="_blank">[GitHub Release]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-2">
+  <div class="section-header" onclick="toggleSection('sec-2')">
+    <span class="section-title">論文（arXiv，12/04 批次）</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-2-0">
+      <div class="item-header" onclick="toggleItem('item-2-0')">
+        <span class="item-title"><strong>The Impossibility of Universal Alignment: What Must be Sacrificed?（2612.04420，12/01 提交）</strong></span><span class="item-summary-text">從社會選擇理論與 repeated-training 模型出發，論證通用 AI 的 alignment 無法同時滿足所有可欲性質（在多方利益關係人、AI agent 互相影響、且 agent 會改變其應學習的偏好等假設下存在根本不相容性）；主張 alignment 本質上不完美、AI safety 不能僅依賴 alignment，須建立能容忍 alignment 失誤的系統層級安全機制，並提出多 agent 系統社群的五項研究挑戰</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>The Impossibility of Universal Alignment: What Must be Sacrificed?（2612.04420，12/01 提交）</strong> — 從社會選擇理論與 repeated-training 模型出發，論證通用 AI 的 alignment 無法同時滿足所有可欲性質（在多方利益關係人、AI agent 互相影響、且 agent 會改變其應學習的偏好等假設下存在根本不相容性）；主張 alignment 本質上不完美、AI safety 不能僅依賴 alignment，須建立能容忍 alignment 失誤的系統層級安全機制，並提出多 agent 系統社群的五項研究挑戰。<a href="https://arxiv.org/abs/2612.04420" target="_blank">[arXiv]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-2-1">
+      <div class="item-header" onclick="toggleItem('item-2-1')">
+        <span class="item-title"><strong>Knowledge compression and reuse in AI and human contributions to mathematics（2612.04372，11/23 提交）</strong></span><span class="item-summary-text">以 Lean 證明助手 Mathlib 的正式依賴圖量化「知識壓縮」：定義概念性／技術性／演繹性三維壓縮債務（compression debt），比較 OpenAI AI agent 撰寫的 192 個主定理與 51 個人類專案及 Mathlib 全量 156,127 定理——AI agent 引用定理時與人類選擇相同壓縮債務層級的定理（即「用」的方式類似），但其自身貢獻的定理壓縮債務遠高：同長度問題陳述下證明長度約為人類的 20 倍；人類作者在後續 review/maintenance 中僅減少數百分比壓縮債務，遠不足以彌補 AI 與人類之間的差距。揭示 AI 在「使用」與「貢獻」累積性知識上的不對稱</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Knowledge compression and reuse in AI and human contributions to mathematics（2612.04372，11/23 提交）</strong> — 以 Lean 證明助手 Mathlib 的正式依賴圖量化「知識壓縮」：定義概念性／技術性／演繹性三維壓縮債務（compression debt），比較 OpenAI AI agent 撰寫的 192 個主定理與 51 個人類專案及 Mathlib 全量 156,127 定理——AI agent 引用定理時與人類選擇相同壓縮債務層級的定理（即「用」的方式類似），但其自身貢獻的定理壓縮債務遠高：同長度問題陳述下證明長度約為人類的 20 倍；人類作者在後續 review/maintenance 中僅減少數百分比壓縮債務，遠不足以彌補 AI 與人類之間的差距。揭示 AI 在「使用」與「貢獻」累積性知識上的不對稱。<a href="https://arxiv.org/abs/2612.04372" target="_blank">[arXiv]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-2-2">
+      <div class="item-header" onclick="toggleItem('item-2-2')">
+        <span class="item-title"><strong>SKILLTIDE: Managing the Tencent ML Platform Agent with Evolving Skills（2612.04441，12/02 提交）</strong></span><span class="item-summary-text">騰訊企業 ML 平台的 LLM agent 生產系統：解決生產環境中 feedback 碎片化無標註、skill 編輯無範圍、評估集衰減不可重放三大問題——以 evidence-based case construction 從多輪 session 恢復任務邊界、governed skill evolution 標準化結構並做局部修正、continual evaluation 以唯讀重放＋執行歷史模擬維持評估有效性，形成數據飛輪。六個月部署（1,277 MAU、30 團隊）：skill 相關缺陷率 15.29%→3.05%、無缺陷任務佔比 68.75%→89.19%（六週內）、10 位工程師一週對比中平均修復工作量降低 89.8%、生產確認修復率 &gt;97%</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>SKILLTIDE: Managing the Tencent ML Platform Agent with Evolving Skills（2612.04441，12/02 提交）</strong> — 騰訊企業 ML 平台的 LLM agent 生產系統：解決生產環境中 feedback 碎片化無標註、skill 編輯無範圍、評估集衰減不可重放三大問題——以 evidence-based case construction 從多輪 session 恢復任務邊界、governed skill evolution 標準化結構並做局部修正、continual evaluation 以唯讀重放＋執行歷史模擬維持評估有效性，形成數據飛輪。六個月部署（1,277 MAU、30 團隊）：skill 相關缺陷率 15.29%→3.05%、無缺陷任務佔比 68.75%→89.19%（六週內）、10 位工程師一週對比中平均修復工作量降低 89.8%、生產確認修復率 &gt;97%。<a href="https://arxiv.org/abs/2612.04441" target="_blank">[arXiv]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-3">
+  <div class="section-header" onclick="toggleSection('sec-3')">
+    <span class="section-title">人物動態</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-3-0">
+      <div class="item-header" onclick="toggleItem('item-3-0')">
+        <span class="item-title"><strong>Ilya Sutskever 將出演 2026 傳記電影《Artificial》（美國 12/25 上映）</strong></span><span class="item-summary-text">Luca Guadagnino 執導、Simon Rich 編劇的 OpenAI 傳記片：Yura Borisov 飾 Ilya Sutskever、Andrew Garfield 飾 Sam Altman、Mark Rylance 飾 Geoffrey Hinton；描繪 OpenAI 創立至 2023 年 Altman 辭退與復職事件期間的 AI safety 路線衝突。NYFF 10/5 首映、美國 12/25 上映。)／</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Ilya Sutskever 將出演 2026 傳記電影《Artificial》（美國 12/25 上映）</strong> — Luca Guadagnino 執導、Simon Rich 編劇的 OpenAI 傳記片：Yura Borisov 飾 Ilya Sutskever、Andrew Garfield 飾 Sam Altman、Mark Rylance 飾 Geoffrey Hinton；描繪 OpenAI 創立至 2023 年 Altman 辭退與復職事件期間的 AI safety 路線衝突。NYFF 10/5 首映、美國 12/25 上映。<a href="https://en.wikipedia.org/wiki/Artificial_(2026_film" target="_blank">[Wikipedia]</a>)／<a href="https://www.reuters.com/lifestyle/andrew-garfield-says-openai-film-artificial-turns-lens-creators-new-world-2026-10-12/" target="_blank">[Reuters 10/11]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-4">
+  <div class="section-header" onclick="toggleSection('sec-4')">
+    <span class="section-title">無新動態／資料源狀態</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-4-0">
+      <div class="item-header" onclick="toggleItem('item-4-0')">
+        <span class="item-title"><strong>Ilya Sutskever</strong></span><span class="item-summary-text">無本人新動態（Wikipedia 命中為《Artificial》電影條目，已列於上方人物動態節；其餘命中皆雜訊）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Ilya Sutskever</strong> — 無本人新動態（Wikipedia 命中為《Artificial》電影條目，已列於上方人物動態節；其餘命中皆雜訊）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-4-1">
+      <div class="item-header" onclick="toggleItem('item-4-1')">
+        <span class="item-title"><strong>Andrej Karpathy</strong></span><span class="item-summary-text">無本人新動態（命中皆 LLM Wiki／skills pattern 第三方 repo，屬 11/17-19 已報生態後續）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Andrej Karpathy</strong> — 無本人新動態（命中皆 LLM Wiki／skills pattern 第三方 repo，屬 11/17-19 已報生態後續）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-4-2">
+      <div class="item-header" onclick="toggleItem('item-4-2')">
+        <span class="item-title"><strong>Kimi（月之暗面）／智譜</strong></span><span class="item-summary-text">無新動態（命中皆 7/17 WAIC K3 舊聞回溯、11/27 Reuters 後續轉載與第三方評測）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Kimi（月之暗面）／智譜</strong> — 無新動態（命中皆 7/17 WAIC K3 舊聞回溯、11/27 Reuters 後續轉載與第三方評測）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-4-3">
+      <div class="item-header" onclick="toggleItem('item-4-3')">
+        <span class="item-title"><strong>Thinking Machines</strong></span><span class="item-summary-text">無新版本（Crusoe $65M 合約已於 11/30 補報；Forbes／Multiples.vc 公司頁與 exec moves 為舊資訊彙整；$5B 融資輪仍無公司官宣）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Thinking Machines</strong> — 無新版本（Crusoe $65M 合約已於 11/30 補報；Forbes／Multiples.vc 公司頁與 exec moves 為舊資訊彙整；$5B 融資輪仍無公司官宣）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-4-4">
+      <div class="item-header" onclick="toggleItem('item-4-4')">
+        <span class="item-title"><strong>PrismML</strong></span><span class="item-summary-text">無新版本（Bonsai 27B 為 11/20 舊公告；X「Ternary Bonsai 8B」經前查為 4 月舊帖；vocus 12/04 文為 Qwen4 比較文、提及 Ternary Bonsai 2.5 非新發布）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>PrismML</strong> — 無新版本（Bonsai 27B 為 11/20 舊公告；X「Ternary Bonsai 8B」經前查為 4 月舊帖；vocus 12/04 文為 Qwen4 比較文、提及 Ternary Bonsai 2.5 非新發布）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-4-5">
+      <div class="item-header" onclick="toggleItem('item-4-5')">
+        <span class="item-title"><strong>英偉達 AI 研究</strong></span><span class="item-summary-text">NVIDIA Blog RSS 仍無回應</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>英偉達 AI 研究</strong> — NVIDIA Blog RSS 仍無回應。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-4-6">
+      <div class="item-header" onclick="toggleItem('item-4-6')">
+        <span class="item-title"><strong>Bolt（v0.dev）</strong></span><span class="item-summary-text">無新版本（命中為 12/04 Better Design 評測文與第三方比較/調查數據）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Bolt（v0.dev）</strong> — 無新版本（命中為 12/04 Better Design 評測文與第三方比較/調查數據）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-4-7">
+      <div class="item-header" onclick="toggleItem('item-4-7')">
+        <span class="item-title"><strong>產品君</strong></span><span class="item-summary-text">無新核心項目（命中為上半年 AI 生圖盤點舊文、中央社 TikTok 雜訊與 X 榜单收藏）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>產品君</strong> — 無新核心項目（命中為上半年 AI 生圖盤點舊文、中央社 TikTok 雜訊與 X 榜单收藏）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-4-8">
+      <div class="item-header" onclick="toggleItem('item-4-8')">
+        <span class="item-title"><strong>OpenClaw</strong></span><span class="item-summary-text">無新版本（v2026.12.2 12/03 已於 12/04 報導）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>OpenClaw</strong> — 無新版本（v2026.12.2 12/03 已於 12/04 報導）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-4-9">
+      <div class="item-header" onclick="toggleItem('item-4-9')">
+        <span class="item-title"><strong>r/LocalLLaMA</strong></span><span class="item-summary-text">Reddit API 仍無回應；SearXNG 無搜尋結果</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>r/LocalLLaMA</strong> — Reddit API 仍無回應；SearXNG 無搜尋結果。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-4-10">
+      <div class="item-header" onclick="toggleItem('item-4-10')">
+        <span class="item-title"><strong>開源模型榜（HF）</strong></span><span class="item-summary-text">無新上榜（Qwen3.8-27B 20.9k likes 仍居榜首，較前日 20.9k 持平；FLUX.1-dev、LTX-2.5、DeepSeek-R1、Kimi-K3、sam3、Kokoro-82M 等皆舊模型）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>開源模型榜（HF）</strong> — 無新上榜（Qwen3.8-27B 20.9k likes 仍居榜首，較前日 20.9k 持平；FLUX.1-dev、LTX-2.5、DeepSeek-R1、Kimi-K3、sam3、Kokoro-82M 等皆舊模型）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-4-11">
+      <div class="item-header" onclick="toggleItem('item-4-11')">
+        <span class="item-title"><strong>NVIDIA Blog RSS</strong></span><span class="item-summary-text">仍無回應</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>NVIDIA Blog RSS</strong> — 仍無回應。</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>由 Hermes Agent 產生</footer>
+<script>
+function toggleSection(id) {
+    var el = document.getElementById(id);
+    el.classList.toggle('collapsed');
+}
+function toggleItem(id) {
+    var el = document.getElementById(id);
+    el.classList.toggle('expanded');
+}
+</script>
+</body>
+</html>
