@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日追蹤 - 2026-12-06</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "Microsoft JhengHei", "Segoe UI", Helvetica, Arial, sans-serif;
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 24px 16px;
+    line-height: 1.7;
+    color: #24292e;
+    background: #fafbfc;
+}
+h1 {
+    font-size: 1.8em;
+    border-bottom: 2px solid #e1e4e8;
+    padding-bottom: 12px;
+    margin-bottom: 24px;
+}
+.section {
+    margin-bottom: 16px;
+    background: #fff;
+    border: 1px solid #e1e4e8;
+    border-radius: 6px;
+    overflow: hidden;
+}
+.section-header {
+    display: flex;
+    align-items: center;
+    padding: 12px 16px;
+    background: #f6f8fa;
+    cursor: pointer;
+    user-select: none;
+    transition: background 0.2s;
+}
+.section-header:hover { background: #eef1f4; }
+.section-title {
+    flex: 1;
+    font-size: 1.1em;
+    font-weight: 600;
+    color: #0366d6;
+}
+.section-toggle {
+    font-size: 0.8em;
+    color: #6a737d;
+    transition: transform 0.2s;
+}
+.section.collapsed .section-toggle { transform: rotate(0deg); }
+.section-body { /* 預設展開 */ }
+.section.collapsed .section-body { display: none; }
+.item {
+    padding: 12px 16px;
+    border-top: 1px solid #eef1f4;
+}
+.item-header {
+    cursor: pointer;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+.item-title {
+    font-weight: 600;
+    font-size: 1em;
+    color: #24292e;
+}
+.item-summary-text {
+    font-size: 0.9em;
+    color: #586069;
+    margin-top: 4px;
+    display: block;
+    line-height: 1.5;
+}
+.item-toggle {
+    font-size: 0.7em;
+    color: #6a737d;
+    margin-top: 4px;
+    transition: transform 0.2s;
+    flex-shrink: 0;
+}
+.item.expanded .item-toggle { transform: rotate(90deg); }
+.item-detail {
+    display: none;
+    padding: 8px 0 0 16px;
+    font-size: 0.9em;
+    color: #586069;
+    line-height: 1.6;
+    border-left: 2px solid #e1e4e8;
+    margin-top: 8px;
+}
+.item.expanded .item-detail { display: block; }
+.item-detail a {
+    color: #0366d6;
+    text-decoration: none;
+}
+.item-detail a:hover { text-decoration: underline; }
+footer {
+    margin-top: 32px;
+    padding-top: 16px;
+    border-top: 1px solid #e1e4e8;
+    text-align: center;
+    color: #6a737d;
+    font-size: 0.85em;
+}
+</style>
+</head>
+<body>
+<h1>AI 每日追蹤 - 2026-12-06</h1>
+
+<div class="section" id="sec-0">
+  <div class="section-header" onclick="toggleSection('sec-0')">
+    <span class="section-title">英偉達（Huang 聽證後續，接 12-04 已報參院聽證）</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-0-0">
+      <div class="item-header" onclick="toggleItem('item-0-0')">
+        <span class="item-title"><strong>CNBC 報導 16 顆 A800 曾訓練中國長光衛星 AI、伊朗購入衛星後用於鎖定美軍基地（12/03）</strong></span><span class="item-summary-text">依德州私人情資公司 Tesari 提供、CNBC 翻閱的文件：長光衛星技術（Jilin-1 衛星網路，2026 年 5 月因衛星影像協助伊朗攻擊沙烏地阿拉伯與約旦美軍基地而遭美國國務院制裁）2025/7 投稿 arXiv 的論文「CGEarthEye」顯示，其高解析遠感視覺基礎模型以 16 顆 A800 訓練、用於從衛星影像識別軍事目標；伊朗革命衛隊 2024/9 購入的 TEE-01B 衛星曾在 3 月伊朗對美軍基地發動無人機與飛彈攻擊前後拍攝關鍵美軍設施。A800 在 2022-23 部分期間可合法對中國商業用途銷售、2023 起列入出口管制；NVIDIA 聲明稱 A800 為四代前產品、2023 年後不再銷售、當年出貨符合出口管制。同場 12/03 參院銀行委員會聽證中，參議員 Jim Banks 就此問 Huang「這讓你感覺如何？」，Huang 答「非常糟糕，先生（Terrible, sir）」，稱不清楚老晶片如何流到該用途、將調查後回覆</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>CNBC 報導 16 顆 A800 曾訓練中國長光衛星 AI、伊朗購入衛星後用於鎖定美軍基地（12/03）</strong> — 依德州私人情資公司 Tesari 提供、CNBC 翻閱的文件：長光衛星技術（Jilin-1 衛星網路，2026 年 5 月因衛星影像協助伊朗攻擊沙烏地阿拉伯與約旦美軍基地而遭美國國務院制裁）2025/7 投稿 arXiv 的論文「CGEarthEye」顯示，其高解析遠感視覺基礎模型以 16 顆 A800 訓練、用於從衛星影像識別軍事目標；伊朗革命衛隊 2024/9 購入的 TEE-01B 衛星曾在 3 月伊朗對美軍基地發動無人機與飛彈攻擊前後拍攝關鍵美軍設施。A800 在 2022-23 部分期間可合法對中國商業用途銷售、2023 起列入出口管制；NVIDIA 聲明稱 A800 為四代前產品、2023 年後不再銷售、當年出貨符合出口管制。同場 12/03 參院銀行委員會聽證中，參議員 Jim Banks 就此問 Huang「這讓你感覺如何？」，Huang 答「非常糟糕，先生（Terrible, sir）」，稱不清楚老晶片如何流到該用途、將調查後回覆。<a href="https://www.cnbc.com/2026-12-03/nvidia-china-iran-satellite-attack.html" target="_blank">[CNBC]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-1">
+  <div class="section-header" onclick="toggleSection('sec-1')">
+    <span class="section-title">工具與框架</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-1-0">
+      <div class="item-header" onclick="toggleItem('item-1-0')">
+        <span class="item-title"><strong>OpenClaw v2026.12.3（12/05，最新穩定版 patch）</strong></span><span class="item-summary-text">(1) 插件安裝安全性：安裝中途中斷的插件，其 capabilities 未獲批准前無法載入（#211376）；(2) 訊息存取規則：WhatsApp 與 Matrix 在 allowlist 沒有可用條目時拒絕訊息、連結送件者（linked senders）轉發大批訊息時保留其角色（#207441、#146433、#210083、#211304）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>OpenClaw v2026.12.3（12/05，最新穩定版 patch）</strong> — (1) 插件安裝安全性：安裝中途中斷的插件，其 capabilities 未獲批准前無法載入（#211376）；(2) 訊息存取規則：WhatsApp 與 Matrix 在 allowlist 沒有可用條目時拒絕訊息、連結送件者（linked senders）轉發大批訊息時保留其角色（#207441、#146433、#210083、#211304）。<a href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.3" target="_blank">[GitHub Release]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-1-1">
+      <div class="item-header" onclick="toggleItem('item-1-1')">
+        <span class="item-title"><strong>OpenClaw v2026.12.6-beta.1（12/04，新 12.6 週期首個 pre-release）</strong></span><span class="item-summary-text">(1) 共享 session 而不用共享一切：可邀請他人在角色限制內對個別 session 讀取、建議或寄發訊息，並在 Control UI 或 iPhone 上管理其存取權（#204899、#204920、#210195、#210552、#210571）；(2) 重新設計 iPhone 聊天：側欄可見釘選與活躍聊天、可從原生 sheet 切換模型與 effort</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>OpenClaw v2026.12.6-beta.1（12/04，新 12.6 週期首個 pre-release）</strong> — (1) 共享 session 而不用共享一切：可邀請他人在角色限制內對個別 session 讀取、建議或寄發訊息，並在 Control UI 或 iPhone 上管理其存取權（#204899、#204920、#210195、#210552、#210571）；(2) 重新設計 iPhone 聊天：側欄可見釘選與活躍聊天、可從原生 sheet 切換模型與 effort。<a href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.1" target="_blank">[GitHub Release]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-2">
+  <div class="section-header" onclick="toggleSection('sec-2')">
+    <span class="section-title">Kimi（月之暗面，未見項目補報）</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-2-0">
+      <div class="item-header" onclick="toggleItem('item-2-0')">
+        <span class="item-title"><strong>Kimi 發布「遊戲開發與創意工作解決方案」（11/2，過去 7 天報告未涵蓋）</strong></span><span class="item-summary-text">基於 K3.1 Pro 模型、Kimi Code 與 Kimi Work Agent 產品，並接入 Unity、Unreal Engine、Blender 等專業工具插件：自動拆解企劃需求為工程／美術／數值任務、直接編輯既有專案檔案產出可試玩原型，並將發行運營中的玩家回饋帶回下一輪迭代；官方案例含 UE 5.8 內 3,600 萬三角面場景、Blender 機場雨林場景渲染 17.5 秒 1080p 展示影片，演示中 K3.1 Pro 無人干預連續工作 20 小時</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Kimi 發布「遊戲開發與創意工作解決方案」（11/2，過去 7 天報告未涵蓋）</strong> — 基於 K3.1 Pro 模型、Kimi Code 與 Kimi Work Agent 產品，並接入 Unity、Unreal Engine、Blender 等專業工具插件：自動拆解企劃需求為工程／美術／數值任務、直接編輯既有專案檔案產出可試玩原型，並將發行運營中的玩家回饋帶回下一輪迭代；官方案例含 UE 5.8 內 3,600 萬三角面場景、Blender 機場雨林場景渲染 17.5 秒 1080p 展示影片，演示中 K3.1 Pro 無人干預連續工作 20 小時。<a href="https://www.donews.com/news/detail/8/6763312.html" target="_blank">[DoNews]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-3">
+  <div class="section-header" onclick="toggleSection('sec-3')">
+    <span class="section-title">PrismML</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-3-0">
+      <div class="item-header" onclick="toggleItem('item-3-0')">
+        <span class="item-title"><strong>第三方 8GB GPU 實測：Bonsai 27B vs Qwen 4-bit（12/05，WindowsForum）</strong></span><span class="item-summary-text">測 PrismML 第二代三元量化 Bonsai 27B（基於 Qwen3）在 8GB GPU 的本地推論：速度快速可用，但 coding 任務上錯誤率偏高（&quot;coding errors slip through&quot;）；屬第三方評測數據、非官方基準</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>第三方 8GB GPU 實測：Bonsai 27B vs Qwen 4-bit（12/05，WindowsForum）</strong> — 測 PrismML 第二代三元量化 Bonsai 27B（基於 Qwen3）在 8GB GPU 的本地推論：速度快速可用，但 coding 任務上錯誤率偏高（&quot;coding errors slip through&quot;）；屬第三方評測數據、非官方基準。<a href="https://windowsforum.com/news/bonsai-27b-vs-qwen-4-bit-fast-local-ai-on-8gb-gpus-but-coding-errors-slip-through.455477/latest" target="_blank">[WindowsForum]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-4">
+  <div class="section-header" onclick="toggleSection('sec-4')">
+    <span class="section-title">論文（arXiv，12/03 提交批次）</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-4-0">
+      <div class="item-header" onclick="toggleItem('item-4-0')">
+        <span class="item-title"><strong>Agentic Geometric Perception（2612.06322）</strong></span><span class="item-summary-text">把 agent 式 test-time 計算帶入幾何感知（從視覺觀察恢復 3D 結構與運動）：不用任務特定訓練，以現成 coding agent 把既有方法當工具、為每個樣本寫出並執行量身打造的推論程序（讓 agent 搜尋「推論程序本身」）；跨 12 個任務（相機／物體姿態估計、點追蹤、視圖合成）在 16 個基準設定中 15 個勝過最強既有方法，準確度最高提升 5.8x，且 agent 構造的程式揭示了有用的資訊組合與幾何推理方向</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Agentic Geometric Perception（2612.06322）</strong> — 把 agent 式 test-time 計算帶入幾何感知（從視覺觀察恢復 3D 結構與運動）：不用任務特定訓練，以現成 coding agent 把既有方法當工具、為每個樣本寫出並執行量身打造的推論程序（讓 agent 搜尋「推論程序本身」）；跨 12 個任務（相機／物體姿態估計、點追蹤、視圖合成）在 16 個基準設定中 15 個勝過最強既有方法，準確度最高提升 5.8x，且 agent 構造的程式揭示了有用的資訊組合與幾何推理方向。<a href="https://arxiv.org/abs/2612.06322" target="_blank">[arXiv]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-4-1">
+      <div class="item-header" onclick="toggleItem('item-4-1')">
+        <span class="item-title"><strong>LiteCa：訓練免的 DiT 特徵快取省記憶體框架（2612.06318）</strong></span><span class="item-summary-text">針對特徵快取加速 Diffusion Transformer 時模組層級快取的記憶體開銷：觀察到 AdaLN 調變參數具低秩結構，據此建立可調秩的更緊湊快取表示以對應不同記憶體預算，另加 Test-Time Correction 在不改原推測方法下提升生成品質；對近期 DiT 模型：特徵快取記憶體較模組級快取減少 90-99%，推論速度與生成品質同時提升、達 state-of-the-art</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>LiteCa：訓練免的 DiT 特徵快取省記憶體框架（2612.06318）</strong> — 針對特徵快取加速 Diffusion Transformer 時模組層級快取的記憶體開銷：觀察到 AdaLN 調變參數具低秩結構，據此建立可調秩的更緊湊快取表示以對應不同記憶體預算，另加 Test-Time Correction 在不改原推測方法下提升生成品質；對近期 DiT 模型：特徵快取記憶體較模組級快取減少 90-99%，推論速度與生成品質同時提升、達 state-of-the-art。<a href="https://arxiv.org/abs/2612.06318" target="_blank">[arXiv]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-4-2">
+      <div class="item-header" onclick="toggleItem('item-4-2')">
+        <span class="item-title"><strong>WDDQ：50 GPU 小時內從零訓練高表現影片擴散世界模型（2612.06312，Cornell Plan Lab）</strong></span><span class="item-summary-text">針對自回歸影片擴散訓練世界模型成本過高、開源研究被迫限於微調既有模型的限制：為 Minecraft 世界模型開發高壓縮潛空間 autoencoder、高保真 causal diffusion decoder，以及結合高效 masked predictor 與「以 predictor 輸出為條件生成潛幀」之擴散模型的架構；此配方在不到 50 GPU 小時內從零訓練出超越既有開源模型的世界模型，且不需蒸餾預訓練視覺編碼器、不需對特定場景過擬合、不需 3D 位置／幾何的優先資訊</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>WDDQ：50 GPU 小時內從零訓練高表現影片擴散世界模型（2612.06312，Cornell Plan Lab）</strong> — 針對自回歸影片擴散訓練世界模型成本過高、開源研究被迫限於微調既有模型的限制：為 Minecraft 世界模型開發高壓縮潛空間 autoencoder、高保真 causal diffusion decoder，以及結合高效 masked predictor 與「以 predictor 輸出為條件生成潛幀」之擴散模型的架構；此配方在不到 50 GPU 小時內從零訓練出超越既有開源模型的世界模型，且不需蒸餾預訓練視覺編碼器、不需對特定場景過擬合、不需 3D 位置／幾何的優先資訊。<a href="https://arxiv.org/abs/2612.06312" target="_blank">[arXiv]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-5">
+  <div class="section-header" onclick="toggleSection('sec-5')">
+    <span class="section-title">無新動態／資料源狀態</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-5-0">
+      <div class="item-header" onclick="toggleItem('item-5-0')">
+        <span class="item-title"><strong>Ilya Sutskever</strong></span><span class="item-summary-text">無本人新動態（命中皆雜訊：Google Scholar 頁、ESPN 影片、Wikipedia《Artificial》舊條目）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Ilya Sutskever</strong> — 無本人新動態（命中皆雜訊：Google Scholar 頁、ESPN 影片、Wikipedia《Artificial》舊條目）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-5-1">
+      <div class="item-header" onclick="toggleItem('item-5-1')">
+        <span class="item-title"><strong>Andrej Karpathy</strong></span><span class="item-summary-text">無本人新動態（命中為 LLM Wiki 方法論第三方解讀與 karpathy-skills／agenthub 生態 repo，屬 11/17-19 已報生態後續）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Andrej Karpathy</strong> — 無本人新動態（命中為 LLM Wiki 方法論第三方解讀與 karpathy-skills／agenthub 生態 repo，屬 11/17-19 已報生態後續）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-5-2">
+      <div class="item-header" onclick="toggleItem('item-5-2')">
+        <span class="item-title"><strong>阿里通義（Qwen）</strong></span><span class="item-summary-text">無新發布（vocus「Qwen4 35B 越級挑戰 Qwen3.8 Flash Next 125B？」為 12/04 第三方比較文，Qwen4-35B-A3B 本體已於 12/05 報導；Qwen3.8-27B 21.0k likes 仍居 HF 榜首、非新發布）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>阿里通義（Qwen）</strong> — 無新發布（vocus「Qwen4 35B 越級挑戰 Qwen3.8 Flash Next 125B？」為 12/04 第三方比較文，Qwen4-35B-A3B 本體已於 12/05 報導；Qwen3.8-27B 21.0k likes 仍居 HF 榜首、非新發布）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-5-3">
+      <div class="item-header" onclick="toggleItem('item-5-3')">
+        <span class="item-title"><strong>Thinking Machines</strong></span><span class="item-summary-text">無新版本（Inkling 系列皆 11 月舊公告、X「K2.5 on Tinker」為 2/9 舊帖；$5B 融資輪仍無公司官宣）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Thinking Machines</strong> — 無新版本（Inkling 系列皆 11 月舊公告、X「K2.5 on Tinker」為 2/9 舊帖；$5B 融資輪仍無公司官宣）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-5-4">
+      <div class="item-header" onclick="toggleItem('item-5-4')">
+        <span class="item-title"><strong>英偉達 AI 研究</strong></span><span class="item-summary-text">NVIDIA Blog RSS 仍無回應（本日 A800／伊朗衛星報導經搜尋補抓、已併入英偉達節）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>英偉達 AI 研究</strong> — NVIDIA Blog RSS 仍無回應（本日 A800／伊朗衛星報導經搜尋補抓、已併入英偉達節）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-5-5">
+      <div class="item-header" onclick="toggleItem('item-5-5')">
+        <span class="item-title"><strong>Bolt（v0.dev）</strong></span><span class="item-summary-text">無新版本（命中為 12/05 Better Design 評測文與第三方比較／排名文）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Bolt（v0.dev）</strong> — 無新版本（命中為 12/05 Better Design 評測文與第三方比較／排名文）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-5-6">
+      <div class="item-header" onclick="toggleItem('item-5-6')">
+        <span class="item-title"><strong>產品君</strong></span><span class="item-summary-text">無新核心項目（命中為國產大模型盤點與中央社雜訊；NVIDIA／伊朗衛星命中已併入英偉達節）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>產品君</strong> — 無新核心項目（命中為國產大模型盤點與中央社雜訊；NVIDIA／伊朗衛星命中已併入英偉達節）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-5-7">
+      <div class="item-header" onclick="toggleItem('item-5-7')">
+        <span class="item-title"><strong>Hermes Agent</strong></span><span class="item-summary-text">無新版本（canary.20261204T064749Z-v0.23.6 已於 12/05 報導、仍為目前最新；完整策展版 release notes 仍留待 v0.24.0）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Hermes Agent</strong> — 無新版本（canary.20261204T064749Z-v0.23.6 已於 12/05 報導、仍為目前最新；完整策展版 release notes 仍留待 v0.24.0）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-5-8">
+      <div class="item-header" onclick="toggleItem('item-5-8')">
+        <span class="item-title"><strong>Unsloth.ai</strong></span><span class="item-summary-text">無新版本（v0.1.927/928-beta 12/04 皆為「Qwen4」同批後續 beta 提交、已被 12/05 已報之 v0.1.929-beta 涵蓋）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Unsloth.ai</strong> — 無新版本（v0.1.927/928-beta 12/04 皆為「Qwen4」同批後續 beta 提交、已被 12/05 已報之 v0.1.929-beta 涵蓋）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-5-9">
+      <div class="item-header" onclick="toggleItem('item-5-9')">
+        <span class="item-title"><strong>r/LocalLLaMA</strong></span><span class="item-summary-text">Reddit API 仍無回應；SearXNG 命中為一般帖，無新榜眼級熱帖</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>r/LocalLLaMA</strong> — Reddit API 仍無回應；SearXNG 命中為一般帖，無新榜眼級熱帖。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-5-10">
+      <div class="item-header" onclick="toggleItem('item-5-10')">
+        <span class="item-title"><strong>開源模型榜（HF）</strong></span><span class="item-summary-text">無新上榜（Qwen3.8-27B 21.0k likes 居榜首、較前日 20.9k 微增；FLUX.1-dev、LTX-2.5、DeepSeek-R1、Kimi-K3 等皆舊模型）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>開源模型榜（HF）</strong> — 無新上榜（Qwen3.8-27B 21.0k likes 居榜首、較前日 20.9k 微增；FLUX.1-dev、LTX-2.5、DeepSeek-R1、Kimi-K3 等皆舊模型）。</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>由 Hermes Agent 產生</footer>
+<script>
+function toggleSection(id) {
+    var el = document.getElementById(id);
+    el.classList.toggle('collapsed');
+}
+function toggleItem(id) {
+    var el = document.getElementById(id);
+    el.classList.toggle('expanded');
+}
+</script>
+</body>
+</html>
