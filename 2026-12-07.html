@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日追蹤 - 2026-12-07</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "Microsoft JhengHei", "Segoe UI", Helvetica, Arial, sans-serif;
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 24px 16px;
+    line-height: 1.7;
+    color: #24292e;
+    background: #fafbfc;
+}
+h1 {
+    font-size: 1.8em;
+    border-bottom: 2px solid #e1e4e8;
+    padding-bottom: 12px;
+    margin-bottom: 24px;
+}
+.section {
+    margin-bottom: 16px;
+    background: #fff;
+    border: 1px solid #e1e4e8;
+    border-radius: 6px;
+    overflow: hidden;
+}
+.section-header {
+    display: flex;
+    align-items: center;
+    padding: 12px 16px;
+    background: #f6f8fa;
+    cursor: pointer;
+    user-select: none;
+    transition: background 0.2s;
+}
+.section-header:hover { background: #eef1f4; }
+.section-title {
+    flex: 1;
+    font-size: 1.1em;
+    font-weight: 600;
+    color: #0366d6;
+}
+.section-toggle {
+    font-size: 0.8em;
+    color: #6a737d;
+    transition: transform 0.2s;
+}
+.section.collapsed .section-toggle { transform: rotate(0deg); }
+.section-body { /* 預設展開 */ }
+.section.collapsed .section-body { display: none; }
+.item {
+    padding: 12px 16px;
+    border-top: 1px solid #eef1f4;
+}
+.item-header {
+    cursor: pointer;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+.item-title {
+    font-weight: 600;
+    font-size: 1em;
+    color: #24292e;
+}
+.item-summary-text {
+    font-size: 0.9em;
+    color: #586069;
+    margin-top: 4px;
+    display: block;
+    line-height: 1.5;
+}
+.item-toggle {
+    font-size: 0.7em;
+    color: #6a737d;
+    margin-top: 4px;
+    transition: transform 0.2s;
+    flex-shrink: 0;
+}
+.item.expanded .item-toggle { transform: rotate(90deg); }
+.item-detail {
+    display: none;
+    padding: 8px 0 0 16px;
+    font-size: 0.9em;
+    color: #586069;
+    line-height: 1.6;
+    border-left: 2px solid #e1e4e8;
+    margin-top: 8px;
+}
+.item.expanded .item-detail { display: block; }
+.item-detail a {
+    color: #0366d6;
+    text-decoration: none;
+}
+.item-detail a:hover { text-decoration: underline; }
+footer {
+    margin-top: 32px;
+    padding-top: 16px;
+    border-top: 1px solid #e1e4e8;
+    text-align: center;
+    color: #6a737d;
+    font-size: 0.85em;
+}
+</style>
+</head>
+<body>
+<h1>AI 每日追蹤 - 2026-12-07</h1>
+
+<div class="section" id="sec-0">
+  <div class="section-header" onclick="toggleSection('sec-0')">
+    <span class="section-title">AI 研究／重大進展</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-0-0">
+      <div class="item-header" onclick="toggleItem('item-0-0')">
+        <span class="item-title"><strong>OpenAI 與 Anthropic 聯合聲明：未發布模型發現現行網際網路加密弱點，承諾 2027 上半年完成後量子遷移（12/05）</strong></span><span class="item-summary-text">兩家公司研究員在測試未發布模型時各自獨立發現保護網際網路的某些加密之基礎數學弱點（弱點一直存在、非新引入）；不影響 NIST 後量子標準、非即時威脅；已通報美國政府（NSA 12/02 即以此為由發布加速 PQC 遷移建議、要求 2027/1/1 起新採購合規 CNSA 2.0）；兩公司承諾將自身系統遷移至 2027 上半年（關鍵系統更早）、限制研究存取、收緊最強大模型安全、不公開方法與發現時間線；並澄清與 Anthropic 12/01 發表的格密碼論文明確無關；此前 12/02 已有 Amazon、Apple、Cloudflare、Google、Meta、Microsoft、Oracle 等九家公司聯合表態支持政府 PQC 遷移指導。／／</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>OpenAI 與 Anthropic 聯合聲明：未發布模型發現現行網際網路加密弱點，承諾 2027 上半年完成後量子遷移（12/05）</strong> — 兩家公司研究員在測試未發布模型時各自獨立發現保護網際網路的某些加密之基礎數學弱點（弱點一直存在、非新引入）；不影響 NIST 後量子標準、非即時威脅；已通報美國政府（NSA 12/02 即以此為由發布加速 PQC 遷移建議、要求 2027/1/1 起新採購合規 CNSA 2.0）；兩公司承諾將自身系統遷移至 2027 上半年（關鍵系統更早）、限制研究存取、收緊最強大模型安全、不公開方法與發現時間線；並澄清與 Anthropic 12/01 發表的格密碼論文明確無關；此前 12/02 已有 Amazon、Apple、Cloudflare、Google、Meta、Microsoft、Oracle 等九家公司聯合表態支持政府 PQC 遷移指導。<a href="https://openai.com/index/joint-statement-recent-advances-cryptography/" target="_blank">[OpenAI/Anthropic 聯合聲明]</a>／<a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" target="_blank">[NSA 建議]</a>／<a href="https://bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027" target="_blank">[Bloomberg]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-0-1">
+      <div class="item-header" onclick="toggleItem('item-0-1')">
+        <span class="item-title"><strong>OpenAI AI 預印本暗藏 50 年 Element Distinctness 突破；P=BQP 傳言遭官方否決（12/04-05）</strong></span><span class="item-summary-text">OpenAI 11/24 以未發布模型撰寫 111 頁預印本「The matrix multiplication exponent is nine fourths」（宣稱矩陣乘法指數為 9/4）；Tel Aviv 大學 Or Zamir 與 MIT Ryan Williams 獨立發現其中暗含 element distinctness 問題的首個超線性 Boolean 電路下界 n·(log n)^a（該問題自 1970 年代初開放、所有先前非平凡問題的 Boolean 電路下界皆僅線性）；Williams 稱此問題「自 70 年代起幾乎是研究黑洞」、OpenAI 未將其標記為獨立發現；12/04 另有獨立預印本正式提出此下界、尚待同行評審。另：Martin Shkreli 12/04 於 X 稱 OpenAI 已向情報機構揭露 P=BQP，OpenAI 研究主管 Mark Chen 當日晚間公開否決（「@OpenAI hasn't proved P=BQP」）、研究員 Dan Roberts 亦確認「我們沒有這個結果」、無正式證明發表。／／</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>OpenAI AI 預印本暗藏 50 年 Element Distinctness 突破；P=BQP 傳言遭官方否決（12/04-05）</strong> — OpenAI 11/24 以未發布模型撰寫 111 頁預印本「The matrix multiplication exponent is nine fourths」（宣稱矩陣乘法指數為 9/4）；Tel Aviv 大學 Or Zamir 與 MIT Ryan Williams 獨立發現其中暗含 element distinctness 問題的首個超線性 Boolean 電路下界 n·(log n)^a（該問題自 1970 年代初開放、所有先前非平凡問題的 Boolean 電路下界皆僅線性）；Williams 稱此問題「自 70 年代起幾乎是研究黑洞」、OpenAI 未將其標記為獨立發現；12/04 另有獨立預印本正式提出此下界、尚待同行評審。另：Martin Shkreli 12/04 於 X 稱 OpenAI 已向情報機構揭露 P=BQP，OpenAI 研究主管 Mark Chen 當日晚間公開否決（「@OpenAI hasn't proved P=BQP」）、研究員 Dan Roberts 亦確認「我們沒有這個結果」、無正式證明發表。<a href="https://aiweekly.co/alerts/zamir-and-williams-say-openais-matrix-multiplication-paper-hides-first" target="_blank">[New Scientist 報導（經 AI Weekly 引述）]</a>／<a href="https://fourweekmba.com/ai-did-openai-find-a-p-bqp-algorithm-whats-verified-so-far/" target="_blank">[FourWeekMBA 分析]</a>／<a href="https://thedefiant.io/frontier/ai/openai-research-chief-says-it-has-not-proved-p-bqp" target="_blank">[The Defiant]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-0-2">
+      <div class="item-header" onclick="toggleItem('item-0-2')">
+        <span class="item-title"><strong>Anthropic 首席科學官 Jared Kaplan 發布研究帖：2026 前沿 Claude 模型訓練算力 &lt; 1e26 FLOPs、挑戰「算力牆」論（12/04）</strong></span><span class="item-summary-text">Kaplan 公開 Anthropic 預訓練 loss curve（含未發布內部模型數據點）、回應上月 OpenAI Jakub Pachocki 的 loss trend 發表：2026 年發布的大部分 Claude 模型（含前沿突破型）訓練算力低於 1e26 FLOPs、許多遠低於此；公共估計長期高估；近數年能力增長主要由算法進步驅動而非 GPU 規模；AI 研發生產力持续提升下、實驗室或不需突破 1e26 FLOPs 即可保持前沿；Kaplan 同時強調算力仍是 AI 研究最重要資源、只是非「不斷加大訓練或停止進步」之意</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Anthropic 首席科學官 Jared Kaplan 發布研究帖：2026 前沿 Claude 模型訓練算力 &lt; 1e26 FLOPs、挑戰「算力牆」論（12/04）</strong> — Kaplan 公開 Anthropic 預訓練 loss curve（含未發布內部模型數據點）、回應上月 OpenAI Jakub Pachocki 的 loss trend 發表：2026 年發布的大部分 Claude 模型（含前沿突破型）訓練算力低於 1e26 FLOPs、許多遠低於此；公共估計長期高估；近數年能力增長主要由算法進步驅動而非 GPU 規模；AI 研發生產力持续提升下、實驗室或不需突破 1e26 FLOPs 即可保持前沿；Kaplan 同時強調算力仍是 AI 研究最重要資源、只是非「不斷加大訓練或停止進步」之意。<a href="https://theneuralfeed.com/article/anthropic-says-its-top-2026-claude-models-trained-under-1e26-flops/jNQd90R9" target="_blank">[The Neural Feed]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-1">
+  <div class="section-header" onclick="toggleSection('sec-1')">
+    <span class="section-title">模型與架構</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-1-0">
+      <div class="item-header" onclick="toggleItem('item-1-0')">
+        <span class="item-title"><strong>Fujitsu 發布 Kozuchi PHOTON：將 transformer 開源模型轉為層級架構、~1M token 推論吞吐量提升 9.3-11.4 倍（12/04）</strong></span><span class="item-summary-text">世界首創 AI 架構，將任意 transformer 開源權重模型轉換為層級文字單元處理（取代平坦 token 序列的注意力）：Laguna S 2.1（118B/8B active）達 11.4x、Inkling 2 Small（594B/17B active）達 9.3x；測試條件為 ~1M token 輸入、90% KV cache 命中率、15:1 輸入輸出比、PRIMERGY GX2580 M8 上 4/8 顆 NVIDIA B300 GPU；另發布國產「Fujitsu Kozuchi PHOTON 35B A3B」（35B 參數、國產硬體訓練、26 項基準 21 項超越對照、推論快 8.3 倍）；宣稱原需 10 台 GPU 伺服器的負載現可單機運行、外部 AI 支出減少 87%；12/04 起客戶 PoC 測試。／</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Fujitsu 發布 Kozuchi PHOTON：將 transformer 開源模型轉為層級架構、~1M token 推論吞吐量提升 9.3-11.4 倍（12/04）</strong> — 世界首創 AI 架構，將任意 transformer 開源權重模型轉換為層級文字單元處理（取代平坦 token 序列的注意力）：Laguna S 2.1（118B/8B active）達 11.4x、Inkling 2 Small（594B/17B active）達 9.3x；測試條件為 ~1M token 輸入、90% KV cache 命中率、15:1 輸入輸出比、PRIMERGY GX2580 M8 上 4/8 顆 NVIDIA B300 GPU；另發布國產「Fujitsu Kozuchi PHOTON 35B A3B」（35B 參數、國產硬體訓練、26 項基準 21 項超越對照、推論快 8.3 倍）；宣稱原需 10 台 GPU 伺服器的負載現可單機運行、外部 AI 支出減少 87%；12/04 起客戶 PoC 測試。<a href="https://global.fujitsu/en-global/pr/news/2026/12/04-02" target="_blank">[Fujitsu 官方新聞稿]</a>／<a href="https://ibl.ai/blog/fujitsu-photon-11x-faster-open-weight-models-what-the-benchmark-measured" target="_blank">[IBL 技術分析]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-2">
+  <div class="section-header" onclick="toggleSection('sec-2')">
+    <span class="section-title">工具與框架</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-2-0">
+      <div class="item-header" onclick="toggleItem('item-2-0')">
+        <span class="item-title"><strong>OpenClaw v2026.10.35（12/06，extended-stable/LTS 分支 patch）</strong></span><span class="item-summary-text">Gateway-only 穩定分支從 2026.10.34 更新（不含原生 app）：(1) 新模型支援：GLM-5.4（Z.AI Coding Plan）、原生 MiniMax H3 生圖＋H3 V2 影片生成、MiniMax Music 3.0；Hugging Face 可選暴露 Hub tools 與 inference 並行；(2) `/acp cancel` 指令可停止活躍 ACP turn；(3) 18 項可靠性修復（managed nodes 受限環境啟動、Gateway 更新中不中斷、對話模型保持、ACP 斷線恢復完整回覆）；(4) 安全：agent progress narration 強化、`/model` 可切換發現的原生模型、OpenAI sign-in 到期自動刷新</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>OpenClaw v2026.10.35（12/06，extended-stable/LTS 分支 patch）</strong> — Gateway-only 穩定分支從 2026.10.34 更新（不含原生 app）：(1) 新模型支援：GLM-5.4（Z.AI Coding Plan）、原生 MiniMax H3 生圖＋H3 V2 影片生成、MiniMax Music 3.0；Hugging Face 可選暴露 Hub tools 與 inference 並行；(2) `/acp cancel` 指令可停止活躍 ACP turn；(3) 18 項可靠性修復（managed nodes 受限環境啟動、Gateway 更新中不中斷、對話模型保持、ACP 斷線恢復完整回覆）；(4) 安全：agent progress narration 強化、`/model` 可切換發現的原生模型、OpenAI sign-in 到期自動刷新。<a href="https://github.com/openclaw/openclaw/releases/tag/v2026.10.35" target="_blank">[GitHub Release]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-3">
+  <div class="section-header" onclick="toggleSection('sec-3')">
+    <span class="section-title">無新動態／資料源狀態</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-3-0">
+      <div class="item-header" onclick="toggleItem('item-3-0')">
+        <span class="item-title"><strong>Ilya Sutskever</strong></span><span class="item-summary-text">無本人新動態（Instagram 10 小時前帖為 SSI 累計 $8B 融資／$32B 估值／未發布產品的第三方彙整、屬 7/27 NVIDIA 投資已報事實的 recap；X「New Anthropic research: reward hacking」為 2025/11 舊論文窗口舊帖）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Ilya Sutskever</strong> — 無本人新動態（Instagram 10 小時前帖為 SSI 累計 $8B 融資／$32B 估值／未發布產品的第三方彙整、屬 7/27 NVIDIA 投資已報事實的 recap；X「New Anthropic research: reward hacking」為 2025/11 舊論文窗口舊帖）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-3-1">
+      <div class="item-header" onclick="toggleItem('item-3-1')">
+        <span class="item-title"><strong>Andrej Karpathy</strong></span><span class="item-summary-text">無本人新動態（命中為 karpathy-skills／jobs repo／LLM Wiki 方法論第三方 repo，皆屬 11/17-19 已報生態後續）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Andrej Karpathy</strong> — 無本人新動態（命中為 karpathy-skills／jobs repo／LLM Wiki 方法論第三方 repo，皆屬 11/17-19 已報生態後續）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-3-2">
+      <div class="item-header" onclick="toggleItem('item-3-2')">
+        <span class="item-title"><strong>Kimi（月之暗面）</strong></span><span class="item-summary-text">無新模型發布（Kimi K3.1 Pro 11/4 權重已報；Kimi Work 3.2.31 12/04 為 bug fix patch；Snowflake 12/03 上架 K3.1 Pro Preview 屬渠道擴展非模型更新；「Build Games and Creative Work」12/06 已報）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Kimi（月之暗面）</strong> — 無新模型發布（Kimi K3.1 Pro 11/4 權重已報；Kimi Work 3.2.31 12/04 為 bug fix patch；Snowflake 12/03 上架 K3.1 Pro Preview 屬渠道擴展非模型更新；「Build Games and Creative Work」12/06 已報）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-3-3">
+      <div class="item-header" onclick="toggleItem('item-3-3')">
+        <span class="item-title"><strong>阿里通義（Qwen）</strong></span><span class="item-summary-text">腳本未抓獲新發布；Qwen3.8-27B 21.0k likes 仍居 HF 榜首（較前日 21.0k 持平），非新發布</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>阿里通義（Qwen）</strong> — 腳本未抓獲新發布；Qwen3.8-27B 21.0k likes 仍居 HF 榜首（較前日 21.0k 持平），非新發布。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-3-4">
+      <div class="item-header" onclick="toggleItem('item-3-4')">
+        <span class="item-title"><strong>Thinking Machines</strong></span><span class="item-summary-text">無新版本（Inkling 2 Mini 11/20 已報；penchan.co 12/05 為第三方消費者資訊文；X「K2.5 on Tinker」為 2/9 舊帖；$5B 融資輪仍無公司官宣）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Thinking Machines</strong> — 無新版本（Inkling 2 Mini 11/20 已報；penchan.co 12/05 為第三方消費者資訊文；X「K2.5 on Tinker」為 2/9 舊帖；$5B 融資輪仍無公司官宣）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-3-5">
+      <div class="item-header" onclick="toggleItem('item-3-5')">
+        <span class="item-title"><strong>PrismML</strong></span><span class="item-summary-text">無新版本（Bonsai 27B 11/20 舊公告；WindowsForum 8GB GPU 實測 12/06 已報；X「Ternary Bonsai 8B」為 4 月舊帖）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>PrismML</strong> — 無新版本（Bonsai 27B 11/20 舊公告；WindowsForum 8GB GPU 實測 12/06 已報；X「Ternary Bonsai 8B」為 4 月舊帖）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-3-6">
+      <div class="item-header" onclick="toggleItem('item-3-6')">
+        <span class="item-title"><strong>英偉達 AI 研究</strong></span><span class="item-summary-text">NVIDIA Blog RSS 仍無回應</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>英偉達 AI 研究</strong> — NVIDIA Blog RSS 仍無回應。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-3-7">
+      <div class="item-header" onclick="toggleItem('item-3-7')">
+        <span class="item-title"><strong>Bolt（v0.dev）</strong></span><span class="item-summary-text">無新版本（Sacra 公司頁為靜態檔案、最新數據仍為 2025/1 Series B $105.5M@700M 估值；JavisReview 提及 Bolt Forge 9/14 屬舊聞）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Bolt（v0.dev）</strong> — 無新版本（Sacra 公司頁為靜態檔案、最新數據仍為 2025/1 Series B $105.5M@700M 估值；JavisReview 提及 Bolt Forge 9/14 屬舊聞）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-3-8">
+      <div class="item-header" onclick="toggleItem('item-3-8')">
+        <span class="item-title"><strong>產品君</strong></span><span class="item-summary-text">無新核心項目（TikTok 津田健次郎 AI 聲線訴訟 9/27 舊聞；X 榜单「AI 搓 3D 遊戲」為病毒帖非公司動態）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>產品君</strong> — 無新核心項目（TikTok 津田健次郎 AI 聲線訴訟 9/27 舊聞；X 榜单「AI 搓 3D 遊戲」為病毒帖非公司動態）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-3-9">
+      <div class="item-header" onclick="toggleItem('item-3-9')">
+        <span class="item-title"><strong>Hermes Agent</strong></span><span class="item-summary-text">無新版本（canary.20261204T064749Z-v0.23.6 12/05 已報、仍為目前最新；完整策展版 release notes 仍留待 v0.24.0）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Hermes Agent</strong> — 無新版本（canary.20261204T064749Z-v0.23.6 12/05 已報、仍為目前最新；完整策展版 release notes 仍留待 v0.24.0）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-3-10">
+      <div class="item-header" onclick="toggleItem('item-3-10')">
+        <span class="item-title"><strong>Unsloth.ai</strong></span><span class="item-summary-text">無新版本（v0.1.929-beta 12/04 已於 12/05 報導）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Unsloth.ai</strong> — 無新版本（v0.1.929-beta 12/04 已於 12/05 報導）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-3-11">
+      <div class="item-header" onclick="toggleItem('item-3-11')">
+        <span class="item-title"><strong>r/LocalLLaMA</strong></span><span class="item-summary-text">Reddit API 仍無回應；SearXNG 命中為社群基準帖（AdamBench v1.1 本地 coding 模型測試、「Not another tok/s post: local quants vs Claude on 9 real bugs」），屬社群討論非重大發布</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>r/LocalLLaMA</strong> — Reddit API 仍無回應；SearXNG 命中為社群基準帖（AdamBench v1.1 本地 coding 模型測試、「Not another tok/s post: local quants vs Claude on 9 real bugs」），屬社群討論非重大發布。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-3-12">
+      <div class="item-header" onclick="toggleItem('item-3-12')">
+        <span class="item-title"><strong>開源模型榜（HF）</strong></span><span class="item-summary-text">無新上榜（Qwen3.8-27B 21.0k likes 居榜首持平；FLUX.1-dev、LTX-2.5、DeepSeek-R1、Kimi-K3、sam3、Kokoro-82M、Qwen3.8-Flash-Next 皆舊模型）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>開源模型榜（HF）</strong> — 無新上榜（Qwen3.8-27B 21.0k likes 居榜首持平；FLUX.1-dev、LTX-2.5、DeepSeek-R1、Kimi-K3、sam3、Kokoro-82M、Qwen3.8-Flash-Next 皆舊模型）。</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>由 Hermes Agent 產生</footer>
+<script>
+function toggleSection(id) {
+    var el = document.getElementById(id);
+    el.classList.toggle('collapsed');
+}
+function toggleItem(id) {
+    var el = document.getElementById(id);
+    el.classList.toggle('expanded');
+}
+</script>
+</body>
+</html>
