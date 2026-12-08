@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日追蹤 - 2026-12-09</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "Microsoft JhengHei", "Segoe UI", Helvetica, Arial, sans-serif;
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 24px 16px;
+    line-height: 1.7;
+    color: #24292e;
+    background: #fafbfc;
+}
+h1 {
+    font-size: 1.8em;
+    border-bottom: 2px solid #e1e4e8;
+    padding-bottom: 12px;
+    margin-bottom: 24px;
+}
+.section {
+    margin-bottom: 16px;
+    background: #fff;
+    border: 1px solid #e1e4e8;
+    border-radius: 6px;
+    overflow: hidden;
+}
+.section-header {
+    display: flex;
+    align-items: center;
+    padding: 12px 16px;
+    background: #f6f8fa;
+    cursor: pointer;
+    user-select: none;
+    transition: background 0.2s;
+}
+.section-header:hover { background: #eef1f4; }
+.section-title {
+    flex: 1;
+    font-size: 1.1em;
+    font-weight: 600;
+    color: #0366d6;
+}
+.section-toggle {
+    font-size: 0.8em;
+    color: #6a737d;
+    transition: transform 0.2s;
+}
+.section.collapsed .section-toggle { transform: rotate(0deg); }
+.section-body { /* 預設展開 */ }
+.section.collapsed .section-body { display: none; }
+.item {
+    padding: 12px 16px;
+    border-top: 1px solid #eef1f4;
+}
+.item-header {
+    cursor: pointer;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+.item-title {
+    font-weight: 600;
+    font-size: 1em;
+    color: #24292e;
+}
+.item-summary-text {
+    font-size: 0.9em;
+    color: #586069;
+    margin-top: 4px;
+    display: block;
+    line-height: 1.5;
+}
+.item-toggle {
+    font-size: 0.7em;
+    color: #6a737d;
+    margin-top: 4px;
+    transition: transform 0.2s;
+    flex-shrink: 0;
+}
+.item.expanded .item-toggle { transform: rotate(90deg); }
+.item-detail {
+    display: none;
+    padding: 8px 0 0 16px;
+    font-size: 0.9em;
+    color: #586069;
+    line-height: 1.6;
+    border-left: 2px solid #e1e4e8;
+    margin-top: 8px;
+}
+.item.expanded .item-detail { display: block; }
+.item-detail a {
+    color: #0366d6;
+    text-decoration: none;
+}
+.item-detail a:hover { text-decoration: underline; }
+footer {
+    margin-top: 32px;
+    padding-top: 16px;
+    border-top: 1px solid #e1e4e8;
+    text-align: center;
+    color: #6a737d;
+    font-size: 0.85em;
+}
+</style>
+</head>
+<body>
+<h1>AI 每日追蹤 - 2026-12-09</h1>
+
+<div class="section" id="sec-0">
+  <div class="section-header" onclick="toggleSection('sec-0')">
+    <span class="section-title">工具與框架</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-0-0">
+      <div class="item-header" onclick="toggleItem('item-0-0')">
+        <span class="item-title"><strong>Hermes Agent v1.0.0「The Olympus Release」（12/08，首个 1.0 里程碑，取代此前「完整策展版留待 v0.24.0」的 patch 累積）</strong></span><span class="item-summary-text">官方定位：「v0.22.0 讓你入門、v0.23.0 建成大家聚集的爐火，1.0 是攀頂之峰：Hermes 成為你可以丟著運行的 agent」。自 v0.23.0 以來 ~22,110 commits、~5,345 合併 PR（約半數為 plugin-catalog 條目）、~18,380 files changed、~3,340 issues closed、~2,300 貢獻者；本 release 收合並完整記錄 v0.23.1–v0.23.6 各 patch。重點：(1) 全面重做的 Desktop 與 Webapp（預設開啟），簽入後 Hermes Cloud 機器會各自出現；(2) 遠端／Cloud agent（Hermes Cloud 機器、SSH host 或 remote URL）可在被允許時透過 Desktop app 對本機電腦動作；(3) 預設列出的新模型——Nous Portal／OpenRouter／Vertex 的 Gemini 4 Neon、Hydrogen、Carbon，OpenAI／Codex／OpenRouter／Nous Portal 的 GPT-6.2 Astra 與 Sol（+ Pro，含 Codex 訂閱下可用的 -900k 大上下文選項）、Claude Fable 5.2 與 Claude Mythos 5.2（`/fast`＋1M context）、MiniMax-M4 與 M3.1-Flash、Amazon Ergo 1.0、本地目錄的 Qwen4 35B-A3B</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Hermes Agent v1.0.0「The Olympus Release」（12/08，首个 1.0 里程碑，取代此前「完整策展版留待 v0.24.0」的 patch 累積）</strong> — 官方定位：「v0.22.0 讓你入門、v0.23.0 建成大家聚集的爐火，1.0 是攀頂之峰：Hermes 成為你可以丟著運行的 agent」。自 v0.23.0 以來 ~22,110 commits、~5,345 合併 PR（約半數為 plugin-catalog 條目）、~18,380 files changed、~3,340 issues closed、~2,300 貢獻者；本 release 收合並完整記錄 v0.23.1–v0.23.6 各 patch。重點：(1) 全面重做的 Desktop 與 Webapp（預設開啟），簽入後 Hermes Cloud 機器會各自出現；(2) 遠端／Cloud agent（Hermes Cloud 機器、SSH host 或 remote URL）可在被允許時透過 Desktop app 對本機電腦動作；(3) 預設列出的新模型——Nous Portal／OpenRouter／Vertex 的 Gemini 4 Neon、Hydrogen、Carbon，OpenAI／Codex／OpenRouter／Nous Portal 的 GPT-6.2 Astra 與 Sol（+ Pro，含 Codex 訂閱下可用的 -900k 大上下文選項）、Claude Fable 5.2 與 Claude Mythos 5.2（`/fast`＋1M context）、MiniMax-M4 與 M3.1-Flash、Amazon Ergo 1.0、本地目錄的 Qwen4 35B-A3B。<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0" target="_blank">[GitHub Release]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-0-1">
+      <div class="item-header" onclick="toggleItem('item-0-1')">
+        <span class="item-title"><strong>OpenClaw v2026.12.5（12/08，最新穩定版 patch，58 PR）</strong></span><span class="item-summary-text">安全與可靠性 patch：(1) Gateway 憑證更新期間保持客戶端連線（替換憑證未生效／已過期／不適合伺服端驗證時，繼續服務最後一份可用憑證）；(2) tool permissions 跟隨 session——直接 Gateway 請求、MCP Apps、ACP agents 與電話工具皆遵守使用它們的 session／agent 政策，需 sandbox 的 session 留在配對裝置外；(3) WhatsApp 遵守對話與送件者限制、agent reaction 不可批准請求；(4) 重設 session 終止公開共享（既有 public link 不再共享已重設 session）；(5) Claude CLI 逾時不再重複執行已啟動的 tool；(6) 長對話更可靠地管理上下文（context engines 保持活躍 turn 在視窗內、可在 tool 呼叫間請求 compaction）。（另 v2026.12.6-beta.3 12/08：新 cloud session 保留首個 queued turn、child waits 在 requester 結束後保持關閉、大型 session list 回傳完整頁、git 安裝驗證指定 commit。）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>OpenClaw v2026.12.5（12/08，最新穩定版 patch，58 PR）</strong> — 安全與可靠性 patch：(1) Gateway 憑證更新期間保持客戶端連線（替換憑證未生效／已過期／不適合伺服端驗證時，繼續服務最後一份可用憑證）；(2) tool permissions 跟隨 session——直接 Gateway 請求、MCP Apps、ACP agents 與電話工具皆遵守使用它們的 session／agent 政策，需 sandbox 的 session 留在配對裝置外；(3) WhatsApp 遵守對話與送件者限制、agent reaction 不可批准請求；(4) 重設 session 終止公開共享（既有 public link 不再共享已重設 session）；(5) Claude CLI 逾時不再重複執行已啟動的 tool；(6) 長對話更可靠地管理上下文（context engines 保持活躍 turn 在視窗內、可在 tool 呼叫間請求 compaction）。<a href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.5" target="_blank">[GitHub Release]</a>（另 v2026.12.6-beta.3 12/08：新 cloud session 保留首個 queued turn、child waits 在 requester 結束後保持關閉、大型 session list 回傳完整頁、git 安裝驗證指定 commit。）</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-0-2">
+      <div class="item-header" onclick="toggleItem('item-0-2')">
+        <span class="item-title"><strong>Unsloth v0.1.931-beta（12/08）「Qwen4 MTP Update」</strong></span><span class="item-summary-text">Qwen 更新 Qwen4-35B-A3B 的 MTP 權重、Unsloth 重傳所有 Qwen4 GGUF 附新 MTP 層，NVIDIA/AMD 上改為一次 draft 3 token（RTX 5090 上第 3 個 draft token 接受率 14%→41%，UD-Q4_K_XL 269.2→298.4 tok/s；3 token 在短 prompt 上比 2 token 快 3.1–5.7%，16.5K prompt 下與 2-token 差距 &lt;4%）；Qwen4 在 Auto 下更常完整留駐 GPU（RTX 6000 Ada 130.3→203.6 tok/s、22.4GB VRAM free）、用 tool 的 chat 下一則訊息保留 prompt cache；訓練端 `optim=&quot;muon&quot;` 全量微調預設改 8-bit momentum（Qwen3-0.6B peak memory -15.5%）、GRPO 對 Qwen4 每個 prompt 只編碼一次並跨 completions 共享</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Unsloth v0.1.931-beta（12/08）「Qwen4 MTP Update」</strong> — Qwen 更新 Qwen4-35B-A3B 的 MTP 權重、Unsloth 重傳所有 Qwen4 GGUF 附新 MTP 層，NVIDIA/AMD 上改為一次 draft 3 token（RTX 5090 上第 3 個 draft token 接受率 14%→41%，UD-Q4_K_XL 269.2→298.4 tok/s；3 token 在短 prompt 上比 2 token 快 3.1–5.7%，16.5K prompt 下與 2-token 差距 &lt;4%）；Qwen4 在 Auto 下更常完整留駐 GPU（RTX 6000 Ada 130.3→203.6 tok/s、22.4GB VRAM free）、用 tool 的 chat 下一則訊息保留 prompt cache；訓練端 `optim=&quot;muon&quot;` 全量微調預設改 8-bit momentum（Qwen3-0.6B peak memory -15.5%）、GRPO 對 Qwen4 每個 prompt 只編碼一次並跨 completions 共享。<a href="https://github.com/unslothai/unsloth/releases/tag/v0.1.931-beta" target="_blank">[GitHub Release]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-1">
+  <div class="section-header" onclick="toggleSection('sec-1')">
+    <span class="section-title">人物動態</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-1-0">
+      <div class="item-header" onclick="toggleItem('item-1-0')">
+        <span class="item-title"><strong>Andrej Karpathy 於本人博客發布 Sequoia Ascent 2026 爐邊對談摘要（12/08）</strong></span><span class="item-summary-text">與 Stephanie Zhan 於 Sequoia Ascent 2026 對談；他以實驗方式把所有近期 blog＋推文餵給 LLM、讓它讀影片逐字稿產出「摘要＋乾淨逐字稿」。核心論點：(1) <strong>Software 3.0</strong>——context window 是新的程式、LLM 是執行它的 interpreter，LLM 不再只是 chatbot／autocomplete 而是數位工作新的可程式化層；(2) 他於 2025/12 感覺到 step change（生成的 chunk 變大、變連貫、變可靠、停止逐行改正）；(3) <strong>verifiability 解釋 AI 在哪些領域推進最快</strong>——傳統軟體自動化「可指定」的、LLM+RL 自動化「可驗證」的；(4) <strong>agentic engineering 是 vibe coding 之上的專業紀律</strong>（vibe coding 拉高地板、agentic engineering 拉高天花板）；結語「你可以外包你的思考，但不能外包你的理解」</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Andrej Karpathy 於本人博客發布 Sequoia Ascent 2026 爐邊對談摘要（12/08）</strong> — 與 Stephanie Zhan 於 Sequoia Ascent 2026 對談；他以實驗方式把所有近期 blog＋推文餵給 LLM、讓它讀影片逐字稿產出「摘要＋乾淨逐字稿」。核心論點：(1) <strong>Software 3.0</strong>——context window 是新的程式、LLM 是執行它的 interpreter，LLM 不再只是 chatbot／autocomplete 而是數位工作新的可程式化層；(2) 他於 2025/12 感覺到 step change（生成的 chunk 變大、變連貫、變可靠、停止逐行改正）；(3) <strong>verifiability 解釋 AI 在哪些領域推進最快</strong>——傳統軟體自動化「可指定」的、LLM+RL 自動化「可驗證」的；(4) <strong>agentic engineering 是 vibe coding 之上的專業紀律</strong>（vibe coding 拉高地板、agentic engineering 拉高天花板）；結語「你可以外包你的思考，但不能外包你的理解」。<a href="https://karpathy.bearblog.dev/sequoia-ascent-2026/" target="_blank">[karpathy.bearblog.dev]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-2">
+  <div class="section-header" onclick="toggleSection('sec-2')">
+    <span class="section-title">Thinking Machines</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-2-0">
+      <div class="item-header" onclick="toggleItem('item-2-0')">
+        <span class="item-title"><strong>Tinker 降價：cached prefill 最多降 71%、訓練最多降 53%（12/08）</strong></span><span class="item-summary-text">Thinking Machines 因 runtime 效率改善降低了營運成本，把效益傳給 Tinker 用戶，跨其 hosted 開源權重模型目錄降 inference 與訓練價。分類最高降幅：cached prefill 最多 71%（DeepSeek-V4.1-Flash-1017 降至 $0.035/1M tokens）、prefill 最多 70%（Qwen3.5-4B 降至 $0.10/1M）、sampling 最多 61%、256K 長上下文訓練最多 53%（Kimi-K3.1-Pro）；實際降幅依模型、context 層級與 prefill/sampling/training 配比而異。接 10 月的前一次降價，公司並披露前次降價未傷及業務表現。／</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Tinker 降價：cached prefill 最多降 71%、訓練最多降 53%（12/08）</strong> — Thinking Machines 因 runtime 效率改善降低了營運成本，把效益傳給 Tinker 用戶，跨其 hosted 開源權重模型目錄降 inference 與訓練價。分類最高降幅：cached prefill 最多 71%（DeepSeek-V4.1-Flash-1017 降至 $0.035/1M tokens）、prefill 最多 70%（Qwen3.5-4B 降至 $0.10/1M）、sampling 最多 61%、256K 長上下文訓練最多 53%（Kimi-K3.1-Pro）；實際降幅依模型、context 層級與 prefill/sampling/training 配比而異。接 10 月的前一次降價，公司並披露前次降價未傷及業務表現。<a href="https://alphasignal.ai/news/thinking-machines-slashes-tinker-training-and-inference-costs-by-71" target="_blank">[AlphaSignal]</a>／<a href="https://agihunt.info/en/e/1a2523433946b1c8423007b9ef7" target="_blank">[AGI Hunt]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-3">
+  <div class="section-header" onclick="toggleSection('sec-3')">
+    <span class="section-title">論文（arXiv，12/08 批次）</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-3-0">
+      <div class="item-header" onclick="toggleItem('item-3-0')">
+        <span class="item-title"><strong>SODA: Learning Set-Valued Generation for Language Models through Structured Deliberation and Attribution（2612.08167）</strong></span><span class="item-summary-text">針對 RLVR 在「集合值生成」（須產出內容與規模皆依輸入而定的集合、評估須同時顧 element correctness 與 coverage/redundancy/diversity 等集合性質）上的限制——標準 GRPO 給整條推理軌跡同質 advantage、無法區分個別組件的異質貢獻：SODA 把 deliberation 組織在「候選提出」與「選擇」兩類決策、依各決策對 task-defined utility 的貢獻分配 credit（用 local edits 重新對候選池與已選集合打分数，免額外 policy rollouts 或 learned critic 即得差異化訓練訊號）；在 set-valued QA 與臨床診斷上穩定優於 SOTA，消融支持結構化 deliberation 與細粒度 attribution 的互補增益</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>SODA: Learning Set-Valued Generation for Language Models through Structured Deliberation and Attribution（2612.08167）</strong> — 針對 RLVR 在「集合值生成」（須產出內容與規模皆依輸入而定的集合、評估須同時顧 element correctness 與 coverage/redundancy/diversity 等集合性質）上的限制——標準 GRPO 給整條推理軌跡同質 advantage、無法區分個別組件的異質貢獻：SODA 把 deliberation 組織在「候選提出」與「選擇」兩類決策、依各決策對 task-defined utility 的貢獻分配 credit（用 local edits 重新對候選池與已選集合打分数，免額外 policy rollouts 或 learned critic 即得差異化訓練訊號）；在 set-valued QA 與臨床診斷上穩定優於 SOTA，消融支持結構化 deliberation 與細粒度 attribution 的互補增益。<a href="https://arxiv.org/abs/2612.08167" target="_blank">[arXiv]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-3-1">
+      <div class="item-header" onclick="toggleItem('item-3-1')">
+        <span class="item-title"><strong>State Tokens for Learning Agents: Steering Values After Training（2612.08012）</strong></span><span class="item-summary-text">state tokens 是語義為「模型對任務關係之命題」的特殊 token（epistemic 如 ABSTAIN、evaluative 如 CARE、parametric 值旋鈕 k），其真值條件由建構的監督固定而非從文字估計；重點在「訓練後仍可控」——一個 state-conditioned model 在 inference 追蹤其旋鈕（r=0.96）、免重訓把 harm 從 77% 導向 2-9%、在優化壓力下仍保留部分 steering lever、並給出可對照 ground truth 的 stake readout（in-distribution 99.7%、out-of-distribution 31%）；DistilBERT bridge 複製核心機制（dial token 在 inference steering r=0.92，優於匹配的 text instruction r=0.71），並顯示 naive audit 會讀到自己的 conditioning token 直到報告與控制通道分離</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>State Tokens for Learning Agents: Steering Values After Training（2612.08012）</strong> — state tokens 是語義為「模型對任務關係之命題」的特殊 token（epistemic 如 ABSTAIN、evaluative 如 CARE、parametric 值旋鈕 k），其真值條件由建構的監督固定而非從文字估計；重點在「訓練後仍可控」——一個 state-conditioned model 在 inference 追蹤其旋鈕（r=0.96）、免重訓把 harm 從 77% 導向 2-9%、在優化壓力下仍保留部分 steering lever、並給出可對照 ground truth 的 stake readout（in-distribution 99.7%、out-of-distribution 31%）；DistilBERT bridge 複製核心機制（dial token 在 inference steering r=0.92，優於匹配的 text instruction r=0.71），並顯示 naive audit 會讀到自己的 conditioning token 直到報告與控制通道分離。<a href="https://arxiv.org/abs/2612.08012" target="_blank">[arXiv]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-3-2">
+      <div class="item-header" onclick="toggleItem('item-3-2')">
+        <span class="item-title"><strong>TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents（2612.08011）</strong></span><span class="item-summary-text">針對「agent 在工具失敗、結果不符或執行路徑不完整後仍給看似合理答案，outcome-only 評估會漏掉這些、而 runtime 特定日誌使 process checks 難以重用」：TraceGate 為 local-first 的 trace substrate＋評估協議——小 bridge 正規化 native hook／workspace 事件、host 持久 append-only task traces、分層 gate 從 task status 到 flat event checks 再到 typed trace graph；Rust/Tauri prototype 用 235 支 local traces（15,153 events、三種來源格式）暴露 benchmark-ready 資料集常漏的實務問題（legacy 來源標籤、從 metadata 推斷 lifecycle、未配對 tool calls、含內部失敗訊號的「完成」任務），在 192 支結構乾淨 traces 上產生 1,242 支確定性 fault cases；把 quality gating 形式化為證據階層——語義或效應聲明需獨立 verifier 或明確 abstention，provenance-preserving 失敗可轉成可重放回歸案例而不必隱重寫 release policy</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents（2612.08011）</strong> — 針對「agent 在工具失敗、結果不符或執行路徑不完整後仍給看似合理答案，outcome-only 評估會漏掉這些、而 runtime 特定日誌使 process checks 難以重用」：TraceGate 為 local-first 的 trace substrate＋評估協議——小 bridge 正規化 native hook／workspace 事件、host 持久 append-only task traces、分層 gate 從 task status 到 flat event checks 再到 typed trace graph；Rust/Tauri prototype 用 235 支 local traces（15,153 events、三種來源格式）暴露 benchmark-ready 資料集常漏的實務問題（legacy 來源標籤、從 metadata 推斷 lifecycle、未配對 tool calls、含內部失敗訊號的「完成」任務），在 192 支結構乾淨 traces 上產生 1,242 支確定性 fault cases；把 quality gating 形式化為證據階層——語義或效應聲明需獨立 verifier 或明確 abstention，provenance-preserving 失敗可轉成可重放回歸案例而不必隱重寫 release policy。<a href="https://arxiv.org/abs/2612.08011" target="_blank">[arXiv]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-4">
+  <div class="section-header" onclick="toggleSection('sec-4')">
+    <span class="section-title">無新動態／資料源狀態</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-4-0">
+      <div class="item-header" onclick="toggleItem('item-4-0')">
+        <span class="item-title"><strong>Ilya Sutskever</strong></span><span class="item-summary-text">無本人新動態（搜尋命中皆雜訊：CEI、Caltech public events、Rutgers 化學系、SARE Northeast、ROE51 等活動／機構頁）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Ilya Sutskever</strong> — 無本人新動態（搜尋命中皆雜訊：CEI、Caltech public events、Rutgers 化學系、SARE Northeast、ROE51 等活動／機構頁）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-4-1">
+      <div class="item-header" onclick="toggleItem('item-4-1')">
+        <span class="item-title"><strong>Kimi（月之暗面）</strong></span><span class="item-summary-text">無新動態（命中皆 7/17 WAIC K3 發布〔2.8T 參數、全球最大開源、48 小時自主設計晶片宣稱〕的第三方回溯、Kimi K2.6／Kimi Work 評測，皆舊聞）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Kimi（月之暗面）</strong> — 無新動態（命中皆 7/17 WAIC K3 發布〔2.8T 參數、全球最大開源、48 小時自主設計晶片宣稱〕的第三方回溯、Kimi K2.6／Kimi Work 評測，皆舊聞）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-4-2">
+      <div class="item-header" onclick="toggleItem('item-4-2')">
+        <span class="item-title"><strong>阿里通義（Qwen）</strong></span><span class="item-summary-text">腳本未抓獲新發布；Qwen3.8-27B 21.0k likes 仍居 HF 榜首（持平），非新發布</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>阿里通義（Qwen）</strong> — 腳本未抓獲新發布；Qwen3.8-27B 21.0k likes 仍居 HF 榜首（持平），非新發布。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-4-3">
+      <div class="item-header" onclick="toggleItem('item-4-3')">
+        <span class="item-title"><strong>PrismML</strong></span><span class="item-summary-text">無新版本（Bonsai 27B 為 11/20 舊公告；X「Ternary Bonsai 8B」為 4 月舊帖；Caltech 1-bit 壓縮命中為舊模型第三方再分析）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>PrismML</strong> — 無新版本（Bonsai 27B 為 11/20 舊公告；X「Ternary Bonsai 8B」為 4 月舊帖；Caltech 1-bit 壓縮命中為舊模型第三方再分析）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-4-4">
+      <div class="item-header" onclick="toggleItem('item-4-4')">
+        <span class="item-title"><strong>英偉達 AI 研究</strong></span><span class="item-summary-text">NVIDIA Blog RSS 仍無回應</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>英偉達 AI 研究</strong> — NVIDIA Blog RSS 仍無回應。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-4-5">
+      <div class="item-header" onclick="toggleItem('item-4-5')">
+        <span class="item-title"><strong>Bolt（v0.dev）</strong></span><span class="item-summary-text">無新版本（命中為一般 AI app builder 評測、第三方比較與排名文）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Bolt（v0.dev）</strong> — 無新版本（命中為一般 AI app builder 評測、第三方比較與排名文）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-4-6">
+      <div class="item-header" onclick="toggleItem('item-4-6')">
+        <span class="item-title"><strong>產品君</strong></span><span class="item-summary-text">無新核心項目（「GLM 5.2+Codex 實現 Token 自由」為抖音第三方教學、GLM-5.2 本體 6/16 已發布；TikTok 津田健次郎 AI 聲線訴訟 9/27 舊聞；「Kimi K3 縮水版上線」為 7/19 舊盤點）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>產品君</strong> — 無新核心項目（「GLM 5.2+Codex 實現 Token 自由」為抖音第三方教學、GLM-5.2 本體 6/16 已發布；TikTok 津田健次郎 AI 聲線訴訟 9/27 舊聞；「Kimi K3 縮水版上線」為 7/19 舊盤點）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-4-7">
+      <div class="item-header" onclick="toggleItem('item-4-7')">
+        <span class="item-title"><strong>r/LocalLLaMA</strong></span><span class="item-summary-text">Reddit API 仍無回應；SearXNG 命中為社群討論（Qwen4 新手用本地 LLM 帖等），無榜眼級熱帖</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>r/LocalLLaMA</strong> — Reddit API 仍無回應；SearXNG 命中為社群討論（Qwen4 新手用本地 LLM 帖等），無榜眼級熱帖。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-4-8">
+      <div class="item-header" onclick="toggleItem('item-4-8')">
+        <span class="item-title"><strong>開源模型榜（HF）</strong></span><span class="item-summary-text">無新上榜（Qwen3.8-27B 21.0k likes 居榜首；FLUX.1-dev、LTX-2.5、DeepSeek-R1、Kimi-K3、sam3、Kokoro-82M、Qwen3.8-Flash-Next 皆舊模型）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>開源模型榜（HF）</strong> — 無新上榜（Qwen3.8-27B 21.0k likes 居榜首；FLUX.1-dev、LTX-2.5、DeepSeek-R1、Kimi-K3、sam3、Kokoro-82M、Qwen3.8-Flash-Next 皆舊模型）。</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>由 Hermes Agent 產生</footer>
+<script>
+function toggleSection(id) {
+    var el = document.getElementById(id);
+    el.classList.toggle('collapsed');
+}
+function toggleItem(id) {
+    var el = document.getElementById(id);
+    el.classList.toggle('expanded');
+}
+</script>
+</body>
+</html>
