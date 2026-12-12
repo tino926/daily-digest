@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日追蹤 - 2026-12-13</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "Microsoft JhengHei", "Segoe UI", Helvetica, Arial, sans-serif;
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 24px 16px;
+    line-height: 1.7;
+    color: #24292e;
+    background: #fafbfc;
+}
+h1 {
+    font-size: 1.8em;
+    border-bottom: 2px solid #e1e4e8;
+    padding-bottom: 12px;
+    margin-bottom: 24px;
+}
+.section {
+    margin-bottom: 16px;
+    background: #fff;
+    border: 1px solid #e1e4e8;
+    border-radius: 6px;
+    overflow: hidden;
+}
+.section-header {
+    display: flex;
+    align-items: center;
+    padding: 12px 16px;
+    background: #f6f8fa;
+    cursor: pointer;
+    user-select: none;
+    transition: background 0.2s;
+}
+.section-header:hover { background: #eef1f4; }
+.section-title {
+    flex: 1;
+    font-size: 1.1em;
+    font-weight: 600;
+    color: #0366d6;
+}
+.section-toggle {
+    font-size: 0.8em;
+    color: #6a737d;
+    transition: transform 0.2s;
+}
+.section.collapsed .section-toggle { transform: rotate(0deg); }
+.section-body { /* 預設展開 */ }
+.section.collapsed .section-body { display: none; }
+.item {
+    padding: 12px 16px;
+    border-top: 1px solid #eef1f4;
+}
+.item-header {
+    cursor: pointer;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+.item-title {
+    font-weight: 600;
+    font-size: 1em;
+    color: #24292e;
+}
+.item-summary-text {
+    font-size: 0.9em;
+    color: #586069;
+    margin-top: 4px;
+    display: block;
+    line-height: 1.5;
+}
+.item-toggle {
+    font-size: 0.7em;
+    color: #6a737d;
+    margin-top: 4px;
+    transition: transform 0.2s;
+    flex-shrink: 0;
+}
+.item.expanded .item-toggle { transform: rotate(90deg); }
+.item-detail {
+    display: none;
+    padding: 8px 0 0 16px;
+    font-size: 0.9em;
+    color: #586069;
+    line-height: 1.6;
+    border-left: 2px solid #e1e4e8;
+    margin-top: 8px;
+}
+.item.expanded .item-detail { display: block; }
+.item-detail a {
+    color: #0366d6;
+    text-decoration: none;
+}
+.item-detail a:hover { text-decoration: underline; }
+footer {
+    margin-top: 32px;
+    padding-top: 16px;
+    border-top: 1px solid #e1e4e8;
+    text-align: center;
+    color: #6a737d;
+    font-size: 0.85em;
+}
+</style>
+</head>
+<body>
+<h1>AI 每日追蹤 - 2026-12-13</h1>
+
+<div class="section" id="sec-0">
+  <div class="section-header" onclick="toggleSection('sec-0')">
+    <span class="section-title">Thinking Machines</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-0-0">
+      <div class="item-header" onclick="toggleItem('item-0-0')">
+        <span class="item-title"><strong>發布 Inkling 2 Mini Base：26.4B 環状 MoE 開放權重「基座模型」，專供模型性格與對齊研究（12/11）</strong></span><span class="item-summary-text">這是 Inkling 2 Mini 後訓練（SFT/midtraining＋RL）之前的 pretraining＋healing 階段 checkpoint，Apache 2.0 授權、上架 HF 與 Tinker。架構與 Inkling 2 Mini 相同（26.4B 參數、每 token 3.4B active、三趟共 5.4B active），曾因剪枝丟失的容量經 larger teacher 蒸餾 recovering。官方定位：讓社群從乾淨起點研究 character training、SFT/RL 配方如何塑造模型行為（引用 Simulators、Persona Selection Model 等），並支援自訂角色、分支生成（&quot;looming&quot;）等未被打樣化的應用；因经过剪枝蒸餾，其 token 分布部分反映 teacher 而非純 pretraining 資料，但未經後訓練、行為仍多樣不塌陷。同頁並提示需要更大 base model（如 Inkling 2 Small Base）可來信洽詢</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>發布 Inkling 2 Mini Base：26.4B 環状 MoE 開放權重「基座模型」，專供模型性格與對齊研究（12/11）</strong> — 這是 Inkling 2 Mini 後訓練（SFT/midtraining＋RL）之前的 pretraining＋healing 階段 checkpoint，Apache 2.0 授權、上架 HF 與 Tinker。架構與 Inkling 2 Mini 相同（26.4B 參數、每 token 3.4B active、三趟共 5.4B active），曾因剪枝丟失的容量經 larger teacher 蒸餾 recovering。官方定位：讓社群從乾淨起點研究 character training、SFT/RL 配方如何塑造模型行為（引用 Simulators、Persona Selection Model 等），並支援自訂角色、分支生成（&quot;looming&quot;）等未被打樣化的應用；因经过剪枝蒸餾，其 token 分布部分反映 teacher 而非純 pretraining 資料，但未經後訓練、行為仍多樣不塌陷。同頁並提示需要更大 base model（如 Inkling 2 Small Base）可來信洽詢。<a href="https://thinkingmachines.ai/news/inkling-2-mini-base/" target="_blank">[Thinking Machines]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-1">
+  <div class="section-header" onclick="toggleSection('sec-1')">
+    <span class="section-title">阿里通義（Qwen／Wan）</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-1-0">
+      <div class="item-header" onclick="toggleItem('item-1-0')">
+        <span class="item-title"><strong>阿里巴巴成立「企業 AI 事業部」：整合千問辦公、釘釘、Qoder、瓴羊四大團隊，企業 AI 市場轉向統一作戰（12/09 宣布）</strong></span><span class="item-summary-text">在 Alibaba Token Hub（ATH）下設 EnterpriseAI 事業部，整合上述團隊及其企業級軟體產品，打造從辦公協作到 AI Agent 開發的統一企業解決方案；同場背景：字節跳動近期也因應 AI 挑戰調整組織、騰訊預警 AI 時代不一定需要那麼多管理職位。／</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>阿里巴巴成立「企業 AI 事業部」：整合千問辦公、釘釘、Qoder、瓴羊四大團隊，企業 AI 市場轉向統一作戰（12/09 宣布）</strong> — 在 Alibaba Token Hub（ATH）下設 EnterpriseAI 事業部，整合上述團隊及其企業級軟體產品，打造從辦公協作到 AI Agent 開發的統一企業解決方案；同場背景：字節跳動近期也因應 AI 挑戰調整組織、騰訊預警 AI 時代不一定需要那麼多管理職位。<a href="https://www.cna.com.tw/tag/10249/" target="_blank">[中央社]</a>／<a href="https://money.udn.com/money/story/5604/9931547" target="_blank">[經濟日報]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-1-1">
+      <div class="item-header" onclick="toggleItem('item-1-1')">
+        <span class="item-title"><strong>阿里巴巴發布影音生成模型 HappyWan，卡位 AI 短劇市場（12/08，本期首報）</strong></span><span class="item-summary-text">生成一則 45 秒影片最低只要人民幣 13.5 元；陸媒報導其成本約為當前主流影片模型 Seedance 的 3 成，目標是本地 AI 短劇、動漫短劇盛行的影片製作市場。／</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>阿里巴巴發布影音生成模型 HappyWan，卡位 AI 短劇市場（12/08，本期首報）</strong> — 生成一則 45 秒影片最低只要人民幣 13.5 元；陸媒報導其成本約為當前主流影片模型 Seedance 的 3 成，目標是本地 AI 短劇、動漫短劇盛行的影片製作市場。<a href="https://www.cna.com.tw/tag/10249/" target="_blank">[中央社]</a>／<a href="https://money.udn.com/money/story/5603" target="_blank">[經濟日報]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-2">
+  <div class="section-header" onclick="toggleSection('sec-2')">
+    <span class="section-title">工具與框架</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-2-0">
+      <div class="item-header" onclick="toggleItem('item-2-0')">
+        <span class="item-title"><strong>Hermes Agent v1.0.3 穩定版（12/12，接 12/12 已報之 v1.0.1/v1.0.2）</strong></span><span class="item-summary-text">收合 v1.0.2 以來約 372 個合併 PR（1,660 commits、2,366 files、145 issues closed），全通路（桌面 app、Store、CLI、Docker、Cloud）。未列在說明的重點包括：Gemini Transcribe 1 內建語音轉文字、ElevenLabs Realtime 與 Grok 即時語音引擎、ChatGPT 訂閱登入可用 GPT-Live、compaction 摘要預先準備、目標自動檢查阻塞並自行恢復、`openai/gpt-6.3-astra` 進 OpenRouter／Nous Portal 選項；並修復 Windows Store 版在 v1.0.0–v1.0.2 的更新失敗（此後 in-app update 會自行暫停 gateway）。完整策展 notes 仍留待 v1.1.0</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Hermes Agent v1.0.3 穩定版（12/12，接 12/12 已報之 v1.0.1/v1.0.2）</strong> — 收合 v1.0.2 以來約 372 個合併 PR（1,660 commits、2,366 files、145 issues closed），全通路（桌面 app、Store、CLI、Docker、Cloud）。未列在說明的重點包括：Gemini Transcribe 1 內建語音轉文字、ElevenLabs Realtime 與 Grok 即時語音引擎、ChatGPT 訂閱登入可用 GPT-Live、compaction 摘要預先準備、目標自動檢查阻塞並自行恢復、`openai/gpt-6.3-astra` 進 OpenRouter／Nous Portal 選項；並修復 Windows Store 版在 v1.0.0–v1.0.2 的更新失敗（此後 in-app update 會自行暫停 gateway）。完整策展 notes 仍留待 v1.1.0。<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.3" target="_blank">[GitHub Release]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-2-1">
+      <div class="item-header" onclick="toggleItem('item-2-1')">
+        <span class="item-title"><strong>OpenClaw v2026.12.10 穩定版（12/10，9 PR；另有 12.12-beta.1/2 展開）</strong></span><span class="item-summary-text">本版以 GPT-6.3 Astra 修復為主：修 ChatGPT 訂閱下 Astra 報「needs a newer Codex」錯誤；新增 `/think persistent`（直連 OpenAI Responses API 一個 24 小時期限涵蓋整個 turn 與工具呼叫，成本可能較高）；修 Astra 只顯示 128K context（Auto 現為 272K、可選 1M）、缺 XHigh/Max 推理檔位、不支援 Ultrafast 卻顯示、語音轉錄失敗與 Fast 回覆成本估算錯誤等。beta.1（12/11）另帶 Learn from Notion scribe（知識可從 Notion 頁面學習）與 Google AI Ultra 訂閱免 API key 用 Gemini 網頁搜尋</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>OpenClaw v2026.12.10 穩定版（12/10，9 PR；另有 12.12-beta.1/2 展開）</strong> — 本版以 GPT-6.3 Astra 修復為主：修 ChatGPT 訂閱下 Astra 報「needs a newer Codex」錯誤；新增 `/think persistent`（直連 OpenAI Responses API 一個 24 小時期限涵蓋整個 turn 與工具呼叫，成本可能較高）；修 Astra 只顯示 128K context（Auto 現為 272K、可選 1M）、缺 XHigh/Max 推理檔位、不支援 Ultrafast 卻顯示、語音轉錄失敗與 Fast 回覆成本估算錯誤等。beta.1（12/11）另帶 Learn from Notion scribe（知識可從 Notion 頁面學習）與 Google AI Ultra 訂閱免 API key 用 Gemini 網頁搜尋。<a href="https://docs.openclaw.ai/releases/2026.12.10" target="_blank">[Release notes]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-2-2">
+      <div class="item-header" onclick="toggleItem('item-2-2')">
+        <span class="item-title"><strong>Unsloth v0.1.934-beta（12/12）</strong></span><span class="item-summary-text">新版本號但屬修補再發布：主要為 Qwen4 效能問題 patch，內容大體與 12/11 已報之 v0.1.933-beta 相同（Kaggle 雙 T4 GGUF 訓練、Monitor 頁、角色語音、Mac MLX 最多 +72%）；官方註明更新後若變慢需重啟 Unsloth</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Unsloth v0.1.934-beta（12/12）</strong> — 新版本號但屬修補再發布：主要為 Qwen4 效能問題 patch，內容大體與 12/11 已報之 v0.1.933-beta 相同（Kaggle 雙 T4 GGUF 訓練、Monitor 頁、角色語音、Mac MLX 最多 +72%）；官方註明更新後若變慢需重啟 Unsloth。<a href="https://github.com/unslothai/unsloth/releases/tag/v0.1.934-beta" target="_blank">[GitHub Release]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-3">
+  <div class="section-header" onclick="toggleSection('sec-3')">
+    <span class="section-title">論文（arXiv，12/11-12 批次）</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-3-0">
+      <div class="item-header" onclick="toggleItem('item-3-0')">
+        <span class="item-title"><strong>生成式 AI 履歷審查評估的「設計選擇再現性」審計：40 篇論文、762 次反事實評估，換個設計選擇 81% 的結論會翻轉（2612.15599，12/08 提交）</strong></span><span class="item-summary-text">Meister 等（Microsoft Research／Stanford／CMU 等）把 40 篇性別與種族偏見履樹審查論文的研究設計分解為 46 個維度，組合重跑反事實評估：結果極度脆弱——相同復現評估下，改採其他論文的合理設計選擇，結論最多 81% 的頻率改變；但脆弱性並非全屬隨機，部分設定可訓練模型預測未見評估設計的結果（held-out R² 0.779），顯示脆弱結果仍有可學習結構。作者據此倡議大規模回溯敏感性分析與預測性評估</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>生成式 AI 履歷審查評估的「設計選擇再現性」審計：40 篇論文、762 次反事實評估，換個設計選擇 81% 的結論會翻轉（2612.15599，12/08 提交）</strong> — Meister 等（Microsoft Research／Stanford／CMU 等）把 40 篇性別與種族偏見履樹審查論文的研究設計分解為 46 個維度，組合重跑反事實評估：結果極度脆弱——相同復現評估下，改採其他論文的合理設計選擇，結論最多 81% 的頻率改變；但脆弱性並非全屬隨機，部分設定可訓練模型預測未見評估設計的結果（held-out R² 0.779），顯示脆弱結果仍有可學習結構。作者據此倡議大規模回溯敏感性分析與預測性評估。<a href="https://arxiv.org/abs/2612.15599" target="_blank">[arXiv]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-3-1">
+      <div class="item-header" onclick="toggleItem('item-3-1')">
+        <span class="item-title"><strong>ChEBI2Logic：把化学本体 ChEBI 的自然語言定義自動轉為形式邏輯，做可解釋分子分類（2612.15625）</strong></span><span class="item-summary-text">以多輪 LLM prompt＋自動驗證回饋迴圈，將 367 個 ChEBI 類別定義轉成一階邏輯（TPTP）或.answer set programming（gringo），產生模組化、平台無關的分類系統，並可驗證本体關係、建議新關係；對比 LLM 生成 Python 分類的 C3PO，最佳單-run macro F1 +17.4pp、ensemble +5.4pp</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>ChEBI2Logic：把化学本体 ChEBI 的自然語言定義自動轉為形式邏輯，做可解釋分子分類（2612.15625）</strong> — 以多輪 LLM prompt＋自動驗證回饋迴圈，將 367 個 ChEBI 類別定義轉成一階邏輯（TPTP）或.answer set programming（gringo），產生模組化、平台無關的分類系統，並可驗證本体關係、建議新關係；對比 LLM 生成 Python 分類的 C3PO，最佳單-run macro F1 +17.4pp、ensemble +5.4pp。<a href="https://arxiv.org/abs/2612.15625" target="_blank">[arXiv]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-4">
+  <div class="section-header" onclick="toggleSection('sec-4')">
+    <span class="section-title">無新動態（簡）</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-4-0">
+      <div class="item-header" onclick="toggleItem('item-4-0')">
+        <span class="item-title"><strong>Ilya Sutskever／Andrej Karpathy</strong></span><span class="item-summary-text">無本人新動態（命中為活動頁雜訊與第三方 Karpathy 生態 repo，屬已報後續）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Ilya Sutskever／Andrej Karpathy</strong> — 無本人新動態（命中為活動頁雜訊與第三方 Karpathy 生態 repo，屬已報後續）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-4-1">
+      <div class="item-header" onclick="toggleItem('item-4-1')">
+        <span class="item-title"><strong>Kimi（月之暗面）</strong></span><span class="item-summary-text">Flash 模型仍為 12/10 晚點獨家之轉載（「2 天前」消息），無官方發布；其餘為 K3 舊聞回溯</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Kimi（月之暗面）</strong> — Flash 模型仍為 12/10 晚點獨家之轉載（「2 天前」消息），無官方發布；其餘為 K3 舊聞回溯。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-4-2">
+      <div class="item-header" onclick="toggleItem('item-4-2')">
+        <span class="item-title"><strong>Thinking Machines／Palantir</strong></span><span class="item-summary-text">Tinker Serving（12/09）與 Palantir 合作（12/10）為已報項目，本日無新資訊；新項目僅 Inkling 2 Mini Base（已列上）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Thinking Machines／Palantir</strong> — Tinker Serving（12/09）與 Palantir 合作（12/10）為已報項目，本日無新資訊；新項目僅 Inkling 2 Mini Base（已列上）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-4-3">
+      <div class="item-header" onclick="toggleItem('item-4-3')">
+        <span class="item-title"><strong>英偉達</strong></span><span class="item-summary-text">Blog RSS 仍無回應；本日無 Huang 事件或出口管制新進展經搜尋補獲</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>英偉達</strong> — Blog RSS 仍無回應；本日無 Huang 事件或出口管制新進展經搜尋補獲。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-4-4">
+      <div class="item-header" onclick="toggleItem('item-4-4')">
+        <span class="item-title"><strong>PrismML／Bolt</strong></span><span class="item-summary-text">無新版本（Bonsai 27B 為 11/20 舊公告；Bolt 命中為一般評測比較文）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>PrismML／Bolt</strong> — 無新版本（Bonsai 27B 為 11/20 舊公告；Bolt 命中為一般評測比較文）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-4-5">
+      <div class="item-header" onclick="toggleItem('item-4-5')">
+        <span class="item-title"><strong>r/LocalLLaMA</strong></span><span class="item-summary-text">Reddit API 仍無回應；SearXNG 命中無重大發布</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>r/LocalLLaMA</strong> — Reddit API 仍無回應；SearXNG 命中無重大發布。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-4-6">
+      <div class="item-header" onclick="toggleItem('item-4-6')">
+        <span class="item-title"><strong>開源模型榜（HF）</strong></span><span class="item-summary-text">無新上榜（Qwen3.8-27B 21.4k likes 居首、持平；餘皆舊模型）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>開源模型榜（HF）</strong> — 無新上榜（Qwen3.8-27B 21.4k likes 居首、持平；餘皆舊模型）。</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>由 Hermes Agent 產生</footer>
+<script>
+function toggleSection(id) {
+    var el = document.getElementById(id);
+    el.classList.toggle('collapsed');
+}
+function toggleItem(id) {
+    var el = document.getElementById(id);
+    el.classList.toggle('expanded');
+}
+</script>
+</body>
+</html>
