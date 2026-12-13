@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日追蹤 - 2026-12-14</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "Microsoft JhengHei", "Segoe UI", Helvetica, Arial, sans-serif;
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 24px 16px;
+    line-height: 1.7;
+    color: #24292e;
+    background: #fafbfc;
+}
+h1 {
+    font-size: 1.8em;
+    border-bottom: 2px solid #e1e4e8;
+    padding-bottom: 12px;
+    margin-bottom: 24px;
+}
+.section {
+    margin-bottom: 16px;
+    background: #fff;
+    border: 1px solid #e1e4e8;
+    border-radius: 6px;
+    overflow: hidden;
+}
+.section-header {
+    display: flex;
+    align-items: center;
+    padding: 12px 16px;
+    background: #f6f8fa;
+    cursor: pointer;
+    user-select: none;
+    transition: background 0.2s;
+}
+.section-header:hover { background: #eef1f4; }
+.section-title {
+    flex: 1;
+    font-size: 1.1em;
+    font-weight: 600;
+    color: #0366d6;
+}
+.section-toggle {
+    font-size: 0.8em;
+    color: #6a737d;
+    transition: transform 0.2s;
+}
+.section.collapsed .section-toggle { transform: rotate(0deg); }
+.section-body { /* 預設展開 */ }
+.section.collapsed .section-body { display: none; }
+.item {
+    padding: 12px 16px;
+    border-top: 1px solid #eef1f4;
+}
+.item-header {
+    cursor: pointer;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+.item-title {
+    font-weight: 600;
+    font-size: 1em;
+    color: #24292e;
+}
+.item-summary-text {
+    font-size: 0.9em;
+    color: #586069;
+    margin-top: 4px;
+    display: block;
+    line-height: 1.5;
+}
+.item-toggle {
+    font-size: 0.7em;
+    color: #6a737d;
+    margin-top: 4px;
+    transition: transform 0.2s;
+    flex-shrink: 0;
+}
+.item.expanded .item-toggle { transform: rotate(90deg); }
+.item-detail {
+    display: none;
+    padding: 8px 0 0 16px;
+    font-size: 0.9em;
+    color: #586069;
+    line-height: 1.6;
+    border-left: 2px solid #e1e4e8;
+    margin-top: 8px;
+}
+.item.expanded .item-detail { display: block; }
+.item-detail a {
+    color: #0366d6;
+    text-decoration: none;
+}
+.item-detail a:hover { text-decoration: underline; }
+footer {
+    margin-top: 32px;
+    padding-top: 16px;
+    border-top: 1px solid #e1e4e8;
+    text-align: center;
+    color: #6a737d;
+    font-size: 0.85em;
+}
+</style>
+</head>
+<body>
+<h1>AI 每日追蹤 - 2026-12-14</h1>
+
+<div class="section" id="sec-0">
+  <div class="section-header" onclick="toggleSection('sec-0')">
+    <span class="section-title">英偉達（Huang 風暴後續，接 12/10 已報之密門作證與 NDAA 文本）</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-0-0">
+      <div class="item-header" onclick="toggleItem('item-0-0')">
+        <span class="item-title"><strong>黄仁勳宣布新商業模式：海外區域雲端業者的 AI 系統改「出租」不「出售」，Nvidia 保留所有權並配實體巡檢與定位追蹤，防晶片走私（12/10 宣布，12/13 報導）</strong></span><span class="item-summary-text">分析師指此舉將把一次性銷售換成重複性收入、但讓 Nvidia 承擔折舊中的硬體與保管風險；新框架將含定期實體檢查與驗證晶片／系統身分及位置技術，量產中的 Vera Rubin 晶片將優先、且僅經此模式供海外雲端業者。（Business Standard）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>黄仁勳宣布新商業模式：海外區域雲端業者的 AI 系統改「出租」不「出售」，Nvidia 保留所有權並配實體巡檢與定位追蹤，防晶片走私（12/10 宣布，12/13 報導）</strong> — 分析師指此舉將把一次性銷售換成重複性收入、但讓 Nvidia 承擔折舊中的硬體與保管風險；新框架將含定期實體檢查與驗證晶片／系統身分及位置技術，量產中的 Vera Rubin 晶片將優先、且僅經此模式供海外雲端業者。（Business Standard）<a href="https://www.business-standard.com/technology/tech-news/nvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware-126121300159_1.html" target="_blank">[報導]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-0-1">
+      <div class="item-header" onclick="toggleItem('item-0-1')">
+        <span class="item-title"><strong>調查擴大至行政層：參院可能傳喚國務卿 Rubio 與財長 Bessent 作證，Lutnick 定 12/17 赴參院銀行委員會作證（12/13）</strong></span><span class="item-summary-text">民主黨下週掌握參院後對晶片走私與出口管制執法的不會審計料加深；另司法部 12/08 起訴書已扩充，新增三項共謀罪名指控在逃的中國籍人士 Shuwei &quot;Sam&quot; Shao（涉嫌出資 Megaspeed 採購並運送裝有 Nvidia 晶片的伺服器）。NVDA 上周跌 8%、盤中觸 2026 年新低（12/11 收 $127.53，年内 -32%）；FQ3 營收 $115.8B（+103% YoY）、Q4 指引 $130B 已排除中國資料中心營收。／</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>調查擴大至行政層：參院可能傳喚國務卿 Rubio 與財長 Bessent 作證，Lutnick 定 12/17 赴參院銀行委員會作證（12/13）</strong> — 民主黨下週掌握參院後對晶片走私與出口管制執法的不會審計料加深；另司法部 12/08 起訴書已扩充，新增三項共謀罪名指控在逃的中國籍人士 Shuwei &quot;Sam&quot; Shao（涉嫌出資 Megaspeed 採購並運送裝有 Nvidia 晶片的伺服器）。NVDA 上周跌 8%、盤中觸 2026 年新低（12/11 收 $127.53，年内 -32%）；FQ3 營收 $115.8B（+103% YoY）、Q4 指引 $130B 已排除中國資料中心營收。<a href="https://www.yahoo.com/news/politics/articles/sen-kennedy-rubio-bessent-may-174958423.html" target="_blank">[Yahoo/Newsmax]</a>／<a href="https://247wallst.com/investing/2026/12/13/jensen-huang-got-his-nvidia-job-back-a-dec-17-senate-grilling-could-blow-up-his-comeback/" target="_blank">[247wallst]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-0-2">
+      <div class="item-header" onclick="toggleItem('item-0-2')">
+        <span class="item-title"><strong>12/09 SEC 文件：代理 CEO 期间共計 11 天的 CFO Colette Kress 獲 $20M 股票獎勵（另含 $15M 留任獎勵與 $250K 現金）；三名高管各獲 $15M 股票以穩住領導層（12/13 報導）</strong></span><span class="item-summary-text">背景：Huang 11/11 辭職、11/23 平板決議 reinstated；同期還有股東集體訴訟與財務報導控制缺失揭露</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>12/09 SEC 文件：代理 CEO 期间共計 11 天的 CFO Colette Kress 獲 $20M 股票獎勵（另含 $15M 留任獎勵與 $250K 現金）；三名高管各獲 $15M 股票以穩住領導層（12/13 報導）</strong> — 背景：Huang 11/11 辭職、11/23 平板決議 reinstated；同期還有股東集體訴訟與財務報導控制缺失揭露。<a href="https://www.sacbee.com/entertainment/living/article318534404.html" target="_blank">[Sacramento Bee]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-1">
+  <div class="section-header" onclick="toggleSection('sec-1')">
+    <span class="section-title">工具與框架</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-1-0">
+      <div class="item-header" onclick="toggleItem('item-1-0')">
+        <span class="item-title"><strong>OpenClaw v2026.12.12-beta.2（12/12，接 12/13 已報之 v2026.12.10 穩定版與 beta.1）</strong></span><span class="item-summary-text">新資訊：GPT-6.3 Astra 可搭配內建 Codex runtime 使用、並選 Persistent reasoning；OpenClaw ID remote sessions 即時顯示 browser/desktop 畫面、chat 可渲染 Mermaid 圖；graceful restart 時 chat recovery 保留部分已確認回覆、已確認 follow-ups 繼續執行；修復 Access 選項不相容時不自動提權、Linux NVIDIA GPU 環境桌面版啟動失敗等</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>OpenClaw v2026.12.12-beta.2（12/12，接 12/13 已報之 v2026.12.10 穩定版與 beta.1）</strong> — 新資訊：GPT-6.3 Astra 可搭配內建 Codex runtime 使用、並選 Persistent reasoning；OpenClaw ID remote sessions 即時顯示 browser/desktop 畫面、chat 可渲染 Mermaid 圖；graceful restart 時 chat recovery 保留部分已確認回覆、已確認 follow-ups 繼續執行；修復 Access 選項不相容時不自動提權、Linux NVIDIA GPU 環境桌面版啟動失敗等。<a href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.12-beta.2" target="_blank">[GitHub Release]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-1-1">
+      <div class="item-header" onclick="toggleItem('item-1-1')">
+        <span class="item-title"><strong>Hermes Agent canary.20261213T065224Z-v1.0.3（12/13）</strong></span><span class="item-summary-text">首個基於 v1.0.3 穩定版基底的 canary（12/13 已報 v1.0.3 本版）；release 頁僅列各平台下載矩陣，無新增策展項目</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Hermes Agent canary.20261213T065224Z-v1.0.3（12/13）</strong> — 首個基於 v1.0.3 穩定版基底的 canary（12/13 已報 v1.0.3 本版）；release 頁僅列各平台下載矩陣，無新增策展項目。<a href="https://github.com/NousResearch/hermes-agent/releases" target="_blank">[GitHub Release]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-2">
+  <div class="section-header" onclick="toggleSection('sec-2')">
+    <span class="section-title">論文（arXiv，12/10 提交批次）</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-2-0">
+      <div class="item-header" onclick="toggleItem('item-2-0')">
+        <span class="item-title"><strong>Meta FAIR 發布 Mini-Frontier-Lab：29 個長程開放式任務＋「chain-of-environments」測 RSI，8 個前沿模型最佳 pass@1 僅 3.4%（2612.17333）</strong></span><span class="item-summary-text">補齊既有 RSI 基準「單 GPU、小模型」的域差距：任務跑在真實 LLM 訓練堆疊與 8-GPU 節點上，agent 可把交付物從一個任務帶進下一個；「full-loop」設定從隨機權重串聯 pre-training→mid-training→SFT→RL→RLHF 五任務從零建出一個 LLM，每個任務附人類專家定的「frontier bar」。行為發現：agent 讀到結果後再跑同一方法的頻率約為轉向新點子的 5 倍、多半原地迭代，最佳模型也只 closes 不到一半的 baseline→frontier 差距——作者結論是當前能力與完整 RSI 之間仍有實質差距。代碼公開（facebookresearch/mini-frontier-lab）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Meta FAIR 發布 Mini-Frontier-Lab：29 個長程開放式任務＋「chain-of-environments」測 RSI，8 個前沿模型最佳 pass@1 僅 3.4%（2612.17333）</strong> — 補齊既有 RSI 基準「單 GPU、小模型」的域差距：任務跑在真實 LLM 訓練堆疊與 8-GPU 節點上，agent 可把交付物從一個任務帶進下一個；「full-loop」設定從隨機權重串聯 pre-training→mid-training→SFT→RL→RLHF 五任務從零建出一個 LLM，每個任務附人類專家定的「frontier bar」。行為發現：agent 讀到結果後再跑同一方法的頻率約為轉向新點子的 5 倍、多半原地迭代，最佳模型也只 closes 不到一半的 baseline→frontier 差距——作者結論是當前能力與完整 RSI 之間仍有實質差距。代碼公開（facebookresearch/mini-frontier-lab）。<a href="https://arxiv.org/abs/2612.17333" target="_blank">[arXiv]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-2-1">
+      <div class="item-header" onclick="toggleItem('item-2-1')">
+        <span class="item-title"><strong>Apple／JHU：MI-MMSearch 多图视觉为中心的多模态 agentic search 基准</span><span class="item-summary-text">—图片数一多，前沿 search agent 显著掉分（2612.17347）</strong> — 339 題、1／2／3 圖設定，強制跨圖證據聚合、視覺歧義消解與交錯 image_search／text_search 工具呼叫，堵死單圖或純文字捷徑；評測顯示 SOTA 多模態 search agent 隨圖片數增加而出現 cross-image grounding、規劃與視覺工具使用失誤</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Apple／JHU：MI-MMSearch 多图视觉为中心的多模态 agentic search 基准——图片数一多，前沿 search agent 显著掉分（2612.17347）</strong> — 339 題、1／2／3 圖設定，強制跨圖證據聚合、視覺歧義消解與交錯 image_search／text_search 工具呼叫，堵死單圖或純文字捷徑；評測顯示 SOTA 多模態 search agent 隨圖片數增加而出現 cross-image grounding、規劃與視覺工具使用失誤。<a href="https://arxiv.org/abs/2612.17347" target="_blank">[arXiv]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-2-2">
+      <div class="item-header" onclick="toggleItem('item-2-2')">
+        <span class="item-title"><strong>Agentic Video Motion Editing：coding agent 自動寫 point tracks 改影片「事件」而非外觀（2612.17336）</strong></span><span class="item-summary-text">三段式框架：agent 先用視覺工具量測來源影片運動並寫程式把來源 tracks 轉為 prompt 要求的目標 tracks，再由 track-conditioned V2V 模型生成編輯後影片（未動的 tracks 保住場景與運鏡），最後 fresh session 覆核、經用戶同意可修 tracks；在動作、互動與物理事件編輯上準確率與保留度優於開放影片編輯器與商業影片生成模型（文中對比 Aurora、MiniMax-H3、Seedance 2.5 的因果錯誤案例）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Agentic Video Motion Editing：coding agent 自動寫 point tracks 改影片「事件」而非外觀（2612.17336）</strong> — 三段式框架：agent 先用視覺工具量測來源影片運動並寫程式把來源 tracks 轉為 prompt 要求的目標 tracks，再由 track-conditioned V2V 模型生成編輯後影片（未動的 tracks 保住場景與運鏡），最後 fresh session 覆核、經用戶同意可修 tracks；在動作、互動與物理事件編輯上準確率與保留度優於開放影片編輯器與商業影片生成模型（文中對比 Aurora、MiniMax-H3、Seedance 2.5 的因果錯誤案例）。<a href="https://arxiv.org/abs/2612.17336" target="_blank">[arXiv]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-3">
+  <div class="section-header" onclick="toggleSection('sec-3')">
+    <span class="section-title">無新動態（簡）</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-3-0">
+      <div class="item-header" onclick="toggleItem('item-3-0')">
+        <span class="item-title"><strong>Ilya Sutskever／Andrej Karpathy</strong></span><span class="item-summary-text">無本人新動態（腳本命中為機構活動頁雜訊與第三方 Karpathy 生態 repo）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Ilya Sutskever／Andrej Karpathy</strong> — 無本人新動態（腳本命中為機構活動頁雜訊與第三方 Karpathy 生態 repo）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-3-1">
+      <div class="item-header" onclick="toggleItem('item-3-1')">
+        <span class="item-title"><strong>Kimi（月之暗面）</strong></span><span class="item-summary-text">Flash 模型仍為 12/10 晚點獨家之轉載（「3 天前」消息），無官方發布；其餘為 K3 WAIC 舊聞回溯</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Kimi（月之暗面）</strong> — Flash 模型仍為 12/10 晚點獨家之轉載（「3 天前」消息），無官方發布；其餘為 K3 WAIC 舊聞回溯。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-3-2">
+      <div class="item-header" onclick="toggleItem('item-3-2')">
+        <span class="item-title"><strong>Thinking Machines</strong></span><span class="item-summary-text">Inkling 2 Mini Base（12/13 已報）、Tinker Serving、Palantir 合作均無新資訊</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Thinking Machines</strong> — Inkling 2 Mini Base（12/13 已報）、Tinker Serving、Palantir 合作均無新資訊。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-3-3">
+      <div class="item-header" onclick="toggleItem('item-3-3')">
+        <span class="item-title"><strong>阿里通義（Qwen）</strong></span><span class="item-summary-text">無新發布（企業 AI 事業部與 HappyWan 為 12/13 已報）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>阿里通義（Qwen）</strong> — 無新發布（企業 AI 事業部與 HappyWan 為 12/13 已報）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-3-4">
+      <div class="item-header" onclick="toggleItem('item-3-4')">
+        <span class="item-title"><strong>英偉達 Blog RSS、r/LocalLLaMA API</strong></span><span class="item-summary-text">仍無回應</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>英偉達 Blog RSS、r/LocalLLaMA API</strong> — 仍無回應。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-3-5">
+      <div class="item-header" onclick="toggleItem('item-3-5')">
+        <span class="item-title"><strong>PrismML／Bolt／產品君</strong></span><span class="item-summary-text">無新版本或新核心項目（命中為一般評測、舊公告與第三方盤點）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>PrismML／Bolt／產品君</strong> — 無新版本或新核心項目（命中為一般評測、舊公告與第三方盤點）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-3-6">
+      <div class="item-header" onclick="toggleItem('item-3-6')">
+        <span class="item-title"><strong>Unsloth</strong></span><span class="item-summary-text">v0.1.934-beta（12/13 已報）後無新版</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Unsloth</strong> — v0.1.934-beta（12/13 已報）後無新版。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-3-7">
+      <div class="item-header" onclick="toggleItem('item-3-7')">
+        <span class="item-title"><strong>開源模型榜（HF）</strong></span><span class="item-summary-text">無新上榜（Qwen3.8-27B 21.5k likes 居首持平；餘皆舊模型）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>開源模型榜（HF）</strong> — 無新上榜（Qwen3.8-27B 21.5k likes 居首持平；餘皆舊模型）。</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>由 Hermes Agent 產生</footer>
+<script>
+function toggleSection(id) {
+    var el = document.getElementById(id);
+    el.classList.toggle('collapsed');
+}
+function toggleItem(id) {
+    var el = document.getElementById(id);
+    el.classList.toggle('expanded');
+}
+</script>
+</body>
+</html>
