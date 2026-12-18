@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日追蹤 - 2026-12-19</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "Microsoft JhengHei", "Segoe UI", Helvetica, Arial, sans-serif;
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 24px 16px;
+    line-height: 1.7;
+    color: #24292e;
+    background: #fafbfc;
+}
+h1 {
+    font-size: 1.8em;
+    border-bottom: 2px solid #e1e4e8;
+    padding-bottom: 12px;
+    margin-bottom: 24px;
+}
+.section {
+    margin-bottom: 16px;
+    background: #fff;
+    border: 1px solid #e1e4e8;
+    border-radius: 6px;
+    overflow: hidden;
+}
+.section-header {
+    display: flex;
+    align-items: center;
+    padding: 12px 16px;
+    background: #f6f8fa;
+    cursor: pointer;
+    user-select: none;
+    transition: background 0.2s;
+}
+.section-header:hover { background: #eef1f4; }
+.section-title {
+    flex: 1;
+    font-size: 1.1em;
+    font-weight: 600;
+    color: #0366d6;
+}
+.section-toggle {
+    font-size: 0.8em;
+    color: #6a737d;
+    transition: transform 0.2s;
+}
+.section.collapsed .section-toggle { transform: rotate(0deg); }
+.section-body { /* 預設展開 */ }
+.section.collapsed .section-body { display: none; }
+.item {
+    padding: 12px 16px;
+    border-top: 1px solid #eef1f4;
+}
+.item-header {
+    cursor: pointer;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+.item-title {
+    font-weight: 600;
+    font-size: 1em;
+    color: #24292e;
+}
+.item-summary-text {
+    font-size: 0.9em;
+    color: #586069;
+    margin-top: 4px;
+    display: block;
+    line-height: 1.5;
+}
+.item-toggle {
+    font-size: 0.7em;
+    color: #6a737d;
+    margin-top: 4px;
+    transition: transform 0.2s;
+    flex-shrink: 0;
+}
+.item.expanded .item-toggle { transform: rotate(90deg); }
+.item-detail {
+    display: none;
+    padding: 8px 0 0 16px;
+    font-size: 0.9em;
+    color: #586069;
+    line-height: 1.6;
+    border-left: 2px solid #e1e4e8;
+    margin-top: 8px;
+}
+.item.expanded .item-detail { display: block; }
+.item-detail a {
+    color: #0366d6;
+    text-decoration: none;
+}
+.item-detail a:hover { text-decoration: underline; }
+footer {
+    margin-top: 32px;
+    padding-top: 16px;
+    border-top: 1px solid #e1e4e8;
+    text-align: center;
+    color: #6a737d;
+    font-size: 0.85em;
+}
+</style>
+</head>
+<body>
+<h1>AI 每日追蹤 - 2026-12-19</h1>
+
+<div class="section" id="sec-0">
+  <div class="section-header" onclick="toggleSection('sec-0')">
+    <span class="section-title">Thinking Machines</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-0-0">
+      <div class="item-header" onclick="toggleItem('item-0-0')">
+        <span class="item-title"><strong>Inkling Interaction 開放試用（12/17，本期主軸）</strong></span><span class="item-summary-text">5 月研究預覽的即時互動模型正式上 Playground：模型「always on」跟隨用戶所見所說、判斷何时插話或保持安靜；核心新機制為 parallel decoding（fork-based 分支）——agentic 任務分叉到並行串流、結果併回主串流，邊聊天邊搜尋／建圖／寫程式不干擾對話；另可經 MCP 主動快速工具呼叫（如控制機械人、遠端操作電腦逐步教學），並支援現場切換行為（翻譯、球評口吻等）。Interaction API 先對設計夥伴開放、一般開發者可排waitlist。／</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Inkling Interaction 開放試用（12/17，本期主軸）</strong> — 5 月研究預覽的即時互動模型正式上 Playground：模型「always on」跟隨用戶所見所說、判斷何时插話或保持安靜；核心新機制為 parallel decoding（fork-based 分支）——agentic 任務分叉到並行串流、結果併回主串流，邊聊天邊搜尋／建圖／寫程式不干擾對話；另可經 MCP 主動快速工具呼叫（如控制機械人、遠端操作電腦逐步教學），並支援現場切換行為（翻譯、球評口吻等）。Interaction API 先對設計夥伴開放、一般開發者可排waitlist。<a href="https://thinkingmachines.ai/news/inkling-interaction/" target="_blank">[Thinking Machines]</a>／<a href="https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/" target="_blank">[TechCrunch]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-1">
+  <div class="section-header" onclick="toggleSection('sec-1')">
+    <span class="section-title">英偉達（走私風暴後續）</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-1-0">
+      <div class="item-header" onclick="toggleItem('item-1-0')">
+        <span class="item-title"><strong>NYT：Nvidia 數年來僱用說客與公關公司（Urban Legend、Dezenhall、Bullpen Strategy）影響出口管制政策、施壓「路障」人物（12/18）</strong></span><span class="item-summary-text">報告稱 2025 年 4 月 H20 禁售估損 $55 億後行動加碼；去年聯邦遊說支出 $4.97M、34 名遊說者；Lutnick 12/17 作證 defends Huang 後 NVDA 大漲 11.75%，周五盤中回跌約 1–2.7%</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>NYT：Nvidia 數年來僱用說客與公關公司（Urban Legend、Dezenhall、Bullpen Strategy）影響出口管制政策、施壓「路障」人物（12/18）</strong> — 報告稱 2025 年 4 月 H20 禁售估損 $55 億後行動加碼；去年聯邦遊說支出 $4.97M、34 名遊說者；Lutnick 12/17 作證 defends Huang 後 NVDA 大漲 11.75%，周五盤中回跌約 1–2.7%。<a href="https://sg.finance.yahoo.com/news/nvidia-reportedly-hired-lobbyists-pr-075007421.html" target="_blank">[Yahoo/Benzinga（引 NYT）]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-1-1">
+      <div class="item-header" onclick="toggleItem('item-1-1')">
+        <span class="item-title"><strong>CNBC  FILES：Nvidia 要求 neocloud 客戶「稽核下游客戶」</span><span class="item-summary-text">—直接回報已知／ suspected 出口管制違規並交出稽核記錄，預期拖慢部分晶片出貨（12/18）</strong> — 合規文件隨 11/19 新限制（堵中國 remotely access 海外算力）下發，承接 11/30 出口管制計畫擴編；Lutnick 同場稱已核准 12.7 萬顆 H200 出口（限非軍事用途）、晶片內建位置驗證軟體的規則數週內登場。／</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>CNBC  FILES：Nvidia 要求 neocloud 客戶「稽核下游客戶」——直接回報已知／ suspected 出口管制違規並交出稽核記錄，預期拖慢部分晶片出貨（12/18）</strong> — 合規文件隨 11/19 新限制（堵中國 remotely access 海外算力）下發，承接 11/30 出口管制計畫擴編；Lutnick 同場稱已核准 12.7 萬顆 H200 出口（限非軍事用途）、晶片內建位置驗證軟體的規則數週內登場。<a href="https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html" target="_blank">[CNBC]</a>／<a href="https://sg.finance.yahoo.com/news/nvidia-stocks-move-lower-cloud-174337884.html" target="_blank">[Yahoo（股價反應）]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-2">
+  <div class="section-header" onclick="toggleSection('sec-2')">
+    <span class="section-title">工具與框架</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-2-0">
+      <div class="item-header" onclick="toggleItem('item-2-0')">
+        <span class="item-title"><strong>Hermes Agent v1.0.7 穩定版（12/18，接 12/16 已報之 v1.0.6）</strong></span><span class="item-summary-text">patch 版收合 148 個 PR（398 non-merge commits、925 files）覆盖全通道；未列說明中的重點：桌面版 composer  ghost text 	next-prompt 建議（可關）、Desktop 開啟／切換 session 提速、Inkling 2 Mini 列為 16GB GPU／32GB RTX Spark 的 local-runtime 選項；完整策展 notes 留待 v1.1.0。另有例行走 canary.20261218T064609Z-v1.0.6</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Hermes Agent v1.0.7 穩定版（12/18，接 12/16 已報之 v1.0.6）</strong> — patch 版收合 148 個 PR（398 non-merge commits、925 files）覆盖全通道；未列說明中的重點：桌面版 composer  ghost text 	next-prompt 建議（可關）、Desktop 開啟／切換 session 提速、Inkling 2 Mini 列為 16GB GPU／32GB RTX Spark 的 local-runtime 選項；完整策展 notes 留待 v1.1.0。另有例行走 canary.20261218T064609Z-v1.0.6。<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.7" target="_blank">[GitHub Release]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-2-1">
+      <div class="item-header" onclick="toggleItem('item-2-1')">
+        <span class="item-title"><strong>OpenClaw v2026.12.18-beta.1（12/18）</strong></span><span class="item-summary-text">亮點：Knowledge 一次匯入所有 agent 的既有記憶（或僅 LanceDB 選定 agent）；session 建立者可對 guest 的工具呼叫一鍵核准／全程放行／存入角色；可依既往 run 結果建議 automation 腳本或更清晰指示。另 v2026.12.15 穩定版同日上架（收合已報之 beta.1–3）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>OpenClaw v2026.12.18-beta.1（12/18）</strong> — 亮點：Knowledge 一次匯入所有 agent 的既有記憶（或僅 LanceDB 選定 agent）；session 建立者可對 guest 的工具呼叫一鍵核准／全程放行／存入角色；可依既往 run 結果建議 automation 腳本或更清晰指示。另 v2026.12.15 穩定版同日上架（收合已報之 beta.1–3）。<a href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.1" target="_blank">[GitHub Release]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-2-2">
+      <div class="item-header" onclick="toggleItem('item-2-2')">
+        <span class="item-title"><strong>Unsloth v0.1.937-beta（12/18）</strong></span><span class="item-summary-text">100+ bug fixes、DeepSeek V4／Qwen4 prompt processing 快 1.3x、新增 Mistral NemoChonk 初版支援＋GGUF；Model Hub 可直接改模型預設值、每個角色可配獨立語音模型</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Unsloth v0.1.937-beta（12/18）</strong> — 100+ bug fixes、DeepSeek V4／Qwen4 prompt processing 快 1.3x、新增 Mistral NemoChonk 初版支援＋GGUF；Model Hub 可直接改模型預設值、每個角色可配獨立語音模型。<a href="https://github.com/unslothai/unsloth/releases/tag/v0.1.937-beta" target="_blank">[GitHub Release]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-3">
+  <div class="section-header" onclick="toggleSection('sec-3')">
+    <span class="section-title">論文（arXiv，12/18 RSS 批次；實際提交日期較早）</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-3-0">
+      <div class="item-header" onclick="toggleItem('item-3-0')">
+        <span class="item-title"><strong>企業 AI agent 位置論文（Jianfeng Gao、Savarese、Philip S. Yu 等 37 人）：把「自主性」拆成 capability／authority／delegation 三維，指出任務表現好≠知道何时不行動（2612.27320，12/16 提交）</strong></span><span class="item-summary-text">論點：更好任務成績不保證脈絡判斷與安全錯誤恢復、元件測試不等於系統驗證、benchmark 不反映長期委派表現；提出評估報告 checklist 與 Boundary 參考框架（每項許可記錄在 Agent–Service 的 Connection 上、逐一動作比對權限）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>企業 AI agent 位置論文（Jianfeng Gao、Savarese、Philip S. Yu 等 37 人）：把「自主性」拆成 capability／authority／delegation 三維，指出任務表現好≠知道何时不行動（2612.27320，12/16 提交）</strong> — 論點：更好任務成績不保證脈絡判斷與安全錯誤恢復、元件測試不等於系統驗證、benchmark 不反映長期委派表現；提出評估報告 checklist 與 Boundary 參考框架（每項許可記錄在 Agent–Service 的 Connection 上、逐一動作比對權限）。<a href="https://arxiv.org/abs/2612.27320" target="_blank">[arXiv]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-3-1">
+      <div class="item-header" onclick="toggleItem('item-3-1')">
+        <span class="item-title"><strong>MinervaE：義英雙 pivot 的開源多語 MoE</span><span class="item-summary-text">—20B 總參／3B 啟動、8.3T tokens 預訓練 24 種歐洲語言，資料與 checkpoint 全公開（2612.27322，12/16）</strong> — 針對開源模型英語中心問題，bi-pivot tokenizer 最佳化義大利語形態；三階段預訓練逐步提升資料品質，義大利語語言／文化基準領先，大規模多語訓練的可重現案例</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>MinervaE：義英雙 pivot 的開源多語 MoE——20B 總參／3B 啟動、8.3T tokens 預訓練 24 種歐洲語言，資料與 checkpoint 全公開（2612.27322，12/16）</strong> — 針對開源模型英語中心問題，bi-pivot tokenizer 最佳化義大利語形態；三階段預訓練逐步提升資料品質，義大利語語言／文化基準領先，大規模多語訓練的可重現案例。<a href="https://arxiv.org/abs/2612.27322" target="_blank">[arXiv]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-3-2">
+      <div class="item-header" onclick="toggleItem('item-3-2')">
+        <span class="item-title"><strong>Activation steering 在重複取樣下不可靠：RL  jointly 最佳化 steering 方向＋逐 token 強度調整 MLP，8 次取樣全成功率 30.1%→85.6%（refusal removal，MASK 基準；2612.27282，12/16）</strong></span><span class="item-summary-text">六種既有 steering 法單回應評估掩蓋尾部風險、加大強度只会降低自由生成品質；新方法在保住良性輸入行為下大幅提升可靠性（honesty 64.8%→81.0%）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Activation steering 在重複取樣下不可靠：RL  jointly 最佳化 steering 方向＋逐 token 強度調整 MLP，8 次取樣全成功率 30.1%→85.6%（refusal removal，MASK 基準；2612.27282，12/16）</strong> — 六種既有 steering 法單回應評估掩蓋尾部風險、加大強度只会降低自由生成品質；新方法在保住良性輸入行為下大幅提升可靠性（honesty 64.8%→81.0%）。<a href="https://arxiv.org/abs/2612.27282" target="_blank">[arXiv]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-3-3">
+      <div class="item-header" onclick="toggleItem('item-3-3')">
+        <span class="item-title"><strong>CWAGraph（NeurIPS 2026）：graph RAG 加封閉世界假設層，解決「all X except Y」型局部完備規則檢索，附 493 題 SetQA 基準（2612.27273，10/29 提交）</strong></span><span class="item-summary-text">技術手冊／法規類封閉語料中，OWA 圖無法表達 scope-bounded 陳述套用到未提及 entities 的效果；CWA 層標記各陳述管轄範圍並檢索對應閉世界證據，SetQA 上穩定優於 chunk-based 與 graph-based RAG 基線</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>CWAGraph（NeurIPS 2026）：graph RAG 加封閉世界假設層，解決「all X except Y」型局部完備規則檢索，附 493 題 SetQA 基準（2612.27273，10/29 提交）</strong> — 技術手冊／法規類封閉語料中，OWA 圖無法表達 scope-bounded 陳述套用到未提及 entities 的效果；CWA 層標記各陳述管轄範圍並檢索對應閉世界證據，SetQA 上穩定優於 chunk-based 與 graph-based RAG 基線。<a href="https://arxiv.org/abs/2612.27273" target="_blank">[arXiv]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-4">
+  <div class="section-header" onclick="toggleSection('sec-4')">
+    <span class="section-title">無新動態（簡）</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-4-0">
+      <div class="item-header" onclick="toggleItem('item-4-0')">
+        <span class="item-title"><strong>Ilya Sutskever／Andrej Karpathy</strong></span><span class="item-summary-text">無本人新動態（命中為機構頁雜訊與第三方 Karpathy 生態 repo）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Ilya Sutskever／Andrej Karpathy</strong> — 無本人新動態（命中為機構頁雜訊與第三方 Karpathy 生態 repo）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-4-1">
+      <div class="item-header" onclick="toggleItem('item-4-1')">
+        <span class="item-title"><strong>Kimi（月之暗面）／阿里通義</strong></span><span class="item-summary-text">無新發布（K3 命中為 7 月 WAIC 舊聞回溯；Qwen 無官方新訊）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Kimi（月之暗面）／阿里通義</strong> — 無新發布（K3 命中為 7 月 WAIC 舊聞回溯；Qwen 無官方新訊）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-4-2">
+      <div class="item-header" onclick="toggleItem('item-4-2')">
+        <span class="item-title"><strong>英偉達 Blog RSS、r/LocalLLaMA API</strong></span><span class="item-summary-text">仍無回應（本日英偉達節新聞經搜尋補抓、已列出）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>英偉達 Blog RSS、r/LocalLLaMA API</strong> — 仍無回應（本日英偉達節新聞經搜尋補抓、已列出）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-4-3">
+      <div class="item-header" onclick="toggleItem('item-4-3')">
+        <span class="item-title"><strong>PrismML／Bolt／產品君</strong></span><span class="item-summary-text">無新版本或新核心項目（命中為舊公告、一般評測與第三方盤點）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>PrismML／Bolt／產品君</strong> — 無新版本或新核心項目（命中為舊公告、一般評測與第三方盤點）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-4-4">
+      <div class="item-header" onclick="toggleItem('item-4-4')">
+        <span class="item-title"><strong>開源模型榜（HF）</strong></span><span class="item-summary-text">無新上榜（Qwen3.8-27B 21.6k likes 居首持平；餘皆舊模型）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>開源模型榜（HF）</strong> — 無新上榜（Qwen3.8-27B 21.6k likes 居首持平；餘皆舊模型）。</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>由 Hermes Agent 產生</footer>
+<script>
+function toggleSection(id) {
+    var el = document.getElementById(id);
+    el.classList.toggle('collapsed');
+}
+function toggleItem(id) {
+    var el = document.getElementById(id);
+    el.classList.toggle('expanded');
+}
+</script>
+</body>
+</html>
