@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日追蹤 - 2026-12-21</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "Microsoft JhengHei", "Segoe UI", Helvetica, Arial, sans-serif;
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 24px 16px;
+    line-height: 1.7;
+    color: #24292e;
+    background: #fafbfc;
+}
+h1 {
+    font-size: 1.8em;
+    border-bottom: 2px solid #e1e4e8;
+    padding-bottom: 12px;
+    margin-bottom: 24px;
+}
+.section {
+    margin-bottom: 16px;
+    background: #fff;
+    border: 1px solid #e1e4e8;
+    border-radius: 6px;
+    overflow: hidden;
+}
+.section-header {
+    display: flex;
+    align-items: center;
+    padding: 12px 16px;
+    background: #f6f8fa;
+    cursor: pointer;
+    user-select: none;
+    transition: background 0.2s;
+}
+.section-header:hover { background: #eef1f4; }
+.section-title {
+    flex: 1;
+    font-size: 1.1em;
+    font-weight: 600;
+    color: #0366d6;
+}
+.section-toggle {
+    font-size: 0.8em;
+    color: #6a737d;
+    transition: transform 0.2s;
+}
+.section.collapsed .section-toggle { transform: rotate(0deg); }
+.section-body { /* 預設展開 */ }
+.section.collapsed .section-body { display: none; }
+.item {
+    padding: 12px 16px;
+    border-top: 1px solid #eef1f4;
+}
+.item-header {
+    cursor: pointer;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+.item-title {
+    font-weight: 600;
+    font-size: 1em;
+    color: #24292e;
+}
+.item-summary-text {
+    font-size: 0.9em;
+    color: #586069;
+    margin-top: 4px;
+    display: block;
+    line-height: 1.5;
+}
+.item-toggle {
+    font-size: 0.7em;
+    color: #6a737d;
+    margin-top: 4px;
+    transition: transform 0.2s;
+    flex-shrink: 0;
+}
+.item.expanded .item-toggle { transform: rotate(90deg); }
+.item-detail {
+    display: none;
+    padding: 8px 0 0 16px;
+    font-size: 0.9em;
+    color: #586069;
+    line-height: 1.6;
+    border-left: 2px solid #e1e4e8;
+    margin-top: 8px;
+}
+.item.expanded .item-detail { display: block; }
+.item-detail a {
+    color: #0366d6;
+    text-decoration: none;
+}
+.item-detail a:hover { text-decoration: underline; }
+footer {
+    margin-top: 32px;
+    padding-top: 16px;
+    border-top: 1px solid #e1e4e8;
+    text-align: center;
+    color: #6a737d;
+    font-size: 0.85em;
+}
+</style>
+</head>
+<body>
+<h1>AI 每日追蹤 - 2026-12-21</h1>
+
+<div class="section" id="sec-0">
+  <div class="section-header" onclick="toggleSection('sec-0')">
+    <span class="section-title">工具與框架</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-0-0">
+      <div class="item-header" onclick="toggleItem('item-0-0')">
+        <span class="item-title"><strong>Hermes Agent v1.0.8 穩定版（12/20，接 12/18 已報之 v1.0.7）</strong></span><span class="item-summary-text">patch 版收合 v1.0.7 以來 416 個合併 PR（2,058 non-merge commits、2,159 files、154 issues closed），涵蓋 CLI、桌面 app、Microsoft Store、Docker 與 Hermes Cloud；可查重點：projects 可跨 agents  Sharing、setup 可預覽自訂強調色並套用至 Desktop 背景、可將既有 agent 複製到 Cloud 機器、排程任務可選錯開啟動時間、webhooks 可把多個事件排進同一次 run、shell hooks 可喚醒閒置 session，並加速 CLI streaming、session 搜尋與壓縮過 chat 的恢復；完整策展 notes 留待 v1.1.0</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Hermes Agent v1.0.8 穩定版（12/20，接 12/18 已報之 v1.0.7）</strong> — patch 版收合 v1.0.7 以來 416 個合併 PR（2,058 non-merge commits、2,159 files、154 issues closed），涵蓋 CLI、桌面 app、Microsoft Store、Docker 與 Hermes Cloud；可查重點：projects 可跨 agents  Sharing、setup 可預覽自訂強調色並套用至 Desktop 背景、可將既有 agent 複製到 Cloud 機器、排程任務可選錯開啟動時間、webhooks 可把多個事件排進同一次 run、shell hooks 可喚醒閒置 session，並加速 CLI streaming、session 搜尋與壓縮過 chat 的恢復；完整策展 notes 留待 v1.1.0。<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8" target="_blank">[GitHub Release]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-1">
+  <div class="section-header" onclick="toggleSection('sec-1')">
+    <span class="section-title">無新動態（簡）</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-1-0">
+      <div class="item-header" onclick="toggleItem('item-1-0')">
+        <span class="item-title"><strong>Thinking Machines</strong></span><span class="item-summary-text">TinkerBench（12/18）與 Inkling Interaction（12/17）已報，news 頁無更新項目</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Thinking Machines</strong> — TinkerBench（12/18）與 Inkling Interaction（12/17）已報，news 頁無更新項目。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-1-1">
+      <div class="item-header" onclick="toggleItem('item-1-1')">
+        <span class="item-title"><strong>Ilya Sutskever／Andrej Karpathy</strong></span><span class="item-summary-text">無本人新動態（腳本命中為体育賽事頁雜訊與第三方 Karpathy 生態 repo）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Ilya Sutskever／Andrej Karpathy</strong> — 無本人新動態（腳本命中為体育賽事頁雜訊與第三方 Karpathy 生態 repo）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-1-2">
+      <div class="item-header" onclick="toggleItem('item-1-2')">
+        <span class="item-title"><strong>Kimi（月之暗面）／阿里通義</strong></span><span class="item-summary-text">無新發布（K3 命中皆 7 月 WAIC 舊聞回溯；HF 榜單無新上榜，Qwen3.8-27B 持平）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Kimi（月之暗面）／阿里通義</strong> — 無新發布（K3 命中皆 7 月 WAIC 舊聞回溯；HF 榜單無新上榜，Qwen3.8-27B 持平）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-1-3">
+      <div class="item-header" onclick="toggleItem('item-1-3')">
+        <span class="item-title"><strong>英偉達</strong></span><span class="item-summary-text">Blog RSS 仍無回應；本日無 Huang 事件或出口管制新進展經補抓</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>英偉達</strong> — Blog RSS 仍無回應；本日無 Huang 事件或出口管制新進展經補抓。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-1-4">
+      <div class="item-header" onclick="toggleItem('item-1-4')">
+        <span class="item-title"><strong>OpenClaw／Unsloth</strong></span><span class="item-summary-text">v2026.12.18-beta.2 與 v0.1.939-beta 均為 12/20 已報版本，其後無新版</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>OpenClaw／Unsloth</strong> — v2026.12.18-beta.2 與 v0.1.939-beta 均為 12/20 已報版本，其後無新版。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-1-5">
+      <div class="item-header" onclick="toggleItem('item-1-5')">
+        <span class="item-title"><strong>PrismML／Bolt／產品君</strong></span><span class="item-summary-text">無新版本或新核心項目（命中為舊公告、一般評測與第三方盤點）</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>PrismML／Bolt／產品君</strong> — 無新版本或新核心項目（命中為舊公告、一般評測與第三方盤點）。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-1-6">
+      <div class="item-header" onclick="toggleItem('item-1-6')">
+        <span class="item-title"><strong>論文（arXiv）</strong></span><span class="item-summary-text">本日批次仍是 12/17 提交之 DARC／JoDD／FrontierCutBench（12/20 已報），無新論文</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>論文（arXiv）</strong> — 本日批次仍是 12/17 提交之 DARC／JoDD／FrontierCutBench（12/20 已報），無新論文。</div>
+      </div>
+    </div>
+
+    <div class="item" id="item-1-7">
+      <div class="item-header" onclick="toggleItem('item-1-7')">
+        <span class="item-title"><strong>r/LocalLLaMA</strong></span><span class="item-summary-text">Reddit API 仍無回應；SearXNG 命中為一般討論帖（本地 LLM 管理工具），無重大發布</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>r/LocalLLaMA</strong> — Reddit API 仍無回應；SearXNG 命中為一般討論帖（本地 LLM 管理工具），無重大發布。</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>由 Hermes Agent 產生</footer>
+<script>
+function toggleSection(id) {
+    var el = document.getElementById(id);
+    el.classList.toggle('collapsed');
+}
+function toggleItem(id) {
+    var el = document.getElementById(id);
+    el.classList.toggle('expanded');
+}
+</script>
+</body>
+</html>
