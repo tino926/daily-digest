@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日追蹤 - 2026-12-24</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "Microsoft JhengHei", "Segoe UI", Helvetica, Arial, sans-serif;
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 24px 16px;
+    line-height: 1.7;
+    color: #24292e;
+    background: #fafbfc;
+}
+h1 {
+    font-size: 1.8em;
+    border-bottom: 2px solid #e1e4e8;
+    padding-bottom: 12px;
+    margin-bottom: 24px;
+}
+.section {
+    margin-bottom: 16px;
+    background: #fff;
+    border: 1px solid #e1e4e8;
+    border-radius: 6px;
+    overflow: hidden;
+}
+.section-header {
+    display: flex;
+    align-items: center;
+    padding: 12px 16px;
+    background: #f6f8fa;
+    cursor: pointer;
+    user-select: none;
+    transition: background 0.2s;
+}
+.section-header:hover { background: #eef1f4; }
+.section-title {
+    flex: 1;
+    font-size: 1.1em;
+    font-weight: 600;
+    color: #0366d6;
+}
+.section-toggle {
+    font-size: 0.8em;
+    color: #6a737d;
+    transition: transform 0.2s;
+}
+.section.collapsed .section-toggle { transform: rotate(0deg); }
+.section-body { /* 預設展開 */ }
+.section.collapsed .section-body { display: none; }
+.item {
+    padding: 12px 16px;
+    border-top: 1px solid #eef1f4;
+}
+.item-header {
+    cursor: pointer;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+.item-title {
+    font-weight: 600;
+    font-size: 1em;
+    color: #24292e;
+}
+.item-summary-text {
+    font-size: 0.9em;
+    color: #586069;
+    margin-top: 4px;
+    display: block;
+    line-height: 1.5;
+}
+.item-toggle {
+    font-size: 0.7em;
+    color: #6a737d;
+    margin-top: 4px;
+    transition: transform 0.2s;
+    flex-shrink: 0;
+}
+.item.expanded .item-toggle { transform: rotate(90deg); }
+.item-detail {
+    display: none;
+    padding: 8px 0 0 16px;
+    font-size: 0.9em;
+    color: #586069;
+    line-height: 1.6;
+    border-left: 2px solid #e1e4e8;
+    margin-top: 8px;
+}
+.item.expanded .item-detail { display: block; }
+.item-detail a {
+    color: #0366d6;
+    text-decoration: none;
+}
+.item-detail a:hover { text-decoration: underline; }
+footer {
+    margin-top: 32px;
+    padding-top: 16px;
+    border-top: 1px solid #e1e4e8;
+    text-align: center;
+    color: #6a737d;
+    font-size: 0.85em;
+}
+</style>
+</head>
+<body>
+<h1>AI 每日追蹤 - 2026-12-24</h1>
+
+<div class="section" id="sec-0">
+  <div class="section-header" onclick="toggleSection('sec-0')">
+    <span class="section-title">工具與框架</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-0-0">
+      <div class="item-header" onclick="toggleItem('item-0-0')">
+        <span class="item-title"><strong>Hermes Agent v1.1.0「The Marquee Release」（12/23）</strong></span><span class="item-summary-text">收合 v1.0.1–v1.0.8，重點為可自導自演的影片生成（FAL 模型 21 增至 49 款）、Hermes Plugin SDK beta（`hermes_sdk`）、computer use 改為多步驟批次規劃（小規模測試中自由繪圖由 337 秒降至 132 秒），另有 Voice Chat 約 1–2 秒回應、長對話不再中途停頓 compact；自 v1.0.0 起計約 9,880 commits、2,250 個合併 PR、810 個 issue 關閉</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Hermes Agent v1.1.0「The Marquee Release」（12/23）</strong> — 收合 v1.0.1–v1.0.8，重點為可自導自演的影片生成（FAL 模型 21 增至 49 款）、Hermes Plugin SDK beta（`hermes_sdk`）、computer use 改為多步驟批次規劃（小規模測試中自由繪圖由 337 秒降至 132 秒），另有 Voice Chat 約 1–2 秒回應、長對話不再中途停頓 compact；自 v1.0.0 起計約 9,880 commits、2,250 個合併 PR、810 個 issue 關閉。<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0" target="_blank">[GitHub Release]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-0-1">
+      <div class="item-header" onclick="toggleItem('item-0-1')">
+        <span class="item-title"><strong>Unsloth v0.1.941-beta（12/23）「Git in Chat + New Side Panel + Folders」</strong></span><span class="item-summary-text">可直接在 chat 中 commit、push、切換分支與瀏覽 Git 歷史，新增側邊欄（檔案、變更、side chat、GPU/記憶體監控）與 Folders + projects（每個專案可設指示、記憶、Skills 與 apps）；Muse Glimmer 在 AMD 上快 2.8 倍、Qwen3.8-Flash-Next 在 NVIDIA 上長 prompt 快 1.4 倍</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Unsloth v0.1.941-beta（12/23）「Git in Chat + New Side Panel + Folders」</strong> — 可直接在 chat 中 commit、push、切換分支與瀏覽 Git 歷史，新增側邊欄（檔案、變更、side chat、GPU/記憶體監控）與 Folders + projects（每個專案可設指示、記憶、Skills 與 apps）；Muse Glimmer 在 AMD 上快 2.8 倍、Qwen3.8-Flash-Next 在 NVIDIA 上長 prompt 快 1.4 倍。<a href="https://github.com/unslothai/unsloth/releases/tag/v0.1.941-beta" target="_blank">[GitHub Release]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-0-2">
+      <div class="item-header" onclick="toggleItem('item-0-2')">
+        <span class="item-title"><strong>OpenClaw v2026.12.21-beta.2（12/23）</strong></span><span class="item-summary-text">相較已報之 beta.1，升級失敗回滾匯入舊聊天後仍可在舊版閱讀並於重試時保留；`openclaw update cleanup` 自動清理與手動清理皆保留資料庫中缺失的已歸檔聊天；Gateway 重啟後續事項另有修正</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>OpenClaw v2026.12.21-beta.2（12/23）</strong> — 相較已報之 beta.1，升級失敗回滾匯入舊聊天後仍可在舊版閱讀並於重試時保留；`openclaw update cleanup` 自動清理與手動清理皆保留資料庫中缺失的已歸檔聊天；Gateway 重啟後續事項另有修正。<a href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.21-beta.2" target="_blank">[GitHub Release]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-1">
+  <div class="section-header" onclick="toggleSection('sec-1')">
+    <span class="section-title">論文（arXiv，12/23 RSS 批次，實際提交 12/21）</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-1-0">
+      <div class="item-header" onclick="toggleItem('item-1-0')">
+        <span class="item-title"><strong>CoPack-Agents：同機共置多個 AI agent 的零 swap 記憶體回收與 KV 排程</strong></span><span class="item-summary-text">協調零 swap 沙箱回收、分層 KV 逐出與請求排程，實驗中在 5.0 GiB RAM 內塞入 1,024 個校準 C microVM 與 512 個 Python 3.14 microVM，零 OOM、零 swap</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>CoPack-Agents：同機共置多個 AI agent 的零 swap 記憶體回收與 KV 排程</strong> — 協調零 swap 沙箱回收、分層 KV 逐出與請求排程，實驗中在 5.0 GiB RAM 內塞入 1,024 個校準 C microVM 與 512 個 Python 3.14 microVM，零 OOM、零 swap。<a href="https://arxiv.org/abs/2612.35695" target="_blank">[arXiv]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-1-1">
+      <div class="item-header" onclick="toggleItem('item-1-1')">
+        <span class="item-title"><strong>Tools Inside-Out：改善 LLM 函式呼叫的後訓練</strong></span><span class="item-summary-text">以 Reason-Filtered Replay 重播正確呼叫輸出、Hard-Negative Refusals 訓練對「看似相關卻無法完成請求」的工具不呼叫；Llama-3.2-3B-Instruct 在 BFCL 單輪準確率由 62.6% 提升至 75.0%</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Tools Inside-Out：改善 LLM 函式呼叫的後訓練</strong> — 以 Reason-Filtered Replay 重播正確呼叫輸出、Hard-Negative Refusals 訓練對「看似相關卻無法完成請求」的工具不呼叫；Llama-3.2-3B-Instruct 在 BFCL 單輪準確率由 62.6% 提升至 75.0%。<a href="https://arxiv.org/abs/2612.35696" target="_blank">[arXiv]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-2">
+  <div class="section-header" onclick="toggleSection('sec-2')">
+    <span class="section-title">社群</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-2-0">
+      <div class="item-header" onclick="toggleItem('item-2-0')">
+        <span class="item-title"><strong>Hugging Face 推出本地 LLM 排行榜引發 r/LocalLLaMA 討論</strong></span><span class="item-summary-text">以散點圖呈現 intelligence index，屬本地模型比較的新工具，但目前僅見社群帖摘要、尚無官方細節可核實</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Hugging Face 推出本地 LLM 排行榜引發 r/LocalLLaMA 討論</strong> — 以散點圖呈現 intelligence index，屬本地模型比較的新工具，但目前僅見社群帖摘要、尚無官方細節可核實。<a href="https://www.reddit.com/r/LocalLLaMA/comments/1yr9gjd/huggingface_introduced_a_local_llm_leaderboard/" target="_blank">[r/LocalLLaMA]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-3">
+  <div class="section-header" onclick="toggleSection('sec-3')">
+    <span class="section-title">無新動態（簡）</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-3-0">
+      <div class="item-header" onclick="toggleItem('item-3-0')">
+        <span class="item-title"><strong>Kimi K3.2 Flash、Thinking Machines、PrismML、Ilya Sutskever、Andrej Karpathy、阿里通義、英偉達、Bolt、產品君、開源模型榜（HF）</strong></span><span class="item-summary-text">命中皆為已報之 K3.2 Flash 發布、Inkling Interaction／TinkerBench、Bonsai 27B（7 月）等舊聞或一般盤點，HF 榜首仍為 Qwen3.8-27B，無新版本或新進展</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Kimi K3.2 Flash、Thinking Machines、PrismML、Ilya Sutskever、Andrej Karpathy、阿里通義、英偉達、Bolt、產品君、開源模型榜（HF）</strong> — 命中皆為已報之 K3.2 Flash 發布、Inkling Interaction／TinkerBench、Bonsai 27B（7 月）等舊聞或一般盤點，HF 榜首仍為 Qwen3.8-27B，無新版本或新進展。</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>由 Hermes Agent 產生</footer>
+<script>
+function toggleSection(id) {
+    var el = document.getElementById(id);
+    el.classList.toggle('collapsed');
+}
+function toggleItem(id) {
+    var el = document.getElementById(id);
+    el.classList.toggle('expanded');
+}
+</script>
+</body>
+</html>
