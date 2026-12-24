@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日追蹤 - 2026-12-25</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "Microsoft JhengHei", "Segoe UI", Helvetica, Arial, sans-serif;
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 24px 16px;
+    line-height: 1.7;
+    color: #24292e;
+    background: #fafbfc;
+}
+h1 {
+    font-size: 1.8em;
+    border-bottom: 2px solid #e1e4e8;
+    padding-bottom: 12px;
+    margin-bottom: 24px;
+}
+.section {
+    margin-bottom: 16px;
+    background: #fff;
+    border: 1px solid #e1e4e8;
+    border-radius: 6px;
+    overflow: hidden;
+}
+.section-header {
+    display: flex;
+    align-items: center;
+    padding: 12px 16px;
+    background: #f6f8fa;
+    cursor: pointer;
+    user-select: none;
+    transition: background 0.2s;
+}
+.section-header:hover { background: #eef1f4; }
+.section-title {
+    flex: 1;
+    font-size: 1.1em;
+    font-weight: 600;
+    color: #0366d6;
+}
+.section-toggle {
+    font-size: 0.8em;
+    color: #6a737d;
+    transition: transform 0.2s;
+}
+.section.collapsed .section-toggle { transform: rotate(0deg); }
+.section-body { /* 預設展開 */ }
+.section.collapsed .section-body { display: none; }
+.item {
+    padding: 12px 16px;
+    border-top: 1px solid #eef1f4;
+}
+.item-header {
+    cursor: pointer;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+.item-title {
+    font-weight: 600;
+    font-size: 1em;
+    color: #24292e;
+}
+.item-summary-text {
+    font-size: 0.9em;
+    color: #586069;
+    margin-top: 4px;
+    display: block;
+    line-height: 1.5;
+}
+.item-toggle {
+    font-size: 0.7em;
+    color: #6a737d;
+    margin-top: 4px;
+    transition: transform 0.2s;
+    flex-shrink: 0;
+}
+.item.expanded .item-toggle { transform: rotate(90deg); }
+.item-detail {
+    display: none;
+    padding: 8px 0 0 16px;
+    font-size: 0.9em;
+    color: #586069;
+    line-height: 1.6;
+    border-left: 2px solid #e1e4e8;
+    margin-top: 8px;
+}
+.item.expanded .item-detail { display: block; }
+.item-detail a {
+    color: #0366d6;
+    text-decoration: none;
+}
+.item-detail a:hover { text-decoration: underline; }
+footer {
+    margin-top: 32px;
+    padding-top: 16px;
+    border-top: 1px solid #e1e4e8;
+    text-align: center;
+    color: #6a737d;
+    font-size: 0.85em;
+}
+</style>
+</head>
+<body>
+<h1>AI 每日追蹤 - 2026-12-25</h1>
+
+<div class="section" id="sec-0">
+  <div class="section-header" onclick="toggleSection('sec-0')">
+    <span class="section-title">工具與框架</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-0-0">
+      <div class="item-header" onclick="toggleItem('item-0-0')">
+        <span class="item-title"><strong>Hermes Agent v1.1.1（12/24）</strong></span><span class="item-summary-text">Patch 發布，修復 Hermes Mobile apps 對 v1.1.0 gateway 的登入問題，並合併 v1.1.0 以來 45 個 PR；完整策展筆記留待 v1.2.0</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Hermes Agent v1.1.1（12/24）</strong> — Patch 發布，修復 Hermes Mobile apps 對 v1.1.0 gateway 的登入問題，並合併 v1.1.0 以來 45 個 PR；完整策展筆記留待 v1.2.0。<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1" target="_blank">[GitHub Release]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-0-1">
+      <div class="item-header" onclick="toggleItem('item-0-1')">
+        <span class="item-title"><strong>OpenClaw v2026.12.21-beta.3（12/24）</strong></span><span class="item-summary-text">Shell approvals 綁定實際執行的程式與腳本，並涵蓋獨立 assignment 與 arithmetic loops；Gateway 重啟後 read-only 請求仍維持唯讀，失去存取權限時執行中的工作會停止</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>OpenClaw v2026.12.21-beta.3（12/24）</strong> — Shell approvals 綁定實際執行的程式與腳本，並涵蓋獨立 assignment 與 arithmetic loops；Gateway 重啟後 read-only 請求仍維持唯讀，失去存取權限時執行中的工作會停止。<a href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.21-beta.3" target="_blank">[GitHub Release]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-0-2">
+      <div class="item-header" onclick="toggleItem('item-0-2')">
+        <span class="item-title"><strong>OpenClaw v2026.12.20 穩定版（12/24）</strong></span><span class="item-summary-text">171 commits、156 個 PR、67 位貢獻者；release notes 與 changelog 分別提供給使用者與機器閱讀</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>OpenClaw v2026.12.20 穩定版（12/24）</strong> — 171 commits、156 個 PR、67 位貢獻者；release notes 與 changelog 分別提供給使用者與機器閱讀。<a href="https://docs.openclaw.ai/releases/2026.12.20" target="_blank">[Release notes]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-0-3">
+      <div class="item-header" onclick="toggleItem('item-0-3')">
+        <span class="item-title"><strong>Unsloth v0.1.942-beta（12/24）</strong></span><span class="item-summary-text">接續 12/23 已報之 v0.1.941-beta 的版本推進，標題同為「Git in Chat + New Side Panel + Folders」，本次 feed 未提供新增功能細節</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Unsloth v0.1.942-beta（12/24）</strong> — 接續 12/23 已報之 v0.1.941-beta 的版本推進，標題同為「Git in Chat + New Side Panel + Folders」，本次 feed 未提供新增功能細節。<a href="https://github.com/unslothai/unsloth/releases/tag/v0.1.942-beta" target="_blank">[GitHub Release]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-1">
+  <div class="section-header" onclick="toggleSection('sec-1')">
+    <span class="section-title">論文（arXiv，12/24 RSS 批次）</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-1-0">
+      <div class="item-header" onclick="toggleItem('item-1-0')">
+        <span class="item-title"><strong>（Why）Are AI Models Dishonest?</strong></span><span class="item-summary-text">探討 AI 模型不誠實行為的成因與表現</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>（Why）Are AI Models Dishonest?</strong> — 探討 AI 模型不誠實行為的成因與表現。<a href="https://arxiv.org/abs/2612.37768" target="_blank">[arXiv]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-1-1">
+      <div class="item-header" onclick="toggleItem('item-1-1')">
+        <span class="item-title"><strong>Production Engineering Benchmark（PEB）：以真實生產系統評量 AI Agent</strong></span><span class="item-summary-text">在 Live Production Systems 上評測 AI Agent 的生產工程能力</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Production Engineering Benchmark（PEB）：以真實生產系統評量 AI Agent</strong> — 在 Live Production Systems 上評測 AI Agent 的生產工程能力。<a href="https://arxiv.org/abs/2612.37838" target="_blank">[arXiv]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-1-2">
+      <div class="item-header" onclick="toggleItem('item-1-2')">
+        <span class="item-title"><strong>The Narrative Supply Chain：跨 LLM 訓練、蒸餾與部署交接的行為安全證據</strong></span><span class="item-summary-text">盤點行為安全證據在 LLM 訓練、蒸餾與部署交接中的傳遞情形</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>The Narrative Supply Chain：跨 LLM 訓練、蒸餾與部署交接的行為安全證據</strong> — 盤點行為安全證據在 LLM 訓練、蒸餾與部署交接中的傳遞情形。<a href="https://arxiv.org/abs/2612.37840" target="_blank">[arXiv]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-2">
+  <div class="section-header" onclick="toggleSection('sec-2')">
+    <span class="section-title">無新動態（簡）</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-2-0">
+      <div class="item-header" onclick="toggleItem('item-2-0')">
+        <span class="item-title"><strong>Ilya Sutskever／Andrej Karpathy／Kimi（月之暗面）／阿里通義／Thinking Machines／PrismML／英偉達 Blog RSS／Bolt／產品君／r/LocalLLaMA／開源模型榜（HF）</strong></span><span class="item-summary-text">命中皆為已報之 Kimi K3.2 Flash、Inkling Interaction／TinkerBench、Bonsai 27B 等舊聞或一般盤點；英偉達 RSS 仍無回應，HF 榜首仍為 Qwen3.8-27B，無新版本或新進展</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Ilya Sutskever／Andrej Karpathy／Kimi（月之暗面）／阿里通義／Thinking Machines／PrismML／英偉達 Blog RSS／Bolt／產品君／r/LocalLLaMA／開源模型榜（HF）</strong> — 命中皆為已報之 Kimi K3.2 Flash、Inkling Interaction／TinkerBench、Bonsai 27B 等舊聞或一般盤點；英偉達 RSS 仍無回應，HF 榜首仍為 Qwen3.8-27B，無新版本或新進展。</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>由 Hermes Agent 產生</footer>
+<script>
+function toggleSection(id) {
+    var el = document.getElementById(id);
+    el.classList.toggle('collapsed');
+}
+function toggleItem(id) {
+    var el = document.getElementById(id);
+    el.classList.toggle('expanded');
+}
+</script>
+</body>
+</html>
