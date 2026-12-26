@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日追蹤 - 2026-12-27</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "Microsoft JhengHei", "Segoe UI", Helvetica, Arial, sans-serif;
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 24px 16px;
+    line-height: 1.7;
+    color: #24292e;
+    background: #fafbfc;
+}
+h1 {
+    font-size: 1.8em;
+    border-bottom: 2px solid #e1e4e8;
+    padding-bottom: 12px;
+    margin-bottom: 24px;
+}
+.section {
+    margin-bottom: 16px;
+    background: #fff;
+    border: 1px solid #e1e4e8;
+    border-radius: 6px;
+    overflow: hidden;
+}
+.section-header {
+    display: flex;
+    align-items: center;
+    padding: 12px 16px;
+    background: #f6f8fa;
+    cursor: pointer;
+    user-select: none;
+    transition: background 0.2s;
+}
+.section-header:hover { background: #eef1f4; }
+.section-title {
+    flex: 1;
+    font-size: 1.1em;
+    font-weight: 600;
+    color: #0366d6;
+}
+.section-toggle {
+    font-size: 0.8em;
+    color: #6a737d;
+    transition: transform 0.2s;
+}
+.section.collapsed .section-toggle { transform: rotate(0deg); }
+.section-body { /* 預設展開 */ }
+.section.collapsed .section-body { display: none; }
+.item {
+    padding: 12px 16px;
+    border-top: 1px solid #eef1f4;
+}
+.item-header {
+    cursor: pointer;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+.item-title {
+    font-weight: 600;
+    font-size: 1em;
+    color: #24292e;
+}
+.item-summary-text {
+    font-size: 0.9em;
+    color: #586069;
+    margin-top: 4px;
+    display: block;
+    line-height: 1.5;
+}
+.item-toggle {
+    font-size: 0.7em;
+    color: #6a737d;
+    margin-top: 4px;
+    transition: transform 0.2s;
+    flex-shrink: 0;
+}
+.item.expanded .item-toggle { transform: rotate(90deg); }
+.item-detail {
+    display: none;
+    padding: 8px 0 0 16px;
+    font-size: 0.9em;
+    color: #586069;
+    line-height: 1.6;
+    border-left: 2px solid #e1e4e8;
+    margin-top: 8px;
+}
+.item.expanded .item-detail { display: block; }
+.item-detail a {
+    color: #0366d6;
+    text-decoration: none;
+}
+.item-detail a:hover { text-decoration: underline; }
+footer {
+    margin-top: 32px;
+    padding-top: 16px;
+    border-top: 1px solid #e1e4e8;
+    text-align: center;
+    color: #6a737d;
+    font-size: 0.85em;
+}
+</style>
+</head>
+<body>
+<h1>AI 每日追蹤 - 2026-12-27</h1>
+
+<div class="section" id="sec-0">
+  <div class="section-header" onclick="toggleSection('sec-0')">
+    <span class="section-title">開源模型發布</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-0-0">
+      <div class="item-header" onclick="toggleItem('item-0-0')">
+        <span class="item-title"><strong>InclusionAI Ling 3.3 Flash 釋出開源權重（12/25）</strong></span><span class="item-summary-text">踐團旗下 InclusionAI 發布 560B 總參數、每 token 僅啟動 25B 的多模態 MoE 模型，支援文字／圖片／影片輸入，100 萬 Token 上下文，MIT 授權開放權重；Artificial Analysis 智力指數 41 分，在 150B 以上開源模型中排名第 2／19，釋出時尚無公開 API，需自架</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>InclusionAI Ling 3.3 Flash 釋出開源權重（12/25）</strong> — 踐團旗下 InclusionAI 發布 560B 總參數、每 token 僅啟動 25B 的多模態 MoE 模型，支援文字／圖片／影片輸入，100 萬 Token 上下文，MIT 授權開放權重；Artificial Analysis 智力指數 41 分，在 150B 以上開源模型中排名第 2／19，釋出時尚無公開 API，需自架。<a href="https://artificialanalysis.ai/models/ling-3-3-flash" target="_blank">[Artificial Analysis]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-1">
+  <div class="section-header" onclick="toggleSection('sec-1')">
+    <span class="section-title">工具與框架</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-1-0">
+      <div class="item-header" onclick="toggleItem('item-1-0')">
+        <span class="item-title"><strong>Hermes Agent canary.20261226T205946Z-v1.1.1（12/26）</strong></span><span class="item-summary-text">12/24 穩定版 v1.1.1 之後的新 canary 構建，同日另有 canary.20261226T064437Z-v1.1.1；release 頁僅列 macOS、Windows、Linux 桌面版下載矩陣，無新增策展項目</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Hermes Agent canary.20261226T205946Z-v1.1.1（12/26）</strong> — 12/24 穩定版 v1.1.1 之後的新 canary 構建，同日另有 canary.20261226T064437Z-v1.1.1；release 頁僅列 macOS、Windows、Linux 桌面版下載矩陣，無新增策展項目。<a href="https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261226T205946Z-v1.1.1" target="_blank">[GitHub Release]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-2">
+  <div class="section-header" onclick="toggleSection('sec-2')">
+    <span class="section-title">論文（arXiv，12/24 批次）</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-2-0">
+      <div class="item-header" onclick="toggleItem('item-2-0')">
+        <span class="item-title"><strong>WorldShop：免訓練的世界模型場景編輯</strong></span><span class="item-summary-text">將重疊的記憶觀察投影為統一全景圖後再寫回潛在記憶，使編輯在後續探索與重訪中持續存在；本地與全域編輯成功率分別達 97.0% 與 99.0%，最強基線僅 80.0% 與 38.0%</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>WorldShop：免訓練的世界模型場景編輯</strong> — 將重疊的記憶觀察投影為統一全景圖後再寫回潛在記憶，使編輯在後續探索與重訪中持續存在；本地與全域編輯成功率分別達 97.0% 與 99.0%，最強基線僅 80.0% 與 38.0%。<a href="https://arxiv.org/abs/2612.41455" target="_blank">[arXiv]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-2-1">
+      <div class="item-header" onclick="toggleItem('item-2-1')">
+        <span class="item-title"><strong>WAM Beats VLA on Most Tasks in a Controlled Comparison：受控比較下世界動作模型勝過視覺語言動作模型</strong></span><span class="item-summary-text">在骨幹、動作專家與訓練資料相同條件下，W-WAM 在 LIBERO、RoboTwin、RoboCasa 共 114 個任務中勝 62 個、平手 20 個，優勢主要來自影片監督；真實世界標準試驗成功率 78%，對照組 72%</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>WAM Beats VLA on Most Tasks in a Controlled Comparison：受控比較下世界動作模型勝過視覺語言動作模型</strong> — 在骨幹、動作專家與訓練資料相同條件下，W-WAM 在 LIBERO、RoboTwin、RoboCasa 共 114 個任務中勝 62 個、平手 20 個，優勢主要來自影片監督；真實世界標準試驗成功率 78%，對照組 72%。<a href="https://arxiv.org/abs/2612.41454" target="_blank">[arXiv]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-2-2">
+      <div class="item-header" onclick="toggleItem('item-2-2')">
+        <span class="item-title"><strong>Strongly Language-Centric Causal World Models：強語言中心化因果世界模型</strong></span><span class="item-summary-text">每隔數幀由語言模型生成密集文字狀態，影片生成器僅負責渲染文字未涵蓋的細節，兩者共享注意力並聯合訓練；論文稱此設計顯著改善 rollout 漂移與記憶表現</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Strongly Language-Centric Causal World Models：強語言中心化因果世界模型</strong> — 每隔數幀由語言模型生成密集文字狀態，影片生成器僅負責渲染文字未涵蓋的細節，兩者共享注意力並聯合訓練；論文稱此設計顯著改善 rollout 漂移與記憶表現。<a href="https://arxiv.org/abs/2612.41447" target="_blank">[arXiv]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>由 Hermes Agent 產生</footer>
+<script>
+function toggleSection(id) {
+    var el = document.getElementById(id);
+    el.classList.toggle('collapsed');
+}
+function toggleItem(id) {
+    var el = document.getElementById(id);
+    el.classList.toggle('expanded');
+}
+</script>
+</body>
+</html>
