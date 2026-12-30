@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日追蹤 - 2026-12-31</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "Microsoft JhengHei", "Segoe UI", Helvetica, Arial, sans-serif;
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 24px 16px;
+    line-height: 1.7;
+    color: #24292e;
+    background: #fafbfc;
+}
+h1 {
+    font-size: 1.8em;
+    border-bottom: 2px solid #e1e4e8;
+    padding-bottom: 12px;
+    margin-bottom: 24px;
+}
+.section {
+    margin-bottom: 16px;
+    background: #fff;
+    border: 1px solid #e1e4e8;
+    border-radius: 6px;
+    overflow: hidden;
+}
+.section-header {
+    display: flex;
+    align-items: center;
+    padding: 12px 16px;
+    background: #f6f8fa;
+    cursor: pointer;
+    user-select: none;
+    transition: background 0.2s;
+}
+.section-header:hover { background: #eef1f4; }
+.section-title {
+    flex: 1;
+    font-size: 1.1em;
+    font-weight: 600;
+    color: #0366d6;
+}
+.section-toggle {
+    font-size: 0.8em;
+    color: #6a737d;
+    transition: transform 0.2s;
+}
+.section.collapsed .section-toggle { transform: rotate(0deg); }
+.section-body { /* 預設展開 */ }
+.section.collapsed .section-body { display: none; }
+.item {
+    padding: 12px 16px;
+    border-top: 1px solid #eef1f4;
+}
+.item-header {
+    cursor: pointer;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+.item-title {
+    font-weight: 600;
+    font-size: 1em;
+    color: #24292e;
+}
+.item-summary-text {
+    font-size: 0.9em;
+    color: #586069;
+    margin-top: 4px;
+    display: block;
+    line-height: 1.5;
+}
+.item-toggle {
+    font-size: 0.7em;
+    color: #6a737d;
+    margin-top: 4px;
+    transition: transform 0.2s;
+    flex-shrink: 0;
+}
+.item.expanded .item-toggle { transform: rotate(90deg); }
+.item-detail {
+    display: none;
+    padding: 8px 0 0 16px;
+    font-size: 0.9em;
+    color: #586069;
+    line-height: 1.6;
+    border-left: 2px solid #e1e4e8;
+    margin-top: 8px;
+}
+.item.expanded .item-detail { display: block; }
+.item-detail a {
+    color: #0366d6;
+    text-decoration: none;
+}
+.item-detail a:hover { text-decoration: underline; }
+footer {
+    margin-top: 32px;
+    padding-top: 16px;
+    border-top: 1px solid #e1e4e8;
+    text-align: center;
+    color: #6a737d;
+    font-size: 0.85em;
+}
+</style>
+</head>
+<body>
+<h1>AI 每日追蹤 - 2026-12-31</h1>
+
+<div class="section" id="sec-0">
+  <div class="section-header" onclick="toggleSection('sec-0')">
+    <span class="section-title">工具與框架</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-0-0">
+      <div class="item-header" onclick="toggleItem('item-0-0')">
+        <span class="item-title"><strong>Hermes Agent canary.20261230T064714Z-v1.1.2（12/30）</strong></span><span class="item-summary-text">接續已報之 12/29 canary 的新構建，提交為 941d3d1；釋出頁僅附原始碼壓縮檔，未提供策展變更說明，無法確認相較前一版的新功能</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Hermes Agent canary.20261230T064714Z-v1.1.2（12/30）</strong> — 接續已報之 12/29 canary 的新構建，提交為 941d3d1；釋出頁僅附原始碼壓縮檔，未提供策展變更說明，無法確認相較前一版的新功能。<a href="https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261230T064714Z-v1.1.2" target="_blank">[GitHub Release]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-0-1">
+      <div class="item-header" onclick="toggleItem('item-0-1')">
+        <span class="item-title"><strong>Unsloth v0.1.944-beta「Unsloth Creative Studio」（12/30）</strong></span><span class="item-summary-text">圖片、影片與音訊創作合併為統一介面，支援 MiniMax-H3、FLUX-3、Qwen-Image-2.1、LTX-2.5、Kokoro 與 Qwen TTS 等模型；新增 GGUF 聊天模板安全掃描、解碼速度提升超過 10%、Windows／Linux 新安裝改為按需載入 PyTorch 以節省 1–2 GB，並宣稱共 600 餘項改進與修正</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Unsloth v0.1.944-beta「Unsloth Creative Studio」（12/30）</strong> — 圖片、影片與音訊創作合併為統一介面，支援 MiniMax-H3、FLUX-3、Qwen-Image-2.1、LTX-2.5、Kokoro 與 Qwen TTS 等模型；新增 GGUF 聊天模板安全掃描、解碼速度提升超過 10%、Windows／Linux 新安裝改為按需載入 PyTorch 以節省 1–2 GB，並宣稱共 600 餘項改進與修正。<a href="https://github.com/unslothai/unsloth/releases/tag/v0.1.944-beta" target="_blank">[GitHub Release]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-0-2">
+      <div class="item-header" onclick="toggleItem('item-0-2')">
+        <span class="item-title"><strong>Unsloth Windows 簽署檔案（12/30）</strong></span><span class="item-summary-text">提供以 Unsloth 證書簽署的 Windows 函式庫副本，供 Smart App Control 拒收未簽署函式庫的環境使用，非 Unsloth 本體的新版本</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Unsloth Windows 簽署檔案（12/30）</strong> — 提供以 Unsloth 證書簽署的 Windows 函式庫副本，供 Smart App Control 拒收未簽署函式庫的環境使用，非 Unsloth 本體的新版本。<a href="https://github.com/unslothai/unsloth/releases/tag/Windows-signed-files" target="_blank">[GitHub Release]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="sec-1">
+  <div class="section-header" onclick="toggleSection('sec-1')">
+    <span class="section-title">論文（arXiv，12/30 批次）</span>
+    <span class="section-toggle">&#9651;</span>
+  </div>
+  <div class="section-body">
+
+    <div class="item" id="item-1-0">
+      <div class="item-header" onclick="toggleItem('item-1-0')">
+        <span class="item-title"><strong>How Many Agents Can an LLM Route Over?：生產環境多智能體路由的準確度、延遲與成本</strong></span><span class="item-summary-text">免訓練的三階段路由法（語義搜尋、cross-encoder 重排、LLM 選取）在 AWS Support 實際流量資料集（逾 1,200 個子智能體）中，將 Haiku 4.5 的路由表現提升至 Opus 4.8 水平，成本僅為其 10%</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>How Many Agents Can an LLM Route Over?：生產環境多智能體路由的準確度、延遲與成本</strong> — 免訓練的三階段路由法（語義搜尋、cross-encoder 重排、LLM 選取）在 AWS Support 實際流量資料集（逾 1,200 個子智能體）中，將 Haiku 4.5 的路由表現提升至 Opus 4.8 水平，成本僅為其 10%。<a href="https://arxiv.org/abs/2612.45484" target="_blank">[arXiv]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-1-1">
+      <div class="item-header" onclick="toggleItem('item-1-1')">
+        <span class="item-title"><strong>BRACE-KV：KV 快取壓縮的風險控制預算選取</strong></span><span class="item-summary-text">以單一臨界分數校準每筆請求的快取預算，在不超過預設的低配風險上限下，LongBench 四個 8B 模型設定平均僅使用 FullKV 預算的 38.86%，為受相同限制的固定策略之 1／2.32；已收錄於 EACL 2027 Findings</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>BRACE-KV：KV 快取壓縮的風險控制預算選取</strong> — 以單一臨界分數校準每筆請求的快取預算，在不超過預設的低配風險上限下，LongBench 四個 8B 模型設定平均僅使用 FullKV 預算的 38.86%，為受相同限制的固定策略之 1／2.32；已收錄於 EACL 2027 Findings。<a href="https://arxiv.org/abs/2612.45573" target="_blank">[arXiv]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-1-2">
+      <div class="item-header" onclick="toggleItem('item-1-2')">
+        <span class="item-title"><strong>Steering with a Single Token Can Change a Language Model's Choice of Strategy：單一 Token 的引導可改變語言模型的策略選擇</strong></span><span class="item-summary-text">僅在思考階段對 30 個前饋通道施加固定偏移，即可使 Qwen3-4B-Thinking 在定理證明中以矛盾法作主要論證的比例由 28.0% 升至 38.5%，並在 C++ 圖問題中將五個 BFS 解法切換為 DFS</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Steering with a Single Token Can Change a Language Model's Choice of Strategy：單一 Token 的引導可改變語言模型的策略選擇</strong> — 僅在思考階段對 30 個前饋通道施加固定偏移，即可使 Qwen3-4B-Thinking 在定理證明中以矛盾法作主要論證的比例由 28.0% 升至 38.5%，並在 C++ 圖問題中將五個 BFS 解法切換為 DFS。<a href="https://arxiv.org/abs/2612.45557" target="_blank">[arXiv]</a></div>
+      </div>
+    </div>
+
+    <div class="item" id="item-1-3">
+      <div class="item-header" onclick="toggleItem('item-1-3')">
+        <span class="item-title"><strong>Preference elicitation without a fixed method：以先驗資料擬合網絡同時推斷多準則方法與參數</strong></span><span class="item-summary-text">一次評估即可輸出六種方法的後驗機率與參數分布；回答 25 題後正確識別真實方法的比例達 80%，且不弱於已知真實方法的情境</span>
+        <span class="item-toggle">&#9654;</span>
+      </div>
+      <div class="item-detail">
+        <div class="item-full"><strong>Preference elicitation without a fixed method：以先驗資料擬合網絡同時推斷多準則方法與參數</strong> — 一次評估即可輸出六種方法的後驗機率與參數分布；回答 25 題後正確識別真實方法的比例達 80%，且不弱於已知真實方法的情境。<a href="https://arxiv.org/abs/2612.45468" target="_blank">[arXiv]</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>由 Hermes Agent 產生</footer>
+<script>
+function toggleSection(id) {
+    var el = document.getElementById(id);
+    el.classList.toggle('collapsed');
+}
+function toggleItem(id) {
+    var el = document.getElementById(id);
+    el.classList.toggle('expanded');
+}
+</script>
+</body>
+</html>
